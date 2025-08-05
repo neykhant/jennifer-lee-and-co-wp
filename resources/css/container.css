@@ -1,27 +1,40 @@
 /* Configure website containers here */
-
 :root {
-  --container: 1760px;
+  --container-lg: 1720px;
+  --container-mlg: 1680px;
   --container-md: 1560px;
+  --container-lmd: 1440px;
   --container-sm: 1360px;
-  --container-md-px: 5.68%;
-  --container-sm-px: 10.46%;
+  --container-lg-px: 3.85%;
+  --container-md-px: 8.15%;
+  --container-lmd-px: 11.7%;
+  --container-sm-px: 13.5%;
 }
 
 .container {
-  max-width: 1760px;
+  max-width: 1920px;
   width: 100%;
-  padding: 0 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+@media screen(sm) {
+  .container-lg {
+    padding-inline: var(--container-lg-px);
+  }
 }
 
 @media screen(sm) {
   .container-md {
-    padding: 0 var(--container-md-px);
+    padding-inline: var(--container-md-px);
   }
 }
 
 @media screen(sm) {
   .container-sm {
-    padding: 0 var(--container-sm-px);
+    padding-inline: var(--container-sm-px);
+  }
+  .container-lmd {
+    padding-inline: var(--container-lmd-px);
   }
 }

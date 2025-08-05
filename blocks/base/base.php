@@ -10,6 +10,7 @@
  ?>
 
 <div class="bg-black text-white">
-    <?php echo esc_html( $text ); ?>
+    <!-- <?php echo esc_html( $text ); ?> -->
+     Hello
 
 </div>

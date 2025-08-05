@@ -1,0 +1,15 @@
+{
+  "name": "vo-custom-blocks/home-page-about-us",
+  "title": "Home-page-about-us",
+  "description": "A custom home-page-about-us block - example",
+  "category": "vo-custom-blocks",
+  "icon": "block-default",
+  "keywords": ["home-page-about-us"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "home-page-about-us.php"
+  },
+  "supports": {
+    "anchor": true
+  }
+}
