@@ -16,21 +16,27 @@ module.exports = {
   },
   theme: {
     extend: {
+      fontFamily: {
+        noto: ['"Noto Serif HK"', "serif"],
+        lato: ['"Lato"', "serif"],
+      },
       colors: tailpress.colorMapper(
         tailpress.theme("settings.color.palette", theme)
       ),
       boxShadow: {
         header: "0px 12px 20px 0px rgba(78, 88, 108, 0.05)",
         cusCard: "0px 0px 25px 0px rgba(66, 109, 169, 0.15)",
-        img: "0px 0px 25px 0px rgba(66, 109, 169, 0.15);"
+        img: "0px 0px 25px 0px rgba(66, 109, 169, 0.15);",
       },
       content: {
-        'maskIcon': 'url("../../public/images/home-category/hkchc-mask-green.png")',
-        'maskIconGreen': 'url("../../public/images/home-category/hkchc-mask-green.png")',
+        maskIcon:
+          'url("../../public/images/home-category/hkchc-mask-green.png")',
+        maskIconGreen:
+          'url("../../public/images/home-category/hkchc-mask-green.png")',
       },
       backgroundSize: {
-        '100%': '100%'
-      }
+        "100%": "100%",
+      },
     },
     screens: {
       xs: tailpress.theme("settings.layout.xs", theme),
@@ -46,6 +52,6 @@ module.exports = {
       "4k": tailpress.theme("settings.layout.4k", theme),
     },
   },
-  layers: ['./resources/css/app.css'],
-  plugins: [tailpress.tailwind, require('./class-intellisense')],
+  layers: ["./resources/css/app.css"],
+  plugins: [tailpress.tailwind, require("./class-intellisense")],
 };

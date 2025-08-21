@@ -15,6 +15,13 @@ function register_acf_blocks() {
      * @link https://developer.wordpress.org/reference/functions/register_block_type/
      */
     register_block_type( dirname(__FILE__) . '/base' );
+    register_block_type( dirname(__FILE__) . '/home-page' );
+    register_block_type( dirname(__FILE__) . '/home-page-banner' );
+    register_block_type( dirname(__FILE__) . '/home-page-gallery' );
+    register_block_type( dirname(__FILE__) . '/home-page-about-us' );
+    register_block_type( dirname(__FILE__) . '/home-advantage-card' );
+    register_block_type( dirname(__FILE__) . '/home-service-professional' );
+    register_block_type( dirname(__FILE__) . '/home-contact-us' );
 }
 // Here we call our register_acf_block() function on init.
 add_action( 'init', 'register_acf_blocks' );
@@ -27,7 +34,14 @@ function allowed_blocks_type($allowed_block_types, $editor_context ) {
 
     return array(
         'vo-custom-blocks/base',        
+        'vo-custom-blocks/home-page',        
+        'vo-custom-blocks/home-page-banner',        
+        'vo-custom-blocks/home-page-gallery',        
+        'vo-custom-blocks/home-page-about-us',        
+        'vo-custom-blocks/home-advantage-card',        
+        'vo-custom-blocks/home-service-professional',        
+        'vo-custom-blocks/home-contact-us',        
     );
 }
 
-add_filter('allowed_block_types_all', 'allowed_blocks_type', 10, 2);
+// add_filter('allowed_block_types_all', 'allowed_blocks_type', 10, 2);

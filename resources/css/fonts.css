@@ -6,11 +6,34 @@
   font-weight: 400;
 }
 
+
 @font-face {
   font-family: "Palatino Linotype";
   src: url("../fonts/pala-bold.ttf") format("truetype");
   font-weight: 700;
 } */
+
+@font-face {
+  font-family: "KaiseiTokumin-Regular";
+  src: url("../fonts/Kaisei-Tokumin/KaiseiTokumin-Regular.ttf")
+    format("truetype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Noto Serif HK";
+  src: url("../fonts/Noto_Serif_HK//NotoSerifHK-Regular.ttf")
+    format("truetype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Lato";
+  src: url("../fonts/Lato/Lato-Regular.ttf")
+    format("truetype");
+  font-weight: 400;
+}
+
 
 :root {
   --min-vw: 640;
@@ -21,26 +44,41 @@
   --max-vw-px: calc(var(--max-vw) * 1px);
 
   /* font sizes at --max-vw */
-  --text-h1: 50;
-  --text-h2: 44;
-  --text-h3: 32;
-  --text-h4: 28;
-  --text-h5: 24;
-  --text-h6: 20;
-  --text-body-1: 20;
-  --text-body-2: 18;
+  --text-h1: 56;
+  --text-h2: 48;
+  --text-h3: 40;
+  --text-h4: 36;
+  --text-h5: 32;
+  --sub-h1: 28;
+  --sub-h2: 24;
+  --sub-h3: 20;
+  --text-body-lg: 20;
+  --text-menu: 20;
+  --text-body-md: 18;
+  --text-body-sm: 16;
+  --text-eye-brow: 16;
+  --text-eye-brow-sm: 14;
+  --text-button: 18;
   --text-body-3: 16;
   --text-base: 16;
 
   /* font sizes at --min-vw */
-  --text-h1-min: calc(var(--text-h1) * 0.425);
+  --text-h1-min: 40;
   --text-h2-min: calc(var(--text-h2) * 0.5);
   --text-h3-min: calc(var(--text-h3) * 0.6);
   --text-h4-min: calc(var(--text-h4) * 0.7);
   --text-h5-min: calc(var(--text-h5) * 0.75);
-  --text-h6-min: calc(var(--text-h6) * 0.75);
+  --sub-h1-min: calc(var(--sub-h1) * 0.75);
+  --sub-h2-min: calc(var(--sub-h2) * 0.75);
+  --sub-h3-min: calc(var(--sub-h3) * 0.75);
   --text-body-1-min: calc(var(--text-body-1) * 0.7);
-  --text-body-2-min: calc(var(--text-body-2) * 0.75);
+  --text-body-lg-min: calc(var(--text-body-lg) * 0.7);
+  --text-menu-min: calc(var(--text-menu) * 0.7);
+  --text-button-min: calc(var(--text-button) * 0.7);
+  --text-body-md-min: calc(var(--text-body-md) * 0.75);
+  --text-body-sm-min: calc(var(--text-body-sm) * 0.75);
+  --text-eye-brow-min: calc(var(--text-eye-brow) * 0.75);
+  --text-eye-brow-sm-min: calc(var(--text-eye-brow-sm) * 0.75);
   --text-body-3-min: calc(var(--text-body-3) * 0.75);
   --text-base-min: 14;
 }
@@ -57,7 +95,9 @@ body {
     --max-fs: var(--text-base);
     --min-fs: var(--text-base-min);
 
-    --slope: calc((var(--max-fs) - var(--min-fs)) / (var(--max-vw) - var(--min-vw)));
+    --slope: calc(
+      (var(--max-fs) - var(--min-fs)) / (var(--max-vw) - var(--min-vw))
+    );
 
     --min-fs-px: calc(var(--min-fs) * 1px);
     --max-fs-px: calc(var(--max-fs) * 1px);
@@ -106,11 +146,27 @@ body {
     line-height: 1.5;
   }
 
-  .heading6 {
+  .sub-heading1 {
     @apply fluid-fs;
 
-    --max-fs: var(--text-h6);
-    --min-fs: var(--text-h6-min);
+    --max-fs: var(--sub-h1);
+    --min-fs: var(--sub-h1-min);
+    line-height: 1.5;
+  }
+
+  .sub-heading2 {
+    @apply fluid-fs;
+
+    --max-fs: var(--sub-h2);
+    --min-fs: var(--sub-h2-min);
+    line-height: 1.5;
+  }
+
+  .sub-heading3 {
+    @apply fluid-fs;
+
+    --max-fs: var(--sub-h3);
+    --min-fs: var(--sub-h3-min);
     line-height: 1.5;
   }
 
@@ -122,11 +178,59 @@ body {
     line-height: 1.5;
   }
 
-  .text-body-2 {
+  .text-body-lg {
     @apply fluid-fs;
 
-    --max-fs: var(--text-body-2);
-    --min-fs: var(--text-body-2-min);
+    --max-fs: var(--text-body-lg);
+    --min-fs: var(--text-body-lg-min);
+    line-height: 150%;
+  }
+
+  .text-menu {
+    @apply fluid-fs;
+
+    --max-fs: var(--text-menu);
+    --min-fs: var(--text-menu-min);
+    line-height: 150%;
+  }
+
+  .text-button {
+    @apply fluid-fs;
+
+    --max-fs: var(--text-button);
+    --min-fs: var(--text-button-min);
+    line-height: 150%;
+  }
+
+  .text-body-md {
+    @apply fluid-fs;
+
+    --max-fs: var(--text-body-md);
+    --min-fs: var(--text-body-md-min);
+    line-height: 1.5;
+  }
+
+  .text-body-sm {
+    @apply fluid-fs;
+
+    --max-fs: var(--text-body-sm);
+    --min-fs: var(--text-body-sm-min);
+    line-height: 1.5;
+  }
+
+  .text-eye-brow {
+    @apply fluid-fs;
+
+    --max-fs: var(--text-eye-brow);
+    --min-fs: var(--text-eye-brow-min);
+    line-height: 1.5;
+  }
+
+  .text-eye-brow-sm {
+    @apply fluid-fs;
+
+    --max-fs: var(--text-eye-brow-sm);
+    --min-fs: var(--text-eye-brow-sm-min);
     line-height: 1.5;
   }
 

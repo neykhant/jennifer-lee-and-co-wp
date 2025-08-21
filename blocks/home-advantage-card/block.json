@@ -1,0 +1,15 @@
+{
+  "name": "vo-custom-blocks/home-advantage-card",
+  "title": "Home-advantage-card",
+  "description": "A custom home-advantage-card block - example",
+  "category": "vo-custom-blocks",
+  "icon": "block-default",
+  "keywords": ["home-advantage-card"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "home-advantage-card.php"
+  },
+  "supports": {
+    "anchor": true
+  }
+}

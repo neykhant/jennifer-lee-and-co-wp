@@ -20,6 +20,16 @@
           "name": "Primary",
           "slug": "primary",
           "color": "#758592"
+        },
+        {
+          "name": "Dark Blue",
+          "slug": "dark-blue",
+          "color": "#162834"
+        },
+        {
+          "name": "Brown-2",
+          "slug": "brown-2",
+          "color": "#947541"
         }
       ]
     },
