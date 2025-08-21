@@ -22,7 +22,21 @@ function register_acf_blocks() {
     register_block_type( dirname(__FILE__) . '/home-advantage-card' );
     register_block_type( dirname(__FILE__) . '/home-service-professional' );
     register_block_type( dirname(__FILE__) . '/home-contact-us' );
+    register_block_type( dirname(__FILE__) . '/about-us-banner' );
+    register_block_type( dirname(__FILE__) . '/about-law-section' );
+    register_block_type( dirname(__FILE__) . '/about-corporate' );
+    register_block_type( dirname(__FILE__) . '/our-team-banner' );
+    register_block_type( dirname(__FILE__) . '/our-team-card-list' );
+    register_block_type( dirname(__FILE__) . '/about-recruitment-banner' );
+    register_block_type( dirname(__FILE__) . '/about-services' );
+    register_block_type( dirname(__FILE__) . '/about-welfare' );
+    register_block_type( dirname(__FILE__) . '/about-recruiting-section' );
+    register_block_type( dirname(__FILE__) . '/about-recruiting-lawyer-card-list' );
+    register_block_type( dirname(__FILE__) . '/useful-links-banner' );
+    register_block_type( dirname(__FILE__) . '/floating-button' );
+    register_block_type( dirname(__FILE__) . '/useful-link-list' );
 }
+
 // Here we call our register_acf_block() function on init.
 add_action( 'init', 'register_acf_blocks' );
 
@@ -41,6 +55,13 @@ function allowed_blocks_type($allowed_block_types, $editor_context ) {
         'vo-custom-blocks/home-advantage-card',        
         'vo-custom-blocks/home-service-professional',        
         'vo-custom-blocks/home-contact-us',        
+        'vo-custom-blocks/about-us-banner',        
+        'vo-custom-blocks/about-law-section',        
+        'vo-custom-blocks/about-corporate',        
+        'vo-custom-blocks/our-team-card-list',        
+        'vo-custom-blocks/about-recruitment-banner',        
+        'vo-custom-blocks/about-services',        
+        'vo-custom-blocks/useful-link-list',        
     );
 }
 

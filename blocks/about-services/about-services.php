@@ -1,0 +1,33 @@
+<?php
+
+/**
+ * Base Block template.
+ *
+ * @param array $block The block settings and attributes.
+ */
+
+$image = !empty(get_field('image')) ? get_field('image') : 'Your text here...';
+$title = !empty(get_field('title')) ? get_field('title') : 'Your text here...';
+$description = !empty(get_field('description')) ? get_field('description') : 'Your text here...';
+$chooseTitle = !empty(get_field('choose-title')) ? get_field('choose-title') : 'Your text here...';
+$chooseDescription = !empty(get_field('choose-description')) ? get_field('choose-description') : 'Your text here...';
+
+?>
+
+<div>
+    <div class="container-md flex flex-col lg:flex-row justify-between items-center gap-[60px] py-[60px] lg:py-[120px]">
+        <p class=" flex-[1_0_0] text-nowrap heading4 font-semibold font-noto text-dark-blue"><?= $title ?></p>
+        <p class="text-body-text font-lato font-normal text-body-lg"><?= $description ?></p>
+    </div>
+    <div class="relative">
+        <div class="w-[900px] h-[473px] bg-red-400">
+            <?php if ($image) : ?>
+                <img class=" h-full w-full object-center object-cover " src="<?= $image['url'] ?>" alt="<?= $image['alt'] ?>" />
+            <?php endif; ?>
+        </div>
+        <div class="bg-light-blue p-[60px] z-10 absolute top-[10%] translate-y-[20%] translate-x-[30%] right-[20%] text-center  w-[700px] flex flex-col justify-center items-start gap-[20px]">
+            <p class="heading4 font-semibold font-noto text-dark-blue"><?= $chooseTitle ?></p>
+            <p class="text-start text-body-text font-lato font-normal text-body-lg"><?= $chooseDescription ?></p>
+        </div>
+    </div>
+</div>

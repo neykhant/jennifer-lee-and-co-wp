@@ -1,0 +1,15 @@
+{
+  "name": "vo-custom-blocks/our-tem-banner",
+  "title": "Our-tem-banner",
+  "description": "A custom our-tem-banner block - example",
+  "category": "vo-custom-blocks",
+  "icon": "block-default",
+  "keywords": ["our-tem-banner"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "our-tem-banner.php"
+  },
+  "supports": {
+    "anchor": true
+  }
+}

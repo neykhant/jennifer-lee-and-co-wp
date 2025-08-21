@@ -1,0 +1,15 @@
+{
+  "name": "vo-custom-blocks/floating-button",
+  "title": "Floating-button",
+  "description": "A custom floating-button block - example",
+  "category": "vo-custom-blocks",
+  "icon": "block-default",
+  "keywords": ["floating-button"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "floating-button.php"
+  },
+  "supports": {
+    "anchor": true
+  }
+}
