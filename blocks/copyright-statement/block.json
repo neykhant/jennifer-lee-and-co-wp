@@ -1,0 +1,15 @@
+{
+  "name": "vo-custom-blocks/copyright-statement",
+  "title": "Copyright-statement",
+  "description": "A custom copyright-statement block - example",
+  "category": "vo-custom-blocks",
+  "icon": "block-default",
+  "keywords": ["copyright-statement"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "copyright-statement.php"
+  },
+  "supports": {
+    "anchor": true
+  }
+}

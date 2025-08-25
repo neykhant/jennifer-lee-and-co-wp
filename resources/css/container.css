@@ -5,10 +5,12 @@
   --container-md: 1560px;
   --container-lmd: 1440px;
   --container-sm: 1360px;
+  --container-smm: 1000px;
   --container-lg-px: 3.85%;
   --container-md-px: 8.15%;
   --container-lmd-px: 11.7%;
   --container-sm-px: 13.5%;
+  --container-smm-px: 14.5%;
 }
 
 .container {
@@ -36,5 +38,8 @@
   }
   .container-lmd {
     padding-inline: var(--container-lmd-px);
+  }
+  .container-smm {
+    padding-inline: var(--container-smm-px);
   }
 }

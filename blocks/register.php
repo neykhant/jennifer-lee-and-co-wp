@@ -35,6 +35,12 @@ function register_acf_blocks() {
     register_block_type( dirname(__FILE__) . '/useful-links-banner' );
     register_block_type( dirname(__FILE__) . '/floating-button' );
     register_block_type( dirname(__FILE__) . '/useful-link-list' );
+    register_block_type( dirname(__FILE__) . '/not-found' );
+    register_block_type( dirname(__FILE__) . '/copyright-section' );
+    register_block_type( dirname(__FILE__) . '/copyright-statement' );
+    register_block_type( dirname(__FILE__) . '/term-of-use-section' );
+    register_block_type( dirname(__FILE__) . '/privacy-policy-section' );
+    register_block_type( dirname(__FILE__) . '/content-list-common' );
 }
 
 // Here we call our register_acf_block() function on init.
@@ -61,7 +67,12 @@ function allowed_blocks_type($allowed_block_types, $editor_context ) {
         'vo-custom-blocks/our-team-card-list',        
         'vo-custom-blocks/about-recruitment-banner',        
         'vo-custom-blocks/about-services',        
-        'vo-custom-blocks/useful-link-list',        
+        'vo-custom-blocks/not-found',        
+        'vo-custom-blocks/copyright-section',        
+        'vo-custom-blocks/copyright-statement',        
+        'vo-custom-blocks/term-of-use-section',        
+        'vo-custom-blocks/privacy-policy-section',        
+        'vo-custom-blocks/content-list-common',        
     );
 }
 

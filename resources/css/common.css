@@ -4,3 +4,23 @@
     gap: 20px;
     color: #fff;
 }
+
+ul.custom-list > li {
+  line-height: 30px;
+}
+
+.copyright-section > ol > li {
+  line-height: 30px;
+  list-style-type: decimal;
+  margin-left: 10px;
+}
+
+.copyright-section > ul > li {
+  line-height: 30px;
+  list-style-type: disc;
+  margin-left: 15px;
+}
+
+.copyright-section > p {
+  line-height: 30px;
+}
