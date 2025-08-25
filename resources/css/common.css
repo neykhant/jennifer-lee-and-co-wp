@@ -1,0 +1,6 @@
+.primary-menu-menu-container{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    color: #fff;
+}

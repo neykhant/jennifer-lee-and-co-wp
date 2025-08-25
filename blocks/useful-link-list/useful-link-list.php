@@ -1,0 +1,30 @@
+<?php
+
+/**
+ * Base Block template.
+ *
+ * @param array $block The block settings and attributes.
+ */
+
+
+$product_items = !empty(get_field('useful-list')) ? get_field('useful-list') : [];
+
+?>
+
+<div class="grid grid-cols-2 gap-[32px] py-[120px] container-sm">
+    <?php foreach ($product_items as $product_item):
+        $link_url = $product_item['url-1']['url'];
+        $link_title = $product_item['url-1']['title'];
+        $link_target = $product_item['url-1']['target'] ? $product_item['url-1']['target'] : '_self'; ?>
+        <a href="<?= $link_url ?>" target="<?= $link_target ?>" class=" group cursor-pointer focus:bg-[rgba(169,144,102,0.20)] border-[0.5px] focus:text-brown-2 border-dark-blue focus:border-brown-2 ">
+            <div class="text-center">
+                <div class="overflow-hidden p-5 flex justify-between items-center gap-3">
+                    <h5 class=" sub-heading2 font-noto font-semibold"><?= $link_title ?></h5>
+                    <img class="group-focus:text-brown-2  w-[24px] h-[24px] object-cover" src="<?= $product_item['image']['url'] ?>" alt="<?= $product_item['image']['alt'] ?>" />
+                </div>
+            </div>
+        </a>
+    <?php endforeach; ?>
+</div>
+
+

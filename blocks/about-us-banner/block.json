@@ -1,0 +1,15 @@
+{
+  "name": "vo-custom-blocks/about-us-banner",
+  "title": "About-us-banner",
+  "description": "A custom about-us-banner block - example",
+  "category": "vo-custom-blocks",
+  "icon": "block-default",
+  "keywords": ["about-us-banner"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "about-us-banner.php"
+  },
+  "supports": {
+    "anchor": true
+  }
+}

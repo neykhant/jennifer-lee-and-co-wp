@@ -1,0 +1,54 @@
+<?php
+
+/**
+ * Base Block template.
+ *
+ * @param array $block The block settings and attributes.
+ */
+
+$title = !empty(get_field('title')) ? get_field('title') : 'Your text here...';
+$description = !empty(get_field('description')) ? get_field('description') : 'Your text here...';
+$image_array = !empty(get_field('welfare-list')) ? get_field('welfare-list') : [];
+
+?>
+
+<div>
+    <div class="container-md py-[80px] bg-[rgba(230,230,230,0.40)] mt-[80px] flex flex-col items-start justify-center gap-[60px]">
+        <div class="flex flex-col justify-between items-start gap-[20px]">
+            <p class=" flex-[1_0_0] text-nowrap heading4 font-semibold font-noto text-dark-blue"><?= $title ?></p>
+            <p class="text-body-text font-lato font-normal text-body-lg"><?= $description ?></p>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-3 justify-items-center gap-4 w-full">
+            <?php foreach ($image_array as $index => $product_item): ?>
+                <div class=" flex w-[90%]  flex-col justify-start items-start space-y-[20px] border-t-2 border-brown-2   <?= $index === 0 ? '' : '' ?>">
+                    <div class="mt-[20px]">
+                        <?php if ($product_item['image']) : ?> <img class=" w-[44px] h-[43px] object-cover" src="<?= $product_item['image']['url'] ?>" alt="<?= $product_item['image']['alt'] ?>" /><?php endif; ?>
+                    </div>
+                    <div class="flex flex-col justify-center items-center">
+                        <ul class=" list-disc space-y-[5px]">
+                            <li class="mt-1  marker:text-brown-1 font-normal font-noto text-body-lg text-black">
+                                <?= $product_item['text-1'] ?>
+                            </li>
+                            <li class="mt-1  marker:text-brown-1 font-normal font-lato text-body-lg text-black">
+                                <?= $product_item['text-2'] ?>
+                            </li>
+                            <li class="mt-1  marker:text-brown-1 font-normal font-lato text-body-lg text-black">
+                                <?= $product_item['text-3'] ?>
+                            </li>
+                            <?php if (!empty($product_item['text-4'])): ?>
+                                <!-- <?= htmlspecialchars($product_item['text-4']) ?> -->
+                                <li class="mt-1 marker:text-brown-1 font-normal font-lato text-body-lg text-black">
+                                    <?= htmlspecialchars($product_item['text-4']) ?>
+                                </li>
+                            <?php endif; ?>
+
+                        </ul>
+                    </div>
+                </div>
+            <?php endforeach; ?>
+        </div>
+    </div>
+    <div>
+
+    </div>
+</div>

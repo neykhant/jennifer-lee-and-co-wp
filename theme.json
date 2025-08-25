@@ -27,9 +27,44 @@
           "color": "#162834"
         },
         {
+          "name": "Brown-1",
+          "slug": "brown-1",
+          "color": "#A99066"
+        },
+        {
           "name": "Brown-2",
           "slug": "brown-2",
           "color": "#947541"
+        },
+        {
+          "name": "Brown-3",
+          "slug": "brown-3",
+          "color": "#656363"
+        },
+        {
+          "name": "Body-text",
+          "slug": "body-text",
+          "color": "#656363"
+        },
+        {
+          "name": "Black-400",
+          "slug": "black-400",
+          "color": "#8B8A8A"
+        },
+        {
+          "name": "Light-Blue",
+          "slug": "light-blue",
+          "color": "#EEF4F8"
+        },
+        {
+          "name": "Black",
+          "slug": "black",
+          "color": "#232323"
+        },
+        {
+          "name": "Light-Grey",
+          "slug": "light-grey",
+          "color": "#E6E6E6"
         }
       ]
     },
