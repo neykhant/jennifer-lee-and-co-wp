@@ -65,6 +65,11 @@
           "name": "Light-Grey",
           "slug": "light-grey",
           "color": "#E6E6E6"
+        },
+        {
+          "name": "White",
+          "slug": "white",
+          "color": "#FFF"
         }
       ]
     },

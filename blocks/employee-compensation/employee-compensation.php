@@ -13,11 +13,12 @@ $heading2 = !empty(get_field('heading-2')) ? get_field('heading-2') : 'Your text
 $subHeading = !empty(get_field('sub-heading')) ? get_field('sub-heading') : 'Your text here...';
 $contents = !empty(get_field('content-list')) ? get_field('content-list') : [];
 $cards = !empty(get_field('card-list')) ? get_field('card-list') : [];
+$menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
 
 
-echo '<script>';
-echo 'console.log(' . json_encode($cards) . ');';
-echo '</script>';
+// echo '<script>';
+// echo 'console.log(' . json_encode($cards) . ');';
+// echo '</script>';
 
 
 ?>
@@ -33,37 +34,64 @@ echo '</script>';
             <div class="bg-[#A99066] w-[90px] h-[4px] my-10 rounded-lg"></div>
         </div>
     </div>
-    <div class="container-md flex flex-col justify-between items-start gap-[24px] py-[80px]">
-        <div class="heading5 w-full text-start px-[24px] py-[16px] font-semibold text-dark-blue font-noto bg-light-grey"><?= $heading ?></div>
-        <p class="text-body-lg font-normal leading-[30px] text-body-text"><?= $subHeading ?></p>
-        <?php foreach ($contents as $index => $product_item): ?>
-            <div class="bg-[rgba(238,244,248,0.50)] p-[24px] flex flex-col gap-[12px]">
-                <div class=" sub-heading2 font-noto font-semibold leading-[30px]"><?= $product_item['title'] ?></div>
-                <div class="text-body-lg font-lato font-normal leading-[30px] text-body-text"><?= $product_item['heading'] ?></div>
-                <div class="text-body-md font-lato font-normal leading-[30px] text-body-text copyright-section">
-                    <?= $product_item['description'] ?>
-                </div>
-            </div>
-        <?php endforeach; ?>
-        <div class=" w-full text-start bg-light-grey font-noto heading5 px-[24px] py-[16px] font-semibold ">
-            <?= $heading2 ?>
-        </div>
-
-
-        <div class="w-full flex flex-wrap justify-between items-center gap-[20px]">
-            <?php foreach ($cards as $index => $product_item): ?>
-                <div class="p-[40px] basis-[calc(50%-10px)] border border-light-grey">
-                    <div class="flex justify-start items-center group-[20px]">
-                        <?php if ($product_item['image']) : ?>
-                            <img class=" h-[30px] w-[30px] object-cover mr-[24px]" src="<?= $product_item['image']['url'] ?>" alt="<?= $product_item['image']['alt'] ?>" />
-                        <?php endif; ?>
-                        <div class="flex flex-col items-start gap-[8px]">
-                            <div><?= $product_item['title'] ?></div>
-                            <p><?= $product_item['description'] ?></p>
+    <div class="container-md grid grid-cols-12 sm:space-y-[40px] lg:space-x-[80px] py-[80px]">
+        <div class="flex flex-col justify-between items-start gap-[24px] sm:col-span-full lg:col-span-9 ">
+            <div class="heading5  w-full text-start px-[24px] py-[16px] font-semibold text-dark-blue font-noto bg-light-grey"><?= $heading ?></div>
+            <div class="px-[24px] flex flex-col gap-[24px] w-full">
+                <p class="text-body-lg font-normal leading-[30px] text-body-text"><?= $subHeading ?></p>
+                <?php foreach ($contents as $index => $product_item): ?>
+                    <div class="bg-[rgba(238,244,248,0.50)] p-[24px] flex flex-col gap-[12px]">
+                        <div class=" sub-heading2 font-noto font-semibold leading-[30px]"><?= $product_item['title'] ?></div>
+                        <div class="text-body-lg font-lato font-normal leading-[30px] text-body-text"><?= $product_item['heading'] ?></div>
+                        <div class="text-body-md font-lato font-normal leading-[30px] text-body-text copyright-section">
+                            <?= $product_item['description'] ?>
                         </div>
                     </div>
+                <?php endforeach; ?>
+                <div class=" w-full text-start bg-light-grey font-noto heading5 px-[24px] py-[16px] font-semibold ">
+                    <?= $heading2 ?>
                 </div>
-            <?php endforeach; ?>
+                <div class="w-full flex flex-wrap  gap-[20px]">
+                    <?php foreach ($cards as $index => $product_item): ?>
+                        <div class="p-[40px] basis-[calc(50%-10px)] border border-light-grey ">
+                            <div class="flex justify-center items-center gap-[24px] ">
+                                    <?php if (!empty($product_item['image'])) : ?>
+                                        <img class="h-[30px] w-[30px] object-cover" src="<?= esc_url($product_item['image']['url']) ?>" alt="<?= esc_attr($product_item['image']['alt']) ?>" />
+                                    <?php endif; ?>
+                                <div class="flex flex-col gap-[8px] flex-1">
+                                    <div><?= esc_html($product_item['title']) ?></div>
+                                    <p><?= esc_html($product_item['description']) ?></p>
+                                </div>
+                            </div>
+                        </div>
+                    <?php endforeach; ?>
+                </div>
+            </div>
+        </div>
+        <div class="sm:col-span-full lg:col-span-3">
+            <div class="flex flex-col gap-[16px]">
+
+                <?php foreach ($menuList as $index => $product_item):
+                    $link_url = $product_item['name']['url'];
+                    $link_title = $product_item['name']['title'];
+                    $link_target = $product_item['name']['target'] ? $product_item['name']['target'] : '_self';
+                ?>
+
+                    <?php if ($index === 0): ?>
+                        <a href="<?= $link_url ?>" target="<?= $link_target ?>" class="text-dark-blue hover:text-brown-1 transition-colors duration-500 ease-in cursor-pointer sub-heading2 font-noto font-semibold leading-[30px]">
+                            <?= $link_title ?>
+                        </a>
+                        <div class="bg-brown-1 w-[90px] h-[6px] my-[10px]"></div>
+                    <?php else: ?>
+                        <a href="<?= $link_url ?>" target="<?= $link_target ?>" class="text-black group hover:text-brown-1 cursor-pointer flex justify-start items-center text-body-lg font-lato font-normal leading-[30px]">
+                        <div class="w-0 h-[2px] bg-brown-2 group-hover:w-[15px] mr-[8px] transition-all duration-500 ease-in-out"></div>
+                         <?= $link_title ?>
+                        </a>
+                    <?php endif; ?>
+
+                <?php endforeach; ?>
+            </div>
+
         </div>
     </div>
 </div>

@@ -8,6 +8,7 @@
 
 $image = !empty(get_field('image')) ? get_field('image') : 'Your text here...';
 $title = !empty(get_field('title')) ? get_field('title') : 'Your text here...';
+
 ?>
 
 
