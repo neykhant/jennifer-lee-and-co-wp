@@ -35,6 +35,7 @@ function register_acf_blocks() {
     register_block_type( dirname(__FILE__) . '/useful-links-banner' );
     register_block_type( dirname(__FILE__) . '/floating-button' );
     register_block_type( dirname(__FILE__) . '/useful-link-list' );
+    register_block_type( dirname(__FILE__) . '/employee-compensation' );
 }
 
 // Here we call our register_acf_block() function on init.
@@ -62,6 +63,7 @@ function allowed_blocks_type($allowed_block_types, $editor_context ) {
         'vo-custom-blocks/about-recruitment-banner',        
         'vo-custom-blocks/about-services',        
         'vo-custom-blocks/useful-link-list',        
+        'vo-custom-blocks/employee-compensation',        
     );
 }
 
