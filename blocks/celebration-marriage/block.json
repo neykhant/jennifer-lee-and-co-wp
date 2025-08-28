@@ -1,0 +1,15 @@
+{
+  "name": "vo-custom-blocks/celebration-marriage",
+  "title": "Celebration-marriage",
+  "description": "A custom celebration-marriage block - example",
+  "category": "vo-custom-blocks",
+  "icon": "block-default",
+  "keywords": ["celebration-marriage"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "celebration-marriage.php"
+  },
+  "supports": {
+    "anchor": true
+  }
+}

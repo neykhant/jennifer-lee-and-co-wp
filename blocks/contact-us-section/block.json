@@ -1,0 +1,15 @@
+{
+  "name": "vo-custom-blocks/contact-us-section",
+  "title": "Contact-us-section",
+  "description": "A custom contact-us-section block - example",
+  "category": "vo-custom-blocks",
+  "icon": "block-default",
+  "keywords": ["contact-us-section"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "contact-us-section.php"
+  },
+  "supports": {
+    "anchor": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "vo-custom-blocks/general-legal-advice",
+  "title": "General-legal-advice",
+  "description": "A custom general-legal-advice block - example",
+  "category": "vo-custom-blocks",
+  "icon": "block-default",
+  "keywords": ["general-legal-advice"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "general-legal-advice.php"
+  },
+  "supports": {
+    "anchor": true
+  }
+}

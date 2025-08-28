@@ -1,0 +1,15 @@
+{
+  "name": "vo-custom-blocks/bankruptcy-petition-services",
+  "title": "Bankruptcy-petition-services",
+  "description": "A custom bankruptcy-petition-services block - example",
+  "category": "vo-custom-blocks",
+  "icon": "block-default",
+  "keywords": ["bankruptcy-petition-services"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "bankruptcy-petition-services.php"
+  },
+  "supports": {
+    "anchor": true
+  }
+}

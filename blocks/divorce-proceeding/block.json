@@ -1,0 +1,15 @@
+{
+  "name": "vo-custom-blocks/divorce-proceeding",
+  "title": "Divorce-proceeding",
+  "description": "A custom divorce-proceeding block - example",
+  "category": "vo-custom-blocks",
+  "icon": "block-default",
+  "keywords": ["divorce-proceeding"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "divorce-proceeding.php"
+  },
+  "supports": {
+    "anchor": true
+  }
+}

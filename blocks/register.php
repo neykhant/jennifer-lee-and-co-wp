@@ -42,6 +42,16 @@ function register_acf_blocks() {
     register_block_type( dirname(__FILE__) . '/term-of-use-section' );
     register_block_type( dirname(__FILE__) . '/privacy-policy-section' );
     register_block_type( dirname(__FILE__) . '/content-list-common' );
+    register_block_type( dirname(__FILE__) . '/civil-litigation' );
+    register_block_type( dirname(__FILE__) . '/drafting-legal-document' );
+    register_block_type( dirname(__FILE__) . '/divorce-proceeding' );
+    register_block_type( dirname(__FILE__) . '/estate-management' );
+    register_block_type( dirname(__FILE__) . '/sales-related-services' );
+    register_block_type( dirname(__FILE__) . '/bankruptcy-petition-services' );
+    register_block_type( dirname(__FILE__) . '/celebration-marriage' );
+    register_block_type( dirname(__FILE__) . '/general-legal-advice' );
+    register_block_type( dirname(__FILE__) . '/criminal-proceeding' );
+    register_block_type( dirname(__FILE__) . '/contact-us-section' );
 }
 
 // Here we call our register_acf_block() function on init.
@@ -76,6 +86,15 @@ function allowed_blocks_type($allowed_block_types, $editor_context ) {
         'vo-custom-blocks/term-of-use-section',        
         'vo-custom-blocks/privacy-policy-section',        
         'vo-custom-blocks/content-list-common',        
+        'vo-custom-blocks/civil-litigation',        
+        'vo-custom-blocks/drafting-legal-document',        
+        'vo-custom-blocks/divorce-proceeding',        
+        'vo-custom-blocks/estate-management',        
+        'vo-custom-blocks/bankruptcy-petition-services',        
+        'vo-custom-blocks/celebration-marriage',        
+        'vo-custom-blocks/general-legal-advice',        
+        'vo-custom-blocks/criminal-proceeding',        
+        'vo-custom-blocks/contact-us-section',        
     );
 }
 

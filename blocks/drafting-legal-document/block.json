@@ -1,0 +1,15 @@
+{
+  "name": "vo-custom-blocks/drafting-legal-document",
+  "title": "Drafting-legal-document",
+  "description": "A custom drafting-legal-document block - example",
+  "category": "vo-custom-blocks",
+  "icon": "block-default",
+  "keywords": ["drafting-legal-document"],
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "drafting-legal-document.php"
+  },
+  "supports": {
+    "anchor": true
+  }
+}
