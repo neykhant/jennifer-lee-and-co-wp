@@ -1,0 +1,122 @@
+<?php
+
+/**
+ * Base Block template.
+ *
+ * @param array $block The block settings and attributes.
+ */
+
+$footerImage = !empty(get_field('footer-image')) ? get_field('footer-image') : 'Your text here...';
+$image = !empty(get_field('image')) ? get_field('image') : 'Your text here...';
+$title = !empty(get_field('title')) ? get_field('title') : 'Your text here...';
+// $heading = !empty(get_field('heading')) ? get_field('heading') : 'Your text here...';
+// $heading2 = !empty(get_field('heading-2')) ? get_field('heading-2') : 'Your text here...';
+// $subHeading = !empty(get_field('sub-heading')) ? get_field('sub-heading') : 'Your text here...';
+// $contents = !empty(get_field('content-list')) ? get_field('content-list') : [];
+$cards = !empty(get_field('location-list')) ? get_field('location-list') : [];
+// $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
+$form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
+
+
+// echo '<script>';
+// echo 'console.log(' . json_encode($cards) . ');';
+// echo '</script>';
+
+
+?>
+
+
+<div>
+    <div class="bg-gradient-to-r from-black/70 to-black/70 w-full min-h-[400px] relative flex justify-center">
+        <?php if ($image) : ?>
+            <img class="absolute h-full w-full object-cover mix-blend-overlay opacity-90 " src="<?= $image['url'] ?>" alt="<?= $image['alt'] ?>" />
+        <?php endif; ?>
+        <div class="flex justify-center items-center flex-col">
+            <h2 class="heading1 font-bold text-white text-center font-noto "><?= $title ?></h2>
+            <div class="bg-[#A99066] w-[90px] h-[4px] my-10 rounded-lg"></div>
+        </div>
+    </div>
+    <div class="container-md grid grid-cols-12  py-[120px]">
+        <div class="w-full justify-between flex flex-col lg:flex-row items-stretch gap-[20px] col-span-full lg:col-span-12">
+            <?php foreach ($cards as $index => $product_item): ?>
+                <div class="p-[40px] basis-[calc(50%-10px)]  flex  flex-col justify-center items-start gap-[32px] ">
+                    <?php if (!empty($product_item['image'])) : ?>
+                        <img class="h-[60px] w-[60px] object-cover aspect-square" src="<?= esc_url($product_item['image']['url']) ?>" alt="<?= esc_attr($product_item['image']['alt']) ?>" />
+                    <?php endif; ?>
+                    <div class="flex flex-col items-start gap-[32px]">
+                        <div>
+                            <div class="text-dark-blue font-noto sub-heading1 font-bold leading-[42px]"><?= esc_html($product_item['title']) ?></div>
+                            <p class="text-body-text leading-[30px] text-body-lg font-lato font-normal"><?= esc_html($product_item['description']) ?></p>
+                        </div>
+                        <?php if (!empty($product_item['button-text'])) : ?>
+                            <button class="text-body-text font-lato font-medium px-[24px] py-[16px] border border-black leading-normal">
+                                <?= esc_html($product_item['button-text']) ?>
+                            </button>
+                        <?php endif; ?>
+
+                        <?php if (!empty($product_item['phone-no'])) : ?>
+                            <button class="  heading3 font-noto font-semibold text-dark-blue leading-[60px]">
+                                <?= esc_html($product_item['phone-no']) ?>
+                            </button>
+                        <?php endif; ?>
+                    </div>
+
+                    <div class="w-full flex flex-col gap-[20px] p-[32px] bg-light-blue flex-1">
+                        <?php if ($product_item['location-image']) : ?>
+                            <img class=" h-[400px] w-full object-cover " src="<?= $product_item['location-image']['url'] ?>" alt="<?= $product_item['location-image']['alt'] ?>" />
+                        <?php endif; ?>
+                        <div class="sub-heading1 font-noto font-bold leading-[42px] text-black"><?= esc_html($product_item['location-title']) ?></div>
+                        <div class="flex justify-start gap-[10px] items-center w-full">
+                            <?php if ($product_item['location-phone1-image']) : ?>
+                                <img class=" h-[24px] w-[24px] object-cover " src="<?= $product_item['location-phone1-image']['url'] ?>" alt="<?= $product_item['location-phone1-image']['alt'] ?>" />
+                            <?php endif; ?>
+                            <p class="text-body-lg font-lato font-normal leading-[30px] text-body-text"><?= esc_html($product_item['location-phone-no-1']) ?></p>
+                        </div>
+                        <div class="flex justify-start gap-[10px] items-center w-full">
+                            <?php if ($product_item['location-phone2-image']) : ?>
+                                <img class=" h-[24px] w-[24px] object-cover " src="<?= $product_item['location-phone2-image']['url'] ?>" alt="<?= $product_item['location-phone2-image']['alt'] ?>" />
+                            <?php endif; ?>
+                            <p class="text-body-lg font-lato font-normal leading-[30px] text-body-text"><?= esc_html($product_item['location-phone-no-2']) ?></p>
+                        </div>
+                        <div class="flex justify-start gap-[10px] items-center w-full">
+                            <?php if ($product_item['location-mail-image']) : ?>
+                                <img class=" h-[24px] w-[24px] object-cover " src="<?= $product_item['location-mail-image']['url'] ?>" alt="<?= $product_item['location-mail-image']['alt'] ?>" />
+                            <?php endif; ?>
+                            <p class="text-body-lg font-lato font-normal leading-[30px] text-body-text"><?= esc_html($product_item['location-mail-text']) ?></p>
+                        </div>
+                        <div class="flex justify-start gap-[10px] items-center w-full">
+                            <?php if ($product_item['location-icon']) : ?>
+                                <img class=" h-[24px] w-[24px] object-cover " src="<?= $product_item['location-icon']['url'] ?>" alt="<?= $product_item['location-icon']['alt'] ?>" />
+                            <?php endif; ?>
+                            <p class="text-body-lg font-lato font-normal leading-[30px] text-body-text"><?= esc_html($product_item['location-text']) ?></p>
+                        </div>
+                    </div>
+                </div>
+            <?php endforeach; ?>
+        </div>
+    </div>
+    <!-- <div class="bg-gradient-to-r from-black/70 to-black/70 w-full h-[1052px] relative flex justify-center">
+        <?php if ($footerImage) : ?>
+            <img class="absolute h-full w-full object-cover mix-blend-overlay opacity-90 " src="<?= $footerImage['url'] ?>" alt="<?= $footerImage['alt'] ?>" />
+        <?php endif; ?>
+        <div class="flex justify-center items-center flex-col">
+            <h2 class="heading1 font-bold text-white text-center font-noto "><?= $title ?></h2>
+            <div class="bg-[#A99066] w-[90px] h-[4px] my-10 rounded-lg"></div>
+        </div>
+    </div> -->
+
+    <div class="relative flex justify-center items-center py-[60px]">
+        <?php if ($footerImage) : ?>
+            <img class="absolute h-full w-full object-cover filter blur-[2px] " src="<?= $footerImage['url'] ?>" alt="<?= $footerImage['alt'] ?>" />
+        <?php endif; ?>
+        <!-- background: rgba(243, 241, 239, 0.70); -->
+        <div class="absolute inset-0 bg-[rgba(243,241,239,0.70)]"></div>
+        <div class="relative flex justify-center items-center p-[60px] w-1/2 bg-white">
+            <!-- Your right side content -->
+            <div class="right-form-column w-full" id="contactUs-form">
+                <?= ($form_id) ? do_shortcode('[wpforms id="' . $form_id . '"]') : '' ?>
+            </div>
+        </div>
+    </div>
+
+</div>

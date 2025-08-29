@@ -34,8 +34,8 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
             <div class="bg-[#A99066] w-[90px] h-[4px] my-10 rounded-lg"></div>
         </div>
     </div>
-    <div class="container-md grid grid-cols-12 sm:space-y-[40px] lg:space-x-[80px] py-[80px]">
-        <div class="flex flex-col justify-between items-start gap-[24px] sm:col-span-full lg:col-span-9 ">
+    <div class="container-md grid grid-cols-12  py-[80px]">
+        <div class="flex flex-col justify-between items-start gap-[24px] sm:col-span-full lg:col-span-9 pr-[80px] lg:border-r-2 lg:border-r-light-grey">
             <div class="heading5  w-full text-start px-[24px] py-[16px] font-semibold text-dark-blue font-noto bg-light-grey"><?= $heading ?></div>
             <div class="px-[24px] flex flex-col gap-[24px] w-full">
                 <p class="text-body-lg font-normal leading-[30px] text-body-text"><?= $subHeading ?></p>
@@ -59,8 +59,8 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
                                         <img class="h-[30px] w-[30px] object-cover" src="<?= esc_url($product_item['image']['url']) ?>" alt="<?= esc_attr($product_item['image']['alt']) ?>" />
                                     <?php endif; ?>
                                 <div class="flex flex-col gap-[8px] flex-1">
-                                    <div><?= esc_html($product_item['title']) ?></div>
-                                    <p><?= esc_html($product_item['description']) ?></p>
+                                    <div class="text-black font-noto sub-heading2 font-semibold leading-[30px]"><?= esc_html($product_item['title']) ?></div>
+                                    <p class="text-body-text leading-[30px] text-body-lg font-lato font-normal"><?= esc_html($product_item['description']) ?></p>
                                 </div>
                             </div>
                         </div>
@@ -68,7 +68,7 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
                 </div>
             </div>
         </div>
-        <div class="sm:col-span-full lg:col-span-3">
+        <div class="sm:col-span-full lg:col-span-3 pl-[80px]">
             <div class="flex flex-col gap-[16px]">
 
                 <?php foreach ($menuList as $index => $product_item):

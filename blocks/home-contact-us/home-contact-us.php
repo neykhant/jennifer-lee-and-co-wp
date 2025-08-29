@@ -16,6 +16,7 @@ $homeFooterBannerFormInfoDescription = !empty(get_field('home-footer-banner-info
 $homeFooterBannerFormInfoPhoneNo = !empty(get_field('home-footer-banner-info-phone-no')) ? get_field('home-footer-banner-info-phone-no') : 'Your text here...';
 
 $homeFooterLocationList = !empty(get_field('home-location-list')) ? get_field('home-location-list') : [];
+$form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
 
 ?>
 
@@ -25,7 +26,7 @@ $homeFooterLocationList = !empty(get_field('home-location-list')) ? get_field('h
 <div class=" min-h-screen grid grid-cols-1 md:grid-cols-2">
     <!-- Background with linear-gradient + image -->
     <div
-        class="container-md h-[98%] bg-cover bg-no-repeat bg-center bg-red-200 "
+        class="container-md h-full bg-cover bg-no-repeat bg-center bg-red-200 "
         style="background: linear-gradient(0deg, rgba(22, 40, 52, 0.80), rgba(22, 40, 52, 0.80)), url('<?= $homeFooterBannerFormImage['url'] ?>') lightgray 50% / cover no-repeat;">
         <!-- Optional: Content over background -->
         <div class="heading3 grid grid-cols-1 justify-center pt-[30px] px-2 md:px-0 h-full text-white">
@@ -71,7 +72,10 @@ $homeFooterLocationList = !empty(get_field('home-location-list')) ? get_field('h
     </div>
 
     <!-- Right side -->
-    <div>
+    <div class="flex justify-center items-center p-[120px] bg-[#EEF4F8]">
         <!-- Your right side content -->
+        <div class="right-form-column w-full" id="contactUs-form">
+            <?= ($form_id) ? do_shortcode('[wpforms id="' . $form_id . '"]') : '' ?>
+        </div>
     </div>
 </div>
