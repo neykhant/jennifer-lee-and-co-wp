@@ -13,18 +13,18 @@ $homeTextGalleryList = !empty(get_field('home-page-text-gallery-list')) ? get_fi
 
 ?>
 
-<div block-name="home-our-advantage" class="py-[60px] container sm:py-20 2xl:py-[100px] relative h-auto w-full flex justify-center items-center">
+<div block-name="home-our-advantage" class="py-[40px] sm:py-[60px] 2xl:py-[120px] container-md relative h-auto w-full flex justify-center items-center">
     <?php if ($HomeTextGalleryImage) : ?><img class="absolute inset-0 w-full h-full object-cover" src="<?= $HomeTextGalleryImage['url'] ?>" alt="<?= $HomeTextGalleryImage['alt'] ?>" /> <?php endif; ?>
-    <div class=" mx-auto relative z-10 flex justify-center items-center h-full text-white text-3xl">
+    <div class=" mx-auto relative z-10 flex justify-center items-center h-full text-white">
         <div class=" flex justify-center items-center flex-col h-full">
-            <h2 class="heading2 font-bold text-white text-center my-3 font-noto "><?= $homeTextGalleryTitle ?></h2>
-            <div class="bg-[#A99066] w-[90px] h-[4px] mb-8 rounded-lg"></div>
-            <div class="relative w-full container-md flex flex-col md:flex-row flex-wrap justify-center items-stretch gap-8 md:gap-8 p-4">
+            <h2 class="heading2 font-bold text-white text-center mb-[32px] font-noto leading-normal"><?= $homeTextGalleryTitle ?></h2>
+            <div class="bg-brown-1 w-[90px] h-[4px] mb-[60px] rounded-lg"></div>
+            <div class="relative w-full flex flex-col md:flex-col lg:flex-row flex-wrap justify-center items-stretch gap-8 md:gap-8">
                 <?php foreach ($homeTextGalleryList as $index => $item): ?>
-                    <div class="w-full md:w-[calc(33%-22px)] bg-white min-h-[216px]  flex flex-col justify-start items-center p-10 relative">
-                        <h1 class="text-dark-blue sub-heading2 font-noto font-semibold"><?= $item['title'] ?></h1>
-                        <div class="bg-[#E3D8D8] w-[318px] h-[2px] my-5 rounded-lg"></div>
-                        <p class="text-[#656363] text-body-lg font-normal font-lato"><?= $item['description'] ?></p>
+                    <div class="w-full lg:w-[calc(33%-22px)] bg-white min-h-[216px]  flex flex-col  flex-[1,0,0] self-stretch items-center p-10 relative">
+                        <h1 class="text-dark-blue capitalize sub-heading2 font-noto font-semibold leading-[36px]"><?= $item['title'] ?></h1>
+                        <div class="bg-divide-bg w-[70%] md:w-[90%] xl:w-[318px] h-[2px] my-[20px] rounded-lg"></div>
+                        <p class="text-body-text text-body-lg font-normal font-lato leading-[30px]"><?= $item['description'] ?></p>
                         <div class="bg-brown-2 text-center text-body-lg gap-[10px] flex justify-center items-center rounded-full absolute top-[-25px] translate-x-[-50%] left-[50%] w-[50px] h-[50px]">
                             <?= $item['number'] ?>
                         </div>

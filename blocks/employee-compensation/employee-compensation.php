@@ -15,12 +15,6 @@ $contents = !empty(get_field('content-list')) ? get_field('content-list') : [];
 $cards = !empty(get_field('card-list')) ? get_field('card-list') : [];
 $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
 
-
-// echo '<script>';
-// echo 'console.log(' . json_encode($cards) . ');';
-// echo '</script>';
-
-
 ?>
 
 
@@ -31,11 +25,11 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
         <?php endif; ?>
         <div class="flex justify-center items-center flex-col">
             <h2 class="heading1 font-bold text-white text-center font-noto "><?= $title ?></h2>
-            <div class="bg-[#A99066] w-[90px] h-[4px] my-10 rounded-lg"></div>
+            <div class="bg-brown-1 w-[90px] h-[4px] my-10 rounded-lg"></div>
         </div>
     </div>
-    <div class="container-md grid grid-cols-12  py-[80px]">
-        <div class="flex flex-col justify-between items-start gap-[24px] sm:col-span-full lg:col-span-9 pr-[80px] lg:border-r-2 lg:border-r-light-grey">
+    <div class="container-md grid grid-cols-1 lg:grid-cols-12  py-[80px] ">
+        <div class="flex flex-col justify-between items-start gap-[24px] col-span-full lg:col-span-9 lg:pr-[80px] lg:border-r-2 lg:border-r-light-grey">
             <div class="heading5  w-full text-start px-[24px] py-[16px] font-semibold text-dark-blue font-noto bg-light-grey"><?= $heading ?></div>
             <div class="px-[24px] flex flex-col gap-[24px] w-full">
                 <p class="text-body-lg font-normal leading-[30px] text-body-text"><?= $subHeading ?></p>
@@ -51,9 +45,9 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
                 <div class=" w-full text-start bg-light-grey font-noto heading5 px-[24px] py-[16px] font-semibold ">
                     <?= $heading2 ?>
                 </div>
-                <div class="w-full flex flex-wrap  gap-[20px]">
+                <div class="w-full grid grid-cols-1 md:grid-cols-2  gap-[20px]">
                     <?php foreach ($cards as $index => $product_item): ?>
-                        <div class="p-[40px] basis-[calc(50%-10px)] border border-light-grey ">
+                        <div class="p-[20px] lg:p-[40px]  border border-light-grey ">
                             <div class="flex justify-center items-center gap-[24px] ">
                                     <?php if (!empty($product_item['image'])) : ?>
                                         <img class="h-[30px] w-[30px] object-cover" src="<?= esc_url($product_item['image']['url']) ?>" alt="<?= esc_attr($product_item['image']['alt']) ?>" />
@@ -68,9 +62,8 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
                 </div>
             </div>
         </div>
-        <div class="sm:col-span-full lg:col-span-3 pl-[80px]">
+        <div class="col-span-full lg:col-span-3 pl-[80px] hidden lg:block">
             <div class="flex flex-col gap-[16px]">
-
                 <?php foreach ($menuList as $index => $product_item):
                     $link_url = $product_item['name']['url'];
                     $link_title = $product_item['name']['title'];
@@ -91,7 +84,6 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
 
                 <?php endforeach; ?>
             </div>
-
         </div>
     </div>
 </div>

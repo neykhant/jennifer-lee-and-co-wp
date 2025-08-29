@@ -12,18 +12,22 @@ $image_array = !empty(get_field('coperate_list')) ? get_field('coperate_list') :
 
 ?>
 
-<div block-name="about-coperate-list" class="py-[60px]  container-md sm:py-20 2xl:py-[90px] relative h-auto w-full flex flex-col justify-center items-center gap-16">
-    <h2 class="heading3 font-bold  text-center font-noto "><?= $title ?></h2>
-    <div class="grid sm:grid-cols-2 md:grid-cols-3  gap-28  ">
+<div block-name="about-coperate-list" class="mb-[40px] lg:mb-[100px] container-md py-[40px] lg:py-[60px] xl:py-[100px] relative h-auto w-full flex flex-col justify-center items-center gap-[30px] lg:gap-[80px]">
+    <h2 class="heading3 font-semibold leading-[60px] not-italic  text-center font-noto "><?= $title ?></h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[20px] lg:gap-[40px]  ">
         <?php foreach ($image_array as $index => $product_item): ?>
-            <div tabindex="0" class=" cursor-pointer group focus:opacity-100 opacity-30  relative  w-[300px] flex flex-col justify-between items-center gap-4">
-                <?php if ($product_item['image']) : ?> <img class="  w-[80px] h-[80px] object-cover " src="<?= $product_item['image']['url'] ?>" alt="<?= $product_item['image']['alt'] ?>" /><?php endif; ?>
-                <div class=" font-bold font-noto sub-heading2  text-brown-1">
-                    <?= $product_item['title'] ?>
+            <div class="flex lg:flex-row items-center gap-[40px]">
+                <div tabindex="0" class=" cursor-pointer group focus:opacity-100 opacity-30  relative  w-[300px] flex flex-col justify-between items-center gap-4">
+                    <?php if ($product_item['image']) : ?> <img class="  w-[80px] h-[80px] object-cover " src="<?= $product_item['image']['url'] ?>" alt="<?= $product_item['image']['alt'] ?>" /><?php endif; ?>
+                    <div class=" font-bold font-noto sub-heading2  text-brown-1">
+                        <?= $product_item['title'] ?>
+                    </div>
+                    <p class=" font-normal font-lato text-body-md  text-brown-3">
+                        <?= $product_item['description'] ?>
+                    </p>
                 </div>
-                <p class=" font-normal font-lato text-body-md  text-brown-3">
-                    <?= $product_item['description'] ?>
-                </p>
+                <div class="hidden lg:block w-[150px] bg-dark-white h-[2px] <?= $index === array_key_last($image_array) ? 'lg:hidden' : '' ?>">
+                </div>
             </div>
         <?php endforeach; ?>
     </div>

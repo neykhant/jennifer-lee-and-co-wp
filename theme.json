@@ -70,6 +70,21 @@
           "name": "White",
           "slug": "white",
           "color": "#FFF"
+        },
+        {
+          "name": "Divide-BG",
+          "slug": "divide-bg",
+          "color": "#E3D8D8"
+        },
+        {
+          "name": "Green-1",
+          "slug": "green-1",
+          "color": "#25D366"
+        },
+        {
+          "name": "Dark-White",
+          "slug": "dark-white",
+          "color": "#CECECE"
         }
       ]
     },

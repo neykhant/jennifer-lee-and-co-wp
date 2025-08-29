@@ -14,9 +14,9 @@ $floatingImagePhone = !empty(get_field('floating_btn_phone_no')) ? get_field('fl
 
 
     <div
-        class=" fixed bottom-5  right-5 h-[72px] w-[279px] justify-around flex  gap-[10px] items-center bg-dark-green z-50 text-white px-[10px] py-[12px] rounded-[8px] shadow-lg cursor-pointer hover:bg-green hover:text-medium transition bg-[#25D366] ">
+        class=" fixed bottom-5  right-5 h-[72px] w-[279px] justify-around flex  gap-[10px] items-center bg-dark-green z-50 text-white px-[10px] py-[12px] rounded-[8px] shadow-lg cursor-pointer hover:bg-green hover:text-medium transition bg-green-1 ">
         <?php if ($floatingImageBtn) : ?>
-            <img class=" h-[40px] w-[40px] object-cover  bg-[#25D366] " src="<?= $floatingImageBtn['url'] ?>" alt="<?= $floatingImageBtn['alt'] ?>" />
+            <img class=" h-[40px] w-[40px] object-cover  bg-green-1 " src="<?= $floatingImageBtn['url'] ?>" alt="<?= $floatingImageBtn['alt'] ?>" />
         <?php endif; ?>
         <div class="flex flex-col text-body-lg font-lato justify-start  align-baseline">
             <span><?= $floatingImageTex ?></span>

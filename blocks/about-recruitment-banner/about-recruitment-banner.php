@@ -22,7 +22,7 @@ $floatingImagePhone = !empty(get_field('floating_btn_phone_no')) ? get_field('fl
         <?php endif; ?>
         <div class="flex justify-center items-center flex-col">
             <h2 class="heading1 font-bold text-white text-center font-noto "><?= $title ?></h2>
-            <div class="bg-[#A99066] w-[90px] h-[4px] my-10 rounded-lg"></div>
+            <div class="bg-brown-1 w-[90px] h-[4px] my-10 rounded-lg"></div>
         </div>
     </div>
 
