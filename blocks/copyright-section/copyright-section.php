@@ -14,22 +14,26 @@ $contents = !empty(get_field('content-list')) ? get_field('content-list') : [];
 
 ?>
 
-<div>
+<div block-name="copyright-section">
     <div class="bg-gradient-to-r from-black/70 to-black/70 w-full min-h-[400px] relative flex justify-center">
         <?php if ($image) : ?>
             <img class="absolute h-full w-full object-center object-cover mix-blend-overlay opacity-90 " src="<?= $image['url'] ?>" alt="<?= $image['alt'] ?>" />
         <?php endif; ?>
         <div class="flex justify-center items-center flex-col">
             <h2 class="heading1 font-bold text-white text-center font-noto "><?= $title ?></h2>
-            <div class="bg-[#A99066] w-[90px] h-[4px] my-10 rounded-lg"></div>
+            <div class="bg-brown-1 w-[90px] h-[4px] my-10 rounded-lg"></div>
         </div>
     </div>
-    <div class="container-smm flex flex-col justify-between items-start gap-[40px] py-[80px]">
-        <?php foreach ($contents as $index => $product_item): ?>
-            <div class="flex flex-col justify-center items-start gap-[10px]">
-                <div class="sub-heading1 font-bold font-noto"><?= $product_item['title']; ?></div>
-                <div class="text-body-lg copyright-section font-lato font-normal text-body-text"><?= $product_item['description']; ?></div>
+    <div class="container sm:max-w-none sm:px-0">
+        <div class="container-smm flex justify-center">
+            <div class="flex flex-col justify-between items-start max-w-[1500px] gap-[20px] lg:gap-[40px] py-[40px] lg:py-[80px]">
+                <?php foreach ($contents as $index => $product_item): ?>
+                    <div class="flex flex-col justify-center items-start gap-[10px]">
+                        <div class="sub-heading1 leading-[36px] uppercase font-bold font-noto"><?= $product_item['title']; ?></div>
+                        <div class="text-body-lg copyright-section leading-[30px] font-lato font-normal text-body-text"><?= $product_item['description']; ?></div>
+                    </div>
+                <?php endforeach; ?>
             </div>
-        <?php endforeach; ?>
+        </div>
     </div>
 </div>

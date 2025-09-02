@@ -26,39 +26,41 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
 ?>
 
 
-<div>
+<div block-name="contact-us-section">
     <div class="bg-gradient-to-r from-black/70 to-black/70 w-full min-h-[400px] relative flex justify-center">
         <?php if ($image) : ?>
             <img class="absolute h-full w-full object-cover mix-blend-overlay opacity-90 " src="<?= $image['url'] ?>" alt="<?= $image['alt'] ?>" />
         <?php endif; ?>
         <div class="flex justify-center items-center flex-col">
             <h2 class="heading1 font-bold text-white text-center font-noto "><?= $title ?></h2>
-            <div class="bg-[#A99066] w-[90px] h-[4px] my-10 rounded-lg"></div>
+            <div class="bg-brown-1 w-[90px] h-[4px] my-10 rounded-lg"></div>
         </div>
     </div>
-    <div class="container-md grid grid-cols-12  py-[120px]">
-        <div class="w-full justify-between flex flex-col lg:flex-row items-stretch gap-[20px] col-span-full lg:col-span-12">
+    <div class="container-sm grid grid-cols-1  py-[60px] lg:py-[120px]">
+        <div class="w-full justify-between flex flex-col xl:flex-row items-stretch gap-[20px] lg:gap-[40px] col-span-full lg:col-span-12">
             <?php foreach ($cards as $index => $product_item): ?>
-                <div class="p-[40px] basis-[calc(50%-10px)]  flex  flex-col justify-center items-start gap-[32px] ">
-                    <?php if (!empty($product_item['image'])) : ?>
-                        <img class="h-[60px] w-[60px] object-cover aspect-square" src="<?= esc_url($product_item['image']['url']) ?>" alt="<?= esc_attr($product_item['image']['alt']) ?>" />
-                    <?php endif; ?>
-                    <div class="flex flex-col items-start gap-[32px]">
-                        <div>
-                            <div class="text-dark-blue font-noto sub-heading1 font-bold leading-[42px]"><?= esc_html($product_item['title']) ?></div>
-                            <p class="text-body-text leading-[30px] text-body-lg font-lato font-normal"><?= esc_html($product_item['description']) ?></p>
-                        </div>
-                        <?php if (!empty($product_item['button-text'])) : ?>
-                            <button class="text-body-text font-lato font-medium px-[24px] py-[16px] border border-black leading-normal">
-                                <?= esc_html($product_item['button-text']) ?>
-                            </button>
+                <div class="p-[0px] basis-[calc(50%-10px)]  flex  flex-col justify-center items-start gap-[32px] ">
+                    <div class="flex lg:p-[40px]  flex-col justify-center items-start gap-[32px]">
+                        <?php if (!empty($product_item['image'])) : ?>
+                            <img class="h-[60px] w-[60px] object-cover aspect-square" src="<?= esc_url($product_item['image']['url']) ?>" alt="<?= esc_attr($product_item['image']['alt']) ?>" />
                         <?php endif; ?>
+                        <div class="flex flex-col items-start gap-[15px] lg:gap-[32px]">
+                            <div>
+                                <div class="text-dark-blue font-noto sub-heading1 font-bold leading-[42px]"><?= esc_html($product_item['title']) ?></div>
+                                <p class="text-body-text leading-[30px] text-body-lg font-lato font-normal"><?= esc_html($product_item['description']) ?></p>
+                            </div>
+                            <?php if (!empty($product_item['button-text'])) : ?>
+                                <button class="text-body-text hover:bg-brown-1 transition duration-300 ease-in-out hover:text-white font-lato font-medium px-[24px] py-[16px] border border-black leading-normal">
+                                    <?= esc_html($product_item['button-text']) ?>
+                                </button>
+                            <?php endif; ?>
 
-                        <?php if (!empty($product_item['phone-no'])) : ?>
-                            <button class="  heading3 font-noto font-semibold text-dark-blue leading-[60px]">
-                                <?= esc_html($product_item['phone-no']) ?>
-                            </button>
-                        <?php endif; ?>
+                            <?php if (!empty($product_item['phone-no'])) : ?>
+                                <button class="  heading3 font-noto font-semibold text-dark-blue leading-[60px]">
+                                    <?= esc_html($product_item['phone-no']) ?>
+                                </button>
+                            <?php endif; ?>
+                        </div>
                     </div>
 
                     <div class="w-full flex flex-col gap-[20px] p-[32px] bg-light-blue flex-1">
@@ -70,19 +72,28 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
                             <?php if ($product_item['location-phone1-image']) : ?>
                                 <img class=" h-[24px] w-[24px] object-cover " src="<?= $product_item['location-phone1-image']['url'] ?>" alt="<?= $product_item['location-phone1-image']['alt'] ?>" />
                             <?php endif; ?>
-                            <p class="text-body-lg font-lato font-normal leading-[30px] text-body-text"><?= esc_html($product_item['location-phone-no-1']) ?></p>
+                            <a href="tel:<?= $product_item['location-phone-no-1'] ?>" class="text-body-lg font-lato font-normal leading-[30px] text-body-text">
+                                <?= $product_item['location-phone-no-1'] ?>
+                            </a>
+                            <!-- <p class="text-body-lg font-lato font-normal leading-[30px] text-body-text"><?= esc_html($product_item['location-phone-no-1']) ?></p> -->
                         </div>
                         <div class="flex justify-start gap-[10px] items-center w-full">
                             <?php if ($product_item['location-phone2-image']) : ?>
                                 <img class=" h-[24px] w-[24px] object-cover " src="<?= $product_item['location-phone2-image']['url'] ?>" alt="<?= $product_item['location-phone2-image']['alt'] ?>" />
                             <?php endif; ?>
-                            <p class="text-body-lg font-lato font-normal leading-[30px] text-body-text"><?= esc_html($product_item['location-phone-no-2']) ?></p>
+                            <a href="tel:<?= $product_item['location-phone-no-2'] ?>" class="text-body-lg font-lato font-normal leading-[30px] text-body-text">
+                                <?= $product_item['location-phone-no-2'] ?>
+                            </a>
+                            <!-- <p class="text-body-lg font-lato font-normal leading-[30px] text-body-text"><?= esc_html($product_item['location-phone-no-2']) ?></p> -->
                         </div>
                         <div class="flex justify-start gap-[10px] items-center w-full">
                             <?php if ($product_item['location-mail-image']) : ?>
                                 <img class=" h-[24px] w-[24px] object-cover " src="<?= $product_item['location-mail-image']['url'] ?>" alt="<?= $product_item['location-mail-image']['alt'] ?>" />
                             <?php endif; ?>
-                            <p class="text-body-lg font-lato font-normal leading-[30px] text-body-text"><?= esc_html($product_item['location-mail-text']) ?></p>
+                            <a href="mailto:<?= $product_item['location-mail-text'] ?>" class="text-body-lg font-lato font-normal leading-[30px] text-body-text">
+                                <?= $product_item['location-mail-text'] ?>
+                            </a>
+                            <!-- <p class="text-body-lg font-lato font-normal leading-[30px] text-body-text"><?= esc_html($product_item['location-mail-text']) ?></p> -->
                         </div>
                         <div class="flex justify-start gap-[10px] items-center w-full">
                             <?php if ($product_item['location-icon']) : ?>
@@ -101,17 +112,17 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
         <?php endif; ?>
         <div class="flex justify-center items-center flex-col">
             <h2 class="heading1 font-bold text-white text-center font-noto "><?= $title ?></h2>
-            <div class="bg-[#A99066] w-[90px] h-[4px] my-10 rounded-lg"></div>
+            <div class="bg-brown-1 w-[90px] h-[4px] my-10 rounded-lg"></div>
         </div>
     </div> -->
 
-    <div class="relative flex justify-center items-center py-[60px]">
+    <div class="relative flex justify-center items-center py-[30px] lg:py-[60px]">
         <?php if ($footerImage) : ?>
             <img class="absolute h-full w-full object-cover filter blur-[2px] " src="<?= $footerImage['url'] ?>" alt="<?= $footerImage['alt'] ?>" />
         <?php endif; ?>
         <!-- background: rgba(243, 241, 239, 0.70); -->
         <div class="absolute inset-0 bg-[rgba(243,241,239,0.70)]"></div>
-        <div class="relative flex justify-center items-center p-[60px] w-1/2 bg-white">
+        <div class="relative flex justify-center items-center p-[30px] lg:p-[60px] w-[80%] lg:w-1/2 bg-white">
             <!-- Your right side content -->
             <div class="right-form-column w-full" id="contactUs-form">
                 <?= ($form_id) ? do_shortcode('[wpforms id="' . $form_id . '"]') : '' ?>

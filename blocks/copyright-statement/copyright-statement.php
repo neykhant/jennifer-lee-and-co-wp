@@ -24,7 +24,7 @@ $description5 = !empty(get_field('description-5')) ? get_field('description-5') 
 
 ?>
 
-<div class="container-smm flex flex-col justify-between items-start gap-[40px] py-[80px]">
+<!-- <div class="container-smm flex flex-col justify-between items-start gap-[40px] py-[80px]">
     <div class="flex flex-col justify-center items-start gap-[10px]">
         <div class="sub-heading1 font-bold font-noto"><?= $title1 ?></div>
         <div class="text-body-lg font-lato font-normal text-body-text"><?= $description1 ?></div>
@@ -45,4 +45,4 @@ $description5 = !empty(get_field('description-5')) ? get_field('description-5') 
         <div class="sub-heading1 font-bold font-noto"><?= $title5 ?></div>
         <div class="text-body-lg font-lato font-normal text-body-text"><?= $description5 ?></div>
     </div>
-</div>
+</div> -->

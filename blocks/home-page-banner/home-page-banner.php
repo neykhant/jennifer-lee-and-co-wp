@@ -17,17 +17,15 @@ $description = !empty(get_field('description')) ? get_field('description') : 'Yo
 
 
 <div>
-    <div class="bg-gradient-to-r from-black/70 to-black/70 w-full h-[80vh] relative flex justify-center">
+    <div block-name="home-page-banner" class="bg-gradient-to-r from-black/70 to-black/70 w-full h-[800px] relative flex justify-center">
         <?php if ($image) : ?>
             <img class="absolute h-full w-full object-cover mix-blend-overlay opacity-90 " src="<?= $image['url'] ?>" alt="<?= $image['alt'] ?>" />
         <?php endif; ?>
         <div class="flex justify-center items-center flex-col">
-            <h2 class="heading1 font-bold text-white text-center font-noto "><?= $title ?></h2>
-            <h2 class="heading1 font-bold text-white text-center font-noto"><?= $sub_title ?></h2>
-            <div class="bg-[#A99066] w-[90px] h-[4px] my-10 rounded-lg"></div>
-            <h2 class="heading5 font-semibold text-white text-center font-noto"><?= $description ?></h2>
+            <h2 class="heading1 font-bold text-white text-center font-noto capitalize"><?= $title ?></h2>
+            <h2 class="heading1 font-bold text-white text-center font-noto capitalize"><?= $sub_title ?></h2>
+            <div class="bg-brown-1 w-[90px] h-[4px] my-10 rounded-lg"></div>
+            <h2 class="heading5 font-semibold text-white text-center font-noto leading-normal"><?= $description ?></h2>
         </div>
     </div>
-
-</div>
 </div>

@@ -1,8 +1,156 @@
+/* .primary-menu-menu-container {
+  display: flex;
+  flex-direction: row;
+  gap: 40px !important;
+  color: #fff;
+  align-items: center !important;
+} */
+
+/* .primary-menu-menu-container, .menu-item {
+  position: relative;
+  @apply text-menu font-lato leading-[30px] font-medium;
+}
+.sub-menu li {
+  @apply text-menu font-lato font-medium leading-[30px];
+} */
+/* 
+.sub-menu {
+  pointer-events: none;
+  display: none;
+  position: absolute;
+  top: 30px; 
+  left: 50%; 
+  transform: translateX(-50%) translateY(10px);
+  z-index: 999;
+  padding: 32px 40px !important;
+  @apply text-black;
+  background: #fff;
+  box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  transition: opacity 0.8s ease, transform 0.5s ease;
+} */
+/* 
+.primary-menu-menu-container,
+.sub-menu,
+.menu-item:hover 
+ {
+  display: flex !important;
+  flex-direction: column;
+  flex-wrap: nowrap !important;
+  white-space: nowrap !important;
+  cursor: pointer;
+  gap: 20px;
+  left: 50%; 
+  transform: translateX(-50%) translateY(10px);
+
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+  pointer-events: auto;
+}
+
+#menu-item-1141 {
+  background-color: #947541 !important;
+  padding: 16px 24px !important;
+} */
+
 .primary-menu-menu-container {
   display: flex;
   flex-direction: row;
-  gap: 20px;
+  gap: 40px !important;
   color: #fff;
+  align-items: center !important;
+}
+
+.primary-menu-menu-container li a {
+  @apply text-menu font-lato font-medium leading-[30px];
+}
+.primary-menu-menu-container,
+.menu-item {
+  position: relative;
+  @apply text-menu font-lato leading-[30px] font-medium;
+}
+
+.primary-menu-menu-container .menu-item .sub-menu {
+  display: none;
+  opacity: 0;
+  transition: opacity 0.8s ease, transform 0.5s ease;
+}
+
+.primary-menu-menu-container .menu-item:hover > .sub-menu {
+  background-color: #fff;
+  position: absolute;
+  box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.1);
+  z-index: 999;
+  padding: 32px 40px !important;
+  @apply text-black text-menu font-lato leading-[30px] capitalize font-medium;
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%) translateY(10px);
+  display: flex !important;
+  flex-direction: column;
+  justify-content: center !important;
+  align-items: center;
+  flex-wrap: nowrap !important;
+  white-space: nowrap !important;
+  cursor: pointer;
+  gap: 20px;
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+  pointer-events: auto;
+}
+
+.primary-menu-menu-container .menu-item:hover > .sub-menu li {
+  @apply text-black text-menu font-lato leading-[30px] capitalize font-medium;
+}
+
+#menu-item-1141 {
+  background-color: #947541 !important;
+  padding: 16px 24px !important;
+}
+
+.footer-menu-container {
+  color: white;
+}
+
+.footer-menu-menu-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 60px;
+}
+
+@media (min-width: 1024px) { /* lg breakpoint */
+  .footer-menu-menu-container {
+    flex-direction: row;        /* desktop: side by side */
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 120px;
+  }
+}
+
+.footer-menu-menu-container .sub-menu {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 60px;
+  white-space: nowrap;
+}
+
+.footer-menu-menu-container #menu-item-1186 .sub-menu {
+  display: grid !important;
+  grid-template-columns: repeat(1, 1fr) !important;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.footer-menu-menu-container #menu-item-1190 .sub-menu {
+  display: grid !important;
+  grid-template-columns: repeat(1, 1fr) !important;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.footer-menu-menu-container .sub-menu li a {
+  @apply font-lato font-normal text-body-sm leading-[24px];
 }
 
 ul.custom-list > li {
@@ -74,4 +222,18 @@ ul.custom-list > li {
 .wpforms-container-full,
 .wpforms-render-modern {
   margin: 1px auto !important;
+}
+
+.footer-menu-menu-container .menu-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px !important;
+  /* color: #fff; */
+  align-items: start !important;
+}
+
+.wpforms-field-medium:focus {
+  border: 1px solid #a99066 !important;
+  background: #fff;
+  outline: none;
 }

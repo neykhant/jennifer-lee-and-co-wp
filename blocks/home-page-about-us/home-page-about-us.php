@@ -12,13 +12,13 @@ $HomeImage = !empty(get_field('home-page-gallery-image')) ? get_field('home-page
 
 ?>
 
-<div class="container-sm flex md:flex-row flex-col justify-center gap-x-20 gap-y-24 h-auto my-24">
+<div block-name="home-page-about-us" class="container-md flex md:flex-row flex-col justify-center gap-x-[60px] lg:gap-x-[120px] gap-y-10 lg:gap-y-24 h-auto pb-[60px] lg:pb-[120px]">
     <div class="w-full md:w-[50%]">
-        <h5 class="heading2 font-semibold font-noto text-[#162834] ">
+        <h5 class="heading2 font-semibold font-noto leading-normal text-dark-blue ">
             <?= $homeTitle ?>
         </h5>
-        <div class="bg-[#A99066] w-[90px] h-[4px] my-2 rounded-lg"></div>
-        <p class="text-body-lg font-normal font-lato text-[#656363]"><?= $homeDescription ?></p>
+        <div class="bg-brown-1 w-[90px] h-[4px] my-[32px] rounded-lg"></div>
+        <p class="text-body-lg font-normal font-lato text-brown-3 leading-[30px]"><?= $homeDescription ?></p>
     </div>
     <div class="w-full md:w-[50%] min-h-full relative">
         <?php if ($HomeImage) : ?><img class="w-full h-full object-cover [clip-path:polygon(0_0,100%_0,100%_100%,20%_100%,0_70%)]" src="<?= $HomeImage['url'] ?>" alt="<?= $HomeImage['alt'] ?>" /> <?php endif; ?>
