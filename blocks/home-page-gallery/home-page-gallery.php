@@ -38,7 +38,7 @@ $image_array = !empty(get_field('home-page-gallery')) ? get_field('home-page-gal
                         </p>
                         <div class="bg-white my-2 opacity-0 translate-y-4 transition-all duration-500
                       group-hover:opacity-100 group-hover:translate-y-0 rounded-full">
-                            <?php if ($product_item['arrow']) : ?><img class="p-[2px] w-[16px] h-[16px]  object-cover object-center" src="<?= $product_item['arrow']['url'] ?>" alt="<?= $product_item['arrow']['alt'] ?>" /> <?php endif; ?>
+                            <img src="<?= get_template_directory_uri(); ?>/public/images/arrow2.png" class="p-[2px] w-[16px] h-[16px]  object-cover object-center" />
                         </div>
                     </div>
                 </div>

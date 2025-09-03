@@ -9,7 +9,7 @@ $headerLogo = get_field('header_logo', 'option');
 ?>
 
 <header id="header" x-header :class="$store.header.isScrollDown ? 'scrolled-down' : 'scrolled-up'">
-   <div class="hidden  py-6 px-[100px] lg:flex justify-between items-center bg-dark-blue">
+   <div class="hidden  py-6 px-[40px] xl:px-[100px] lg:flex justify-between items-center bg-dark-blue">
       <a href="<?php echo home_url(); ?>">
          <?php
          if (!empty($headerLogo)): ?>
