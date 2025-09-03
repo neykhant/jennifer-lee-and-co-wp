@@ -13,7 +13,7 @@ $homeTextGalleryList = !empty(get_field('home-page-text-gallery-list')) ? get_fi
 
 ?>
 
-<div block-name="home-our-advantage" class="py-[40px] sm:py-[60px] 2xl:py-[120px] container-md relative h-auto w-full flex justify-center items-center">
+<div block-name="home-advantage-card" class="container m-auto py-[40px] sm:py-[60px] 2xl:py-[120px] container-md relative h-auto w-full flex justify-center items-center">
     <?php if ($HomeTextGalleryImage) : ?><img class="absolute inset-0 w-full h-full object-cover" src="<?= $HomeTextGalleryImage['url'] ?>" alt="<?= $HomeTextGalleryImage['alt'] ?>" /> <?php endif; ?>
     <div class=" mx-auto relative z-10 flex justify-center items-center h-full text-white">
         <div class=" flex justify-center items-center flex-col h-full">

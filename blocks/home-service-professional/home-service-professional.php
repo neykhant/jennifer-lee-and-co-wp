@@ -13,7 +13,7 @@ $homeFooterBannerList = !empty(get_field('home-page-footer-banner-list')) ? get_
 
 ?>
 
-<div class=" container-lg py-[60px] lg:py-[120px] flex justify-center items-center flex-col gap-14">
+<div block-name="home-service-professional" class="container m-auto container-lg py-[60px] lg:py-[120px] flex justify-center items-center flex-col gap-14">
     <div class="flex justify-center items-center flex-col">
         <h2 class="text-dark-blue heading2 font-noto font-bold leading-normal"><?= $homeFooterBannerTitle ?></h2>
         <div class="bg-brown-1 w-[90px] h-[4px] my-8 rounded-lg"></div>
