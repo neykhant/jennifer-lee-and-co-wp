@@ -12,8 +12,8 @@ $image_array = !empty(get_field('welfare-list')) ? get_field('welfare-list') : [
 
 ?>
 
-<div>
-    <div class="container-md py-[40px] lg:py-[80px] bg-[rgba(230,230,230,0.40)] mt-[0px] flex flex-col items-start justify-center gap-[60px]">
+<div block-name="about-welfare" class="container m-auto sm:max-w-none sm:px-0 bg-[rgba(230,230,230,0.40)]">
+    <div class="container-md py-[40px] lg:py-[80px]  mt-[0px] flex flex-col items-start justify-center gap-[60px]">
         <div class="flex flex-col justify-between items-start gap-[10px] lg:gap-[20px]">
             <p class=" flex-[1_0_0] text-nowrap heading4 font-semibold font-noto text-dark-blue leading-[54px]"><?= $title ?></p>
             <p class="text-body-text font-lato font-normal text-body-lg leading-[30px]"><?= $description ?></p>
@@ -49,6 +49,5 @@ $image_array = !empty(get_field('welfare-list')) ? get_field('welfare-list') : [
         </div>
     </div>
     <div>
-
     </div>
 </div>

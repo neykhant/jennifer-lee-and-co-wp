@@ -23,7 +23,7 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
 <!-- <?php echo $homeFooterBannerFormTitle; ?> -->
 
 
-<div block-name="home-contact-us" class=" min-h-screen grid grid-cols-1 xl:grid-cols-2">
+<div block-name="home-contact-us" class="container m-auto sm:max-w-none sm:px-0 bg-light-blue lg:bg-none min-h-screen grid grid-cols-1 xl:grid-cols-2">
     <!-- Background with linear-gradient + image -->
     <div
         class="container-mlg h-full bg-cover bg-no-repeat bg-center py-[60px] xl:py-[120px]"
@@ -71,7 +71,7 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
                                 </a>
                             </div>
                             <div class="flex flex-row justify-center items-center gap-2">
-                                <img class="w-[15px]text-body-3 h-[15px] object-cover" src="<?= $product_item['location-icon']['url'] ?>" alt="<?= $product_item['location-icon']['alt'] ?>">
+                                <img class="w-[16px] text-body-3 h-[18px] object-cover" src="<?= $product_item['location-icon']['url'] ?>" alt="<?= $product_item['location-icon']['alt'] ?>">
                                 <h6 class="text-body-sm leading-[24px] font-normal font-lato"><?= $product_item['location'] ?></h6>
                             </div>
                         </div>
