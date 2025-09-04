@@ -48,7 +48,18 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
             <div class="flex flex-col justify-center items-start mb-[60px] w-full  gap-[60px]">
                 <?php foreach ($homeFooterLocationList as $index => $product_item): ?>
                     <div class="flex justify-start items-start flex-col xl:flex-row gap-6">
-                        <img class="w-[300px] max-h-[214px] object-cover" src="<?= $product_item['image']['url'] ?>" alt="<?= $product_item['image']['alt'] ?>">
+                        <div class="relative w-full max-w-[300px] h-[214px] max-h-[215px] overflow-hidden">
+                            <iframe
+                                class="w-full h-full"
+                                src="<?= $product_item['image']['url'] ?>"
+                                style="border:0;"
+                                allowfullscreen=""
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+
+                        <!-- <img class="max-w-[300px] max-h-[214px] object-cover" src="<?= $product_item['image']['url'] ?>" alt="<?= $product_item['image']['alt'] ?>"> -->
                         <div class="flex flex-col gap-2 justify-center items-start">
                             <h4 class="heading5 font-noto font-semibold leading-normal "><?= $product_item['title'] ?></h4>
                             <div class="flex flex-row justify-center items-center gap-2">

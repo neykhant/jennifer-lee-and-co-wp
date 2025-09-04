@@ -136,14 +136,21 @@
     /* gap: 120px; */
   }
 }
+.footer-menu-menu-container .menu-item.menu-item-type-custom {
+  @apply mb-[20px] lg:mb-0  mr-[20px] lg:mr-[120px] last:mr-0;
+}
 
-.footer-menu-menu-container .menu-item {
+.footer-menu-menu-container li.menu-item.menu-item-type-custom > a{
+  margin-bottom: 20px !important;
+  /* @apply mb-[10px] lg:mb-[20px]; */
+}
+
+.footer-menu-menu-container .menu-item .sub-menu .menu-item {
   /* khant */
   display: flex;
   flex-direction: column;
   gap: 8px !important;
   align-items: start !important;
-  @apply mb-[20px] lg:mb-0  mr-[20px] lg:mr-[60px] last:mr-0;
 }
 
 
