@@ -11,44 +11,57 @@ $image_array = !empty(get_field('our-team-card-list')) ? get_field('our-team-car
 
 ?>
 
-<div class="flex flex-col justify-between items-center container-sm gap-[60px] lg:gap-[120px] mt-[120px] mb-[60px] lg:mb-[120px]">
-    <?php foreach ($image_array as $index => $product_item): ?>
-        <div class=" flex flex-col lg:flex-row justify-center items-center gap-[40px] xl:gap-[80px] <?= $index === 0 ? '' : '' ?>">
-            <?php if ($product_item['image']) : ?> <img class="w-[441px] aspect-[2/3] h-[660px] object-cover" src="<?= $product_item['image']['url'] ?>" alt="<?= $product_item['image']['alt'] ?>" /><?php endif; ?>
-            <div class="flex flex-col px-[20px] xl:px-[40px] py-[40px] lg:py-[96px] gap-[40px] xl:gap-[80px]">
-                <div class="flex flex-col gap-[20px]">
-                    <h5 class="font-semibold font-noto text-eye-brow leading-[26px] text-brown-2">
-                        <?= $product_item['title'] ?>
-                    </h5>
-                    <p class="font-semibold font-noto heading5 leading-normal text-dark-blue">
-                        <?= $product_item['name'] ?>
-                    </p>
-                    <p class="mt-2
-                           font-normal font-lato text-body-md leading-[27px] text-body-text">
-                        <?= $product_item['description'] ?>
-                    </p>
+<div block-name="our-team-card-list" class="container mx-auto">
+    <div class="flex flex-col justify-between items-center container-sm mt-[15px] md:mt-[60px] xl:mt-[120px] mb-[10px] md:mb-[20px] lg:mb-[60px] xl:mb-[120px]">
+        <?php foreach ($image_array as $index => $product_item): ?>
+            <div class="flex flex-col justify-between items-center w-full">
+                <div class=" flex flex-col xl:flex-row justify-center md:items-center xl:items-stretch 
+                <?= $index === 0
+                    ? 'mb-[20px] xl:mb-[60px]  '
+                    : ($index === count($image_array) - 1
+                        ? 'mt-[30px] xl:mt-[60px]'
+                        : 'my-[20px] xl:my-[60px]') ?>">
+                    <?php if ($product_item['image']) : ?> <img class="flex-1 mb-[10px] lg:mb-0 mr-0 lg:mr-[20px] xl:mr-[60px] w-[441px] h-auto object-cover" src="<?= $product_item['image']['url'] ?>" alt="<?= $product_item['image']['alt'] ?>" /><?php endif; ?>
+                    <div class=" flex flex-col px-[20px] <?= $index === 0 ? 'bg-light-blue' : '' ?> xl:px-[40px] py-[20px] md:py-[40px] xl:py-[95px]">
+                        <div class="flex flex-col gap-[20px]">
+                            <h5 class="font-semibold font-noto text-eye-brow leading-[26px] text-brown-2">
+                                <?= $product_item['title'] ?>
+                            </h5>
+                            <p class="font-semibold font-noto heading5 leading-normal text-dark-blue">
+                                <?= $product_item['name'] ?>
+                            </p>
+                            <p class="mt-2
+                                   font-normal font-lato text-body-md leading-[27px] text-body-text">
+                                <?= $product_item['description'] ?>
+                            </p>
 
+                        </div>
+                        <div class="w-full h-[2px] bg-light-grey my-[20px] md:my-[40px] xl:my-[70px]"></div>
+                        <div class="flex flex-col gap-[5px]">
+                            <p class="mt-1
+                                   font-normal font-noto text-eye-brow leading-[27px] text-black-400">
+                                <?= $product_item['education'] ?>
+                            </p>
+                            <p class="mt-1
+                                   font-normal font-lato text-body-md leading-[27px] capitalize text-body-text">
+                                <?= $product_item['education_1'] ?>
+                            </p>
+                            <p class="mt-1
+                                   font-normal font-lato text-body-md leading-[27px] capitalize text-body-text">
+                                <?= $product_item['education_2'] ?>
+                            </p>
+                            <p class="mt-1
+                                   font-normal font-lato text-body-md leading-[27px] capitalize text-body-text">
+                                <?= $product_item['education_3'] ?>
+                            </p>
+                        </div>
+                    </div>
                 </div>
-                <div class="flex flex-col gap-[5px]">
-                    <p class="mt-1
-                           font-normal font-noto text-eye-brow leading-[27px] text-black-400">
-                        <?= $product_item['education'] ?>
-                    </p>
-                    <p class="mt-1
-                           font-normal font-lato text-body-md leading-[27px] capitalize text-body-text">
-                        <?= $product_item['education_1'] ?>
-                    </p>
-                    <p class="mt-1
-                           font-normal font-lato text-body-md leading-[27px] capitalize text-body-text">
-                        <?= $product_item['education_2'] ?>
-                    </p>
-                    <p class="mt-1
-                           font-normal font-lato text-body-md leading-[27px] capitalize text-body-text">
-                        <?= $product_item['education_3'] ?>
-                    </p>
-                </div>
+                <?php if ($index !== array_key_last($image_array)): ?>
+                    <div class="w-full h-[2px] bg-light-blue"></div>
+                <?php endif; ?>
+
             </div>
-        </div>
-    <?php endforeach; ?>
+        <?php endforeach; ?>
+    </div>
 </div>
-

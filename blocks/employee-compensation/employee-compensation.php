@@ -27,7 +27,6 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
             <div class="bg-brown-1 w-[90px] h-[4px] my-10 rounded-lg"></div>
         </div>
     </div>
-
     <?php include get_template_directory() . '/blocks/common/employee-container/employee-container-start.php'; ?>
 
     <?php include get_template_directory() . '/blocks/common/employee-dropdown/employee-dropdown.php';

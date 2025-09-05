@@ -34,12 +34,12 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
     <?php include get_template_directory() . '/blocks/common/employee-dropdown/employee-dropdown.php';
     renderDropdown("Select", $menuList, "menu1");
     ?>
-    <div class="flex flex-col justify-between items-start gap-[24px] col-span-full lg:col-span-9 lg:pr-[80px] lg:border-r-2 lg:border-r-light-grey">
-        <div class="heading5  w-full text-start px-[24px] py-[16px] font-semibold text-dark-blue font-noto bg-light-grey"><?= $heading ?></div>
-        <div class="px-[24px] flex flex-col gap-[24px] w-full">
+    <div class="flex flex-col justify-between items-start gap-[14px] lg:gap-[24px] col-span-full lg:col-span-9 lg:pr-[80px] lg:border-r-2 lg:border-r-light-grey">
+        <div class="heading5  w-full text-start px-[14px] xl:px-[24px] py-[10px] lg:py-[16px] font-semibold text-dark-blue font-noto bg-light-grey"><?= $heading ?></div>
+        <div class="px-[14px] xl:px-[24px] flex flex-col gap-[24px] w-full">
             <p class="text-body-lg font-normal leading-[30px] text-body-text px-[0px]"><?= $subHeading ?></p>
         </div>
-        <div class=" w-full text-start bg-light-grey font-noto heading5 px-[24px] py-[16px] font-semibold ">
+        <div class=" w-full text-start bg-light-grey font-noto heading5 px-[14px] xl:px-[24px] py-[10px] xl:py-[16px] font-semibold ">
             <?= $heading2 ?>
         </div>
         <div class="w-full grid grid-cols-1 md:grid-cols-2 gap-[20px]">
