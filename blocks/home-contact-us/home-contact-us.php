@@ -23,7 +23,7 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
 <!-- <?php echo $homeFooterBannerFormTitle; ?> -->
 
 
-<div block-name="home-contact-us" class=" min-h-screen grid grid-cols-1 xl:grid-cols-2">
+<div block-name="home-contact-us" class="container m-auto  xl:px-0 min-h-screen grid grid-cols-1 xl:grid-cols-2">
     <!-- Background with linear-gradient + image -->
     <div
         class="container-mlg h-full bg-cover bg-no-repeat bg-center py-[20px] lg:py-[60px] xl:py-[120px]"
@@ -46,10 +46,10 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
                     </a>
                     <!-- <p class="heading3 font-noto font-semibold leading-[60px] whitespace-nowrap"><?= $homeFooterBannerFormInfoPhoneNo ?></p> -->
                 </div>
-                <div class="flex flex-col justify-center items-start mb-[30px] xl:mb-[60px] w-full gap-[30px] xl:gap-[60px]">
+                <div class="flex flex-col justify-center items-start mb-4 md:mb-[30px] xl:mb-[60px] w-full ">
                     <?php foreach ($homeFooterLocationList as $index => $product_item): ?>
-                        <div class="flex justify-start items-start flex-col xl:flex-row gap-6">
-                            <div class="relative w-full max-w-[300px] h-[214px] max-h-[215px] overflow-hidden">
+                        <div class="flex justify-start items-start flex-col xl:flex-row mb-2 md:mb-5 xl:mb-12 last:mb-0">
+                            <div class="relative w-full max-w-[300px] h-[214px] max-h-[215px] overflow-hidden mr-2 md:mr-4 xl:mr-6 last:mr-0">
                                 <iframe
                                     class="w-full h-full"
                                     src="<?= $product_item['location-link'] ?>"
@@ -93,8 +93,8 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
     </div>
 
     <!-- Right side -->
-    <div class="container m-auto h-full sm:max-w-none sm:px-0 bg-light-blue lg:bg-none">
-        <div class="flex justify-center items-start xl:items-start py-[60px] xl:py-[120px] container-mlg bg-light-blue">
+    <div class=" h-full sm:max-w-none sm:px-0 bg-light-blue lg:bg-none">
+        <div class="flex justify-center items-start xl:items-start py-8 md:py-[60px] xl:py-[120px] container-mlg bg-light-blue">
             <!-- Your right side content -->
             <div class="right-form-column w-full " id="contactUs-form">
                 <?= ($form_id) ? do_shortcode('[wpforms id="' . $form_id . '"]') : '' ?>

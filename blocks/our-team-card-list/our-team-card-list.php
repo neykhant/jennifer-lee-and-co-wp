@@ -15,14 +15,15 @@ $image_array = !empty(get_field('our-team-card-list')) ? get_field('our-team-car
     <div class="flex flex-col justify-between items-center container-sm mt-[15px] md:mt-[60px] xl:mt-[120px] mb-[10px] md:mb-[20px] lg:mb-[60px] xl:mb-[120px]">
         <?php foreach ($image_array as $index => $product_item): ?>
             <div class="flex flex-col justify-between items-center w-full">
-                <div class=" flex flex-col xl:flex-row justify-center md:items-center xl:items-stretch 
+                <div class="<?= $index === 0 ? 'xl:bg-light-blue' : '' ?> flex flex-col xl:flex-row justify-center md:items-center xl:items-stretch 
                 <?= $index === 0
                     ? 'mb-[20px] xl:mb-[60px]  '
                     : ($index === count($image_array) - 1
                         ? 'mt-[30px] xl:mt-[60px]'
                         : 'my-[20px] xl:my-[60px]') ?>">
-                    <?php if ($product_item['image']) : ?> <img class="flex-1 mb-[10px] lg:mb-0 mr-0 lg:mr-[20px] xl:mr-[60px] w-[441px] h-auto object-cover" src="<?= $product_item['image']['url'] ?>" alt="<?= $product_item['image']['alt'] ?>" /><?php endif; ?>
-                    <div class=" flex flex-col px-[20px] <?= $index === 0 ? 'bg-light-blue' : '' ?> xl:px-[40px] py-[20px] md:py-[40px] xl:py-[95px]">
+                    <?php if ($product_item['image']) : ?> <img class="flex-1 mb-[10px] lg:mb-[0px] mr-0 xl:mr-[20px] 2xl:mr-[60px] w-full max-w-[441px] h-auto object-cover" src="<?= $product_item['image']['url'] ?>" alt="<?= $product_item['image']['alt'] ?>" /><?php endif; ?>
+                        <!--  -->
+                    <div class="<?= $index === 0 ? 'bg-light-blue' : '' ?> flex flex-col px-[20px]  xl:px-[40px] py-[20px] md:py-[40px] xl:py-[95px]">
                         <div class="flex flex-col gap-[20px]">
                             <h5 class="font-semibold font-noto text-eye-brow leading-[26px] text-brown-2">
                                 <?= $product_item['title'] ?>

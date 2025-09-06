@@ -50,27 +50,6 @@
             "append": ""
         },
         {
-            "key": "field_68ad6fea6c642",
-            "label": "content-title",
-            "name": "content-title",
-            "aria-label": "",
-            "type": "text",
-            "instructions": "",
-            "required": 0,
-            "conditional_logic": 0,
-            "wrapper": {
-                "width": "",
-                "class": "",
-                "id": ""
-            },
-            "default_value": "",
-            "maxlength": "",
-            "allow_in_bindings": 0,
-            "placeholder": "",
-            "prepend": "",
-            "append": ""
-        },
-        {
             "key": "field_68ad6ff46c643",
             "label": "content-list",
             "name": "content-list",
@@ -157,5 +136,5 @@
     "active": true,
     "description": "",
     "show_in_rest": 0,
-    "modified": 1756198649
+    "modified": 1757143322
 }

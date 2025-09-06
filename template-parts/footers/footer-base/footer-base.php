@@ -5,18 +5,19 @@
  */
 
 $footerLogo = get_field('footer-logo', 'option');
+$copyRight = get_field('copy_right_text', 'option');
 
 ?>
-
+<!-- sm:max-w-none sm:px-0 -->
 <footer>
-    <div class="container m-auto sm:max-w-none sm:px-0 bg-dark-blue lg:bg-none">
+    <div class=" bg-dark-blue lg:bg-none">
         <div class="container-md flex flex-col py-[30px] lg:py-[60px] bg-dark-blue">
             <div class="flex flex-col md:flex-row justify-between items-center sm:items-start mb-[12] md:mb-[22px] xl:mb-[44px]">
-                <div>
+                <div class="xl:mr-6 md:mr-3 mr-0 ">
                     <a href="<?php echo home_url(); ?>">
                         <?php
                         if (!empty($footerLogo)): ?>
-                            <img src="<?php echo esc_url($footerLogo['url']); ?>" alt="<?php echo esc_attr($footerLogo['alt']); ?>" class="w-[200px] sm:w-[250px] md:w-[350px] lg:w-[429px] h-auto" />
+                            <img src="<?php echo esc_url($footerLogo['url']); ?>" alt="<?php echo esc_attr($footerLogo['alt']); ?>" class="md::w-[250px] w-[150px] lg:w-[429px] h-auto" />
                         <?php endif; ?>
                     </a>
                 </div>
@@ -34,13 +35,10 @@ $footerLogo = get_field('footer-logo', 'option');
                         ); ?>
                     </nav>
                 </div>
-
-
-
-
             </div>
+            <div class="mx-auto w-full max-w-[1560px] bg-[rgba(255,255,255,0.20)] h-[1px] mb-2 xl:mb-5"></div>
             <div class="text-body-sm font-lato font-normal leading-[24px] text-white">
-                <span class="">Jennifer Lee & Co., Solicitors © Copyright 2025 | </span> <span class="text-[rgba(255,255,255,0.50)]">由Visible One設計 </span> | 版權所有
+                <span class="copy-right"><?= $copyRight ?></span>
             </div>
         </div>
     </div>

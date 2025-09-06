@@ -10,13 +10,13 @@ $header_contact_link = !empty(get_field('header_contact_link', 'option')) ? get_
 ?>
 
 <header id="header" x-header :class="$store.header.isScrollDown ? 'scrolled-down' : 'scrolled-up'">
-
-
-   <div class="container mx-auto bg-dark-blue">
+   <div class=" bg-dark-blue">
       <div class="container-lg flex justify-between py-[21px]">
-         <a href="<?php echo home_url(); ?>" class="inline-flex items-center">
-            <?php if ($header_logo): ?><img class="max-w-[399px]" src="<?= $header_logo['url'] ?>" alt="<?= $header_logo['alt'] ?>" /> <?php endif; ?>
-         </a>
+         <div>
+            <a href="<?php echo home_url(); ?>" class="lg:inline-flex items-center hidden">
+               <?php if ($header_logo): ?><img class="xl:w-[399px] md:w-[300px] w-[250px] max-w-[399px]" src="<?= $header_logo['url'] ?>" alt="<?= $header_logo['alt'] ?>" /> <?php endif; ?>
+            </a>
+         </div>
 
          <div class="hidden lg:!flex px-5 xs:px-10 lg:px-0 lg:ml-5 zr-menu-wrapper">
             <div class="py-5 w-full block lg:hidden zr-menu-close">
@@ -167,4 +167,42 @@ $header_contact_link = !empty(get_field('header_contact_link', 'option')) ? get_
 
 
    })
+
+   document.addEventListener("DOMContentLoaded", () => {
+      // Select the 2nd top-level menu item
+      const secondMenu = document.querySelector(
+         ".primary-menu-menu-container > .menu-item:nth-child(2)"
+      );
+
+      // Select its <a> directly (no class needed)
+      const secondMenuLink = document.querySelector(
+         ".primary-menu-menu-container > .menu-item:nth-child(2) > a"
+      );
+
+      if (secondMenu && secondMenuLink) {
+         secondMenuLink.addEventListener("click", (e) => {
+            e.preventDefault(); // stop navigation
+            secondMenu.classList.toggle("open"); // toggle class to show/hide submenu
+         });
+      }
+   });
+
+     document.addEventListener("DOMContentLoaded", () => {
+      // Select the 2nd top-level menu item
+      const secondMenu = document.querySelector(
+         ".primary-menu-menu-container > .menu-item:nth-child(3)"
+      );
+
+      // Select its <a> directly (no class needed)
+      // const secondMenuLink = document.querySelector(
+      //    ".primary-menu-menu-container > .menu-item:nth-child(3) > a"
+      // );
+
+      // if (secondMenu && secondMenuLink) {
+      //    secondMenuLink.addEventListener("click", (e) => {
+      //       e.preventDefault(); // stop navigation
+      //       secondMenu.classList.toggle("open"); // toggle class to show/hide submenu
+      //    });
+      // }
+   });
 </script>

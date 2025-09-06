@@ -25,19 +25,18 @@ $contents = !empty(get_field('content-list')) ? get_field('content-list') : [];
             <div class="bg-brown-1 w-[90px] h-[4px] my-10 rounded-lg"></div>
         </div>
     </div>
-    <div class="container sm:max-w-none sm:px-0">
-        <div class="container-smm flex justify-center">
-            <div class="max-w-[1500px] flex flex-col justify-between items-start gap-[20px] lg:gap-[40px] py-[40px] lg:py-[80px]">
-                <div class="flex flex-col justify-center items-start gap-[10px]">
-                    <div class="text-body-lg font-lato font-normal leading-[30px] text-body-text"><?= $heading ?></div>
-                </div>
-                <?php foreach ($contents as $index => $product_item): ?>
-                    <div class="flex flex-col justify-center items-start gap-[10px]">
-                        <div class="sub-heading1 text-black leading-[36px] uppercase font-bold font-noto"><?= $product_item['title']; ?></div>
-                        <div class="text-body-lg copyright-section font-lato leading-[30px] font-normal text-body-text"><?= $product_item['description']; ?></div>
-                    </div>
-                <?php endforeach; ?>
-            </div>
-        </div>
+    <?php include get_template_directory() . '/blocks/common/others/other-container-start.php'; ?>
+
+    <div class="flex flex-col justify-center items-start xl:mb-10 md:mb-5 mb-2">
+        <div class="text-body-lg font-lato font-normal leading-[30px] text-body-text"><?= $heading ?></div>
     </div>
+    <?php foreach ($contents as $index => $product_item): ?>
+        <div class="flex flex-col justify-center items-start mb-2 md:mb-5 xl:mb-10 last:mb-0">
+            <div class="sub-heading1 mb-1 xl:mb-[10px] text-black leading-[36px] uppercase font-bold font-noto"><?= $product_item['title']; ?></div>
+            <div class="text-body-lg copyright-section font-lato leading-[30px] font-normal text-body-text"><?= $product_item['description']; ?></div>
+        </div>
+    <?php endforeach; ?>
+
+    <?php include get_template_directory() . '/blocks/common/others/other-container-end.php'; ?>
+
 </div>

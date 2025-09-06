@@ -12,7 +12,7 @@ $HomeImage = !empty(get_field('home-page-gallery-image')) ? get_field('home-page
 
 ?>
 
-<div block-name="home-page-about-us" class="container m-auto container-md flex md:flex-row flex-col justify-center gap-x-[60px] lg:gap-x-[120px] gap-y-10 lg:gap-y-24 h-auto pb-[60px] lg:pb-[120px]">
+<div block-name="home-page-about-us" class="container m-auto container-sm flex md:flex-row flex-col justify-center gap-x-[60px] lg:gap-x-[120px] gap-y-10 lg:gap-y-24 h-auto pb-[60px] lg:pb-[120px]">
     <div class="w-full md:w-[50%]">
         <h5 class="heading2 font-semibold font-noto leading-normal text-dark-blue ">
             <?= $homeTitle ?>

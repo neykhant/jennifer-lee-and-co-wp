@@ -18,15 +18,10 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
 ?>
 
 <div block-name="employee-compensation">
-    <div class="bg-gradient-to-r from-black/70 to-black/70 w-full min-h-[400px] relative flex justify-center">
-        <?php if ($image) : ?>
-            <img class="absolute h-full w-full object-cover mix-blend-overlay opacity-90 " src="<?= $image['url'] ?>" alt="<?= $image['alt'] ?>" />
-        <?php endif; ?>
-        <div class="flex justify-center items-center flex-col">
-            <h2 class="heading1 font-bold text-white text-center font-noto "><?= $title ?></h2>
-            <div class="bg-brown-1 w-[90px] h-[4px] my-10 rounded-lg"></div>
-        </div>
-    </div>
+    <?php include get_template_directory() . '/blocks/common/others/banner/other-page-banner.php';
+    render_page_banner($image, $title);
+    ?>
+
     <?php include get_template_directory() . '/blocks/common/employee-container/employee-container-start.php'; ?>
 
     <?php include get_template_directory() . '/blocks/common/employee-dropdown/employee-dropdown.php';
