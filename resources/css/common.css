@@ -53,26 +53,26 @@
   padding: 16px 24px !important;
 } */
 
-.primary-menu-menu-container {
+/* .primary-menu-menu-container {
   display: flex;
   flex-direction: row;
   gap: 40px !important;
   color: #fff;
   align-items: center !important;
-}
+} */
 
-.primary-menu-menu-container li a {
+/* .primary-menu-menu-container li a {
   @apply text-menu font-lato font-medium leading-[30px];
 }
 .primary-menu-menu-container,
 .menu-item {
   position: relative;
   @apply text-menu font-lato leading-[30px] font-medium;
-}
+} */
 
-.primary-menu-menu-container .menu-item .sub-menu {
-  display: none;
-  opacity: 0;
+/* .primary-menu-menu-container .menu-item .sub-menu {
+  display: block;
+  opacity: 1;
   transition: opacity 0.8s ease, transform 0.5s ease;
 }
 
@@ -83,7 +83,7 @@
   z-index: 999;
   padding: 32px 40px !important;
   @apply text-black text-menu font-lato leading-[30px] capitalize font-medium;
-  top: 30px;
+  top: 50px;
   left: 50%;
   transform: translateX(-50%) translateY(10px);
   display: flex !important;
@@ -97,11 +97,7 @@
   opacity: 1;
   transform: translateX(-50%) translateY(0);
   pointer-events: auto;
-}
-
-.primary-menu-menu-container .menu-item:hover > .sub-menu li {
-  @apply text-black text-menu font-lato leading-[30px] capitalize font-medium;
-}
+} */
 
 @media (min-width: 1024px) {
   #menu-item-1141 {
@@ -137,10 +133,10 @@
   }
 }
 .footer-menu-menu-container .menu-item.menu-item-type-custom {
-  @apply mb-[20px] lg:mb-0  mr-[20px] lg:mr-[120px] last:mr-0;
+  @apply mb-[20px] lg:mb-0  mr-[20px] lg:mr-[100px] xl:mr-[120px] last:mr-0;
 }
 
-.footer-menu-menu-container li.menu-item.menu-item-type-custom > a{
+.footer-menu-menu-container li.menu-item.menu-item-type-custom > a {
   margin-bottom: 20px !important;
   /* @apply mb-[10px] lg:mb-[20px]; */
 }
@@ -153,33 +149,50 @@
   align-items: start !important;
 }
 
-
-
 .footer-menu-menu-container .sub-menu {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   column-gap: 60px;
   white-space: nowrap;
+  margin-top: 20px;
 }
 
 .footer-menu-menu-container #menu-item-1186 .sub-menu {
   display: grid !important;
   grid-template-columns: repeat(1, 1fr) !important;
-  gap: 10px;
-  /* @apply mr-[20px] lg:mr-[120px]; */
   white-space: nowrap;
+}
+
+.footer-menu-menu-container #menu-item-1186 .sub-menu .menu-item {
+  display: grid !important;
+  grid-template-columns: repeat(1, 1fr) !important;
+  margin-bottom: 10px;
+  white-space: nowrap;
+}
+.footer-menu-menu-container #menu-item-1186 .sub-menu .menu-item:last-child {
+  margin-bottom: 0px;
+}
+
+.footer-menu-menu-container #menu-item-1175 .sub-menu .menu-item {
+  margin-bottom: 10px;
 }
 
 .footer-menu-menu-container #menu-item-1190 .sub-menu {
   display: grid !important;
   grid-template-columns: repeat(1, 1fr) !important;
-  gap: 10px;
   white-space: nowrap;
 }
 
-.footer-menu-menu-container .menu-item a{
-  @apply font-noto font-bold sub-heading3 leading-[30px] capitalize;
+.footer-menu-menu-container #menu-item-1190 .sub-menu .menu-item {
+  margin-bottom: 10px !important;
+}
 
+.footer-menu-menu-container #menu-item-1190 .sub-menu .menu-item:last-child {
+  margin-bottom: 0px !important;
+}
+
+.footer-menu-menu-container .menu-item a {
+  @apply font-noto font-bold sub-heading3 leading-[30px] capitalize;
 }
 
 .footer-menu-menu-container .sub-menu li a {
@@ -267,9 +280,22 @@ ul.custom-list > li {
   border: 1px solid #a99066 !important;
   background: #fff;
   outline: none !important;
+  box-shadow: none !important;
 }
 
-.choices.wpforms-field-row.wpforms-field-medium.is-focused.is-open{
+.wpforms-field-medium:focus-visible {
+  border: 1px solid #a99066 !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.wpforms-field-medium:focus-within {
+  border: 1px solid #a99066 !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.choices.wpforms-field-row.wpforms-field-medium.is-focused.is-open {
   border: 1px solid #a99066 !important;
   border-color: #a99066;
 }
@@ -280,22 +306,66 @@ ul.custom-list > li {
   outline: none !important;
 }
 
-.choices__list choices__list--dropdown.is_active{
+.choices__list choices__list--dropdown.is_active {
   border: 3px solid #a99066 !important;
   border-color: #a99066;
   outline: none !important;
+}
+
+.choices__list .choices__item{
+  font-size: 16px !important;
+  font-weight: 400 !important;
+  line-height: 24px !important;
+  font-family: "Lato", sans-serif !important;
+}
+
+.choices__list .choices__item.is-highlighted {
+  /* @apply bg-[rgba(169,144,102,0.20)]; */
+  background-color: rgba(169,144,102,0.20) !important; 
+  color: #232323 !important;
+}
+
+.wpforms-container-full
+  .wpforms-form
+  .wpforms-field.wpforms-field-select-style-modern
+  .choices
+  .choices__inner
+  .choices__list--multiple
+  .choices__item {
+  background-color: #E6E6E6 !important;
+  color: #232323 !important;
+  font-size: 16px !important;
+  border: none !important;
+  outline: none !important;
+}
+
+.wpforms-container .wpforms-form .choices[data-type*="select-multiple"] .choices__button{
+  background-color: black !important;
 
 }
 
-.choices__inner:focus{
+.choices__inner:focus {
   border: 1px solid #a99066 !important;
   background: #fff;
   outline: none !important;
   border-color: #a99066;
-
 }
 
-.choices.wpforms-field-row.wpforms-field-medium:focus{
+.choices__inner:focus-visible {
+  border: 1px solid #a99066 !important;
+  background: #fff;
+  outline: none !important;
+  border-color: #a99066;
+}
+
+.choices__inner:focus-within {
+  border: 1px solid #a99066 !important;
+  background: #fff;
+  outline: none !important;
+  border-color: #a99066;
+}
+
+.choices.wpforms-field-row.wpforms-field-medium:focus {
   border: 1px solid #a99066 !important;
   background: #fff;
   outline: none;
@@ -337,7 +407,7 @@ div.wpforms-container-full input[type="text"]:focus {
 /* choices wpforms-field-row wpforms-field-medium */
 
 .choices.wpforms-field-row.wpforms-field-medium.is-focused.is-open {
-  border: 1px solid #a99066 !important; 
+  border: 1px solid #a99066 !important;
   /* background-color: red !important; */
 }
 
@@ -360,3 +430,30 @@ div.wpforms-container-full button[type="submit"] {
 div.wpforms-container-full button[type="submit"]:hover {
   opacity: 0.8 !important;
 }
+
+/* Tailwind (via @apply in your CSS) */
+.primary-nav li {
+  @apply relative;
+}
+.primary-nav .sub-menu {
+  @apply hidden flex-col ml-4 lg:absolute lg:left-0 lg:mt-2 lg:bg-white lg:shadow-md lg:rounded-md;
+}
+
+#menu-item-1117 a {
+  pointer-events: none !important;
+  cursor: default !important;
+}
+
+#menu-item-1141 a {
+  pointer-events: none !important;
+  cursor: default !important;
+}
+
+/* 
+.menu-toggle {
+  display: none;             
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+} */

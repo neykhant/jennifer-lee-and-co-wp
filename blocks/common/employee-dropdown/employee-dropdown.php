@@ -18,12 +18,13 @@ function renderDropdown(
     // $menuClass = "w-full absolute mt-2 bg-white border border-gray-200 rounded-lg shadow-lg"
 ) {
     $dropdownId = $id ?? uniqid("dropdown_"); // unique id if not provided
+    $firstItem = !empty($menuList) ? reset($menuList) : null;
 ?>
     <div class="relative inline-block text-left my-5 lg:hidden">
         <button
             id="dropdownButton"
             class=" w-full px-4 py-2 bg-light-grey text-black rounded-lg shadow hover:bg-slate-200 focus:outline-none">
-            Select
+            <?= $firstItem['name']['title'] ?>
         </button>
         <div
             id="dropdownMenu"

@@ -9,21 +9,30 @@
 $floatingImageBtn = !empty(get_field('floating_btn_image')) ? get_field('floating_btn_image') : 'Your text here...';
 $floatingImageTex = !empty(get_field('floating_btn_text')) ? get_field('floating_btn_text') : 'Your text here...';
 $floatingImagePhone = !empty(get_field('floating_btn_phone_no')) ? get_field('floating_btn_phone_no') : 'Your text here...';
+$floatingWhatsappText = !empty(get_field('floating_button_whatsapp_text')) ? get_field('floating_button_whatsapp_text') : 'Your text here...';
 
+// echo '<script>';
+// echo 'console.log(' . json_encode($floatingWhatsappText) . ');';
+// echo '</script>';
 ?>
 
-<a href="tel:<?= $floatingImagePhone ?>">
+<a href="https://wa.me/<?= $floatingImagePhone ?>">
     <div
-        class=" fixed bottom-5  right-5 h-[72px] w-[279px] justify-around flex  items-center bg-dark-green z-50 text-white px-[16px] py-[12px] rounded-[8px] shadow-lg cursor-pointer hover:bg-green hover:text-medium transition bg-green-1 ">
-        <?php if ($floatingImageBtn) : ?>
-            <img class="mr-[10px] h-[48px] w-[48px] object-cover  bg-green-1 " src="<?= $floatingImageBtn['url'] ?>" alt="<?= $floatingImageBtn['alt'] ?>" />
-        <?php endif; ?>
-        <div class="flex flex-col text-body-lg font-lato justify-start  align-baseline">
-            <span class="font-bold font-lato text-body-lg leading-normal capitalize"><?= $floatingImageTex ?></span>
-            <div class="flex justify-center items-center">
-                <span class="font-bold font-lato text-body-lg leading-normal capitalize">Whatsapp
-                    <a href="tel:<?= $floatingImagePhone ?>"><?= $floatingImagePhone ?></a>
-                </span>
+        class=" fixed bottom-5  right-5   z-50 text-white  rounded-[8px] cursor-pointer  transition bg-green-1 ">
+        <div class="flex justify-center items-center px-[10px] py-[6px] xl:px-[16px] xl:py-[12px]">
+            <?php if ($floatingImageBtn) : ?>
+                <img class="mr-[10px] h-[40px] w-[40px] object-cover  bg-green-1 " src="<?= $floatingImageBtn['url'] ?>" alt="<?= $floatingImageBtn['alt'] ?>" />
+            <?php endif; ?>
+            <div class="flex flex-col text-body-lg font-lato justify-start  align-baseline">
+                <span class="font-bold font-lato text-body-lg leading-normal capitalize"><?= $floatingImageTex ?></span>
+                <div class="flex justify-center items-center">
+                    <span class="font-semibold font-lato text-body-lg leading-[30px] mr-2">
+                        <?= $floatingWhatsappText ?>
+                    </span>
+                    <span class="font-semibold font-lato text-body-lg leading-[30px]">
+                        <?= $floatingImagePhone ?>
+                    </span>
+                </div>
             </div>
         </div>
     </div>

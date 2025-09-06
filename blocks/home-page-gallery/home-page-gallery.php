@@ -41,6 +41,7 @@ $image_array = !empty(get_field('home-page-gallery')) ? get_field('home-page-gal
                 </div>
             </a>
         <?php endforeach; ?>
+        
     </div>
 
 </div>
