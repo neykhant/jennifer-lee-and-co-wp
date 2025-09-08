@@ -27,15 +27,23 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
 
 
 <div block-name="contact-us-section">
-    <div class="bg-gradient-to-r from-black/70 to-black/70 w-full min-h-[400px] relative flex justify-center">
+    <div class="bg-gradient-to-r from-black/70 to-black/90 w-full min-h-[400px] relative flex justify-center">
         <?php if ($image) : ?>
-            <img class="absolute h-full w-full object-cover mix-blend-overlay opacity-90 " src="<?= $image['url'] ?>" alt="<?= $image['alt'] ?>" />
+            <img class="absolute inset-0 h-full w-full object-cover " src="<?= $image['url'] ?>" alt="<?= $image['alt'] ?>" />
         <?php endif; ?>
-        <div class="flex justify-center items-center flex-col">
-            <h2 class="heading1 font-bold text-white text-center font-noto "><?= $title ?></h2>
+        <!-- Gradient overlay -->
+        <div class="absolute inset-0"
+            style="background: radial-gradient(50% 50% at 50% 50%, rgba(11, 19, 24, 0.20) 0%, rgba(11, 19, 24, 0.12) 100%), 
+                radial-gradient(50% 50% at 50% 50%, rgba(11, 19, 24, 0.60) 0%, rgba(11, 19, 24, 0.30) 100%);">
+        </div>
+
+        <!-- Content -->
+        <div class="relative flex flex-col justify-center items-center z-10">
+            <h2 class="heading1 font-bold text-white text-center font-noto"><?= $title ?></h2>
             <div class="bg-brown-1 w-[90px] h-[4px] my-10 rounded-lg"></div>
         </div>
     </div>
+
     <div class="container sm:max-w-none sm:px-0">
         <div class="container-sm grid grid-cols-1  py-[60px] lg:py-[120px]">
             <div class="w-full justify-between flex flex-col xl:flex-row items-stretch gap-[20px] lg:gap-[40px] col-span-full lg:col-span-12">
@@ -65,9 +73,16 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
                         </div>
 
                         <div class="w-full flex flex-col gap-[20px] p-[32px] bg-light-blue flex-1">
-                            <?php if ($product_item['location-image']) : ?>
-                                <img class=" h-[400px] w-full object-cover " src="<?= $product_item['location-image']['url'] ?>" alt="<?= $product_item['location-image']['alt'] ?>" />
-                            <?php endif; ?>
+                            <div class="relative w-full h-[214px] min-h-[399px] max-h-[400px] overflow-hidden ">
+                                <iframe
+                                    class="w-full h-full"
+                                    src="<?= $product_item['location_link'] ?>"
+                                    style="border:0;"
+                                    allowfullscreen=""
+                                    loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade">
+                                </iframe>
+                            </div>
                             <div class="sub-heading1 font-noto font-bold leading-[42px] text-black"><?= esc_html($product_item['location-title']) ?></div>
                             <div class="flex justify-start gap-[10px] items-center w-full">
                                 <?php if ($product_item['location-phone1-image']) : ?>
@@ -117,17 +132,18 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
         </div>
         </div> -->
     </div>
-     <div class="relative flex justify-center items-center py-[30px] lg:py-[60px]">
+    <div class="">
+        <div class="relative  flex justify-center items-center py-[30px] lg:py-[60px]">
             <?php if ($footerImage) : ?>
                 <img class="absolute h-full w-full object-cover filter blur-[2px] " src="<?= $footerImage['url'] ?>" alt="<?= $footerImage['alt'] ?>" />
             <?php endif; ?>
-            <!-- background: rgba(243, 241, 239, 0.70); -->
             <div class="absolute inset-0 bg-[rgba(243,241,239,0.70)]"></div>
-            <div class="relative flex justify-center items-center p-[30px] lg:p-[60px] w-[80%] lg:w-1/2 bg-white">
+            <div class="relative max-w-[1000px] flex justify-center items-center p-[30px] lg:p-[60px] w-[80%] lg:w-1/2 bg-white">
                 <!-- Your right side content -->
                 <div class="right-form-column w-full" id="contactUs-form">
                     <?= ($form_id) ? do_shortcode('[wpforms id="' . $form_id . '"]') : '' ?>
                 </div>
             </div>
         </div>
+    </div>
 </div>

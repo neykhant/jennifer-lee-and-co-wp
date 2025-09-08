@@ -19,15 +19,10 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
 ?>
 
 <div block-name="civil-litigation">
-    <div class="bg-gradient-to-r from-black/70 to-black/70 w-full min-h-[400px] relative flex justify-center">
-        <?php if ($image) : ?>
-            <img class="absolute h-full w-full object-cover mix-blend-overlay opacity-90 " src="<?= $image['url'] ?>" alt="<?= $image['alt'] ?>" />
-        <?php endif; ?>
-        <div class="flex justify-center items-center flex-col">
-            <h2 class="heading1 font-bold text-white text-center font-noto "><?= $title ?></h2>
-            <div class="bg-brown-1 w-[90px] h-[4px] my-10 rounded-lg"></div>
-        </div>
-    </div>
+
+    <?php include get_template_directory() . '/blocks/common/others/banner/other-page-banner.php';
+    render_page_banner($image, $title);
+    ?>
 
     <?php include get_template_directory() . '/blocks/common/employee-container/employee-container-start.php'; ?>
 
@@ -35,13 +30,20 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
     renderDropdown("Select", $menuList, "menu1");
     ?>
     <div class="flex flex-col justify-between items-start gap-[14px] lg:gap-[24px] col-span-full lg:col-span-9 lg:pr-[80px] lg:border-r-2 lg:border-r-light-grey">
-        <div class="heading5  w-full text-start px-[14px] xl:px-[24px] py-[10px] lg:py-[16px] font-semibold text-dark-blue font-noto bg-light-grey"><?= $heading ?></div>
+
+        <!-- <div class="heading5  w-full text-start px-[14px] xl:px-[24px] py-[10px] lg:py-[16px] font-semibold text-dark-blue font-noto bg-light-grey"><?= $heading ?></div>
         <div class="px-[14px] xl:px-[24px] flex flex-col gap-[24px] w-full">
             <p class="text-body-lg font-normal leading-[30px] text-body-text px-[0px]"><?= $subHeading ?></p>
         </div>
+
         <div class=" w-full text-start bg-light-grey font-noto heading5 px-[14px] xl:px-[24px] py-[10px] xl:py-[16px] font-semibold ">
             <?= $heading2 ?>
-        </div>
+        </div> -->
+
+        <?php include get_template_directory() . '/blocks/common/others/header/other-page-header.php';
+        render_page_header($heading, $subHeading, $heading2);
+        ?>
+
         <div class="w-full grid grid-cols-1 md:grid-cols-2 gap-[20px]">
             <?php foreach ($cards as $index => $product_item): ?>
                 <div class="p-[20px] lg:p-[40px] basis-[calc(50%-10px)] border border-light-grey ">

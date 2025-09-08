@@ -340,7 +340,8 @@ ul.custom-list > li {
 }
 
 .wpforms-container .wpforms-form .choices[data-type*="select-multiple"] .choices__button{
-  background-color: black !important;
+  /* background-color: fff !important; */
+  color:  black !important;
 
 }
 
@@ -439,21 +440,14 @@ div.wpforms-container-full button[type="submit"]:hover {
   @apply hidden flex-col ml-4 lg:absolute lg:left-0 lg:mt-2 lg:bg-white lg:shadow-md lg:rounded-md;
 }
 
-#menu-item-1117 a {
-  pointer-events: none !important;
-  cursor: default !important;
-}
+
 
 #menu-item-1141 a {
   pointer-events: none !important;
   cursor: default !important;
 }
 
-/* 
-.menu-toggle {
-  display: none;             
-  background: none;
-  border: none;
-  font-size: 24px;
-  cursor: pointer;
-} */
+div.wpforms-container .wpforms-form .choices[data-type*="select-multiple"] .choices__button{
+  margin-top: 5px !important;
+  background-color: #E6E6E6 !important;
+}

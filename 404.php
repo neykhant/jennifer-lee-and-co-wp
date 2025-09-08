@@ -23,21 +23,24 @@
 			<?php do_action('tailpress_content_start'); ?>
 
 			<?php
-					$image = !empty(get_field('not_found_image', 'option')) ? get_field('not_found_image', 'option') : [];
-					$title = !empty(get_field('not_found_title', 'option')) ? get_field('not_found_title', 'option') : [];
-					$description = !empty(get_field('not_found_description', 'option')) ? get_field('not_found_description', 'option') : [];
-					$button_text = !empty(get_field('not_found_button_text', 'option')) ? get_field('not_found_button_text', 'option') : [];
-					?>
+			$image = !empty(get_field('not_found_image', 'option')) ? get_field('not_found_image', 'option') : [];
+			$title = !empty(get_field('not_found_title', 'option')) ? get_field('not_found_title', 'option') : [];
+			$description = !empty(get_field('not_found_description', 'option')) ? get_field('not_found_description', 'option') : [];
+			$button_text = !empty(get_field('not_found_button_text', 'option')) ? get_field('not_found_button_text', 'option') : [];
+			?>
 
 			<main>
-				<div class="container-sm w-full h-[calc(100vh-150px)] flex flex-col xl:flex-row items-center justify-start xl:justify-between">
-					<?php if ($image) : ?>
-						<img class=" h-[500px] w-[625px] object-center object-cover " src="<?= $image['url'] ?>" alt="<?= $image['alt'] ?>" />
-					<?php endif; ?>
-					<div class="flex justify-start items-start flex-col gap-[20px]">
-						<h2 class="heading1 font-bold text-dark-blue text-center font-noto "><?= $title ?></h2>
-						<div class="text-body-lg font-lato font-normal w-full"><?= $description ?></div>
-						<button class="px-[24px] py-[16px] bg-brown-2 text-white text-button font-lato font-medium"><?= $button_text ?></button>
+				<div class="container container-sm m-auto sm:max-w-none sm:px-0 w-full flex justify-center items-center">
+					<div class=" w-full h-auto max-w-[1360px] flex flex-col xl:flex-row items-center justify-center">
+						<!-- h-[calc(100vh-150px)] -->
+						<?php if ($image) : ?>
+							<img class="mr-[0px] md:mr-[60px] xl:mr-[120px] h-auto w-[625px] object-center object-cover " src="<?= $image['url'] ?>" alt="<?= $image['alt'] ?>" />
+						<?php endif; ?>
+						<div class="flex justify-start items-start flex-col mb-5 md:mb-9 xl:mb-0">
+							<h2 class="heading1 font-bold text-dark-blue mb-2 xl:mb-5 text-center font-noto capitalize leading-normal"><?= $title ?></h2>
+							<div class="text-body-lg font-lato font-normal w-full mb-5 xl:mb-10 text-body-text"><?= $description ?></div>
+							<button class="px-6 py-4 bg-brown-2 hover:bg-brown-1 text-white text-button font-lato font-medium"><?= $button_text ?></button>
+						</div>
 					</div>
 				</div>
 			</main>

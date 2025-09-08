@@ -188,10 +188,10 @@
                 },
                 {
                     "key": "field_68b02e5843bca",
-                    "label": "location-image",
-                    "name": "location-image",
+                    "label": "location_link",
+                    "name": "location_link",
                     "aria-label": "",
-                    "type": "image",
+                    "type": "textarea",
                     "instructions": "",
                     "required": 0,
                     "conditional_logic": 0,
@@ -200,17 +200,12 @@
                         "class": "",
                         "id": ""
                     },
-                    "return_format": "array",
-                    "library": "all",
-                    "min_width": "",
-                    "min_height": "",
-                    "min_size": "",
-                    "max_width": "",
-                    "max_height": "",
-                    "max_size": "",
-                    "mime_types": "",
+                    "default_value": "",
+                    "maxlength": "",
                     "allow_in_bindings": 0,
-                    "preview_size": "medium",
+                    "rows": "",
+                    "placeholder": "",
+                    "new_lines": "",
                     "parent_repeater": "field_68b02c7a43bc4"
                 },
                 {
@@ -452,5 +447,5 @@
     "active": true,
     "description": "",
     "show_in_rest": 0,
-    "modified": 1756433222
+    "modified": 1757260755
 }
