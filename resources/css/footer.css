@@ -1,3 +1,25 @@
 .copy-right > p > a {
-    color: rgba(255, 255, 255, 0.50) !important;
+  color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.footer-menu-menu-container .menu-item.menu-item-type-custom {
+  @apply mb-[40px] lg:mb-0  mr-[10px] lg:mr-[100px] xl:mr-[120px] last:mr-0;
+}
+
+.footer-menu-menu-container .sub-menu li a {
+  @apply font-lato font-normal text-body-sm leading-[24px];
+}
+
+@media (max-width: 1023px) {
+  .footer-menu-menu-container .sub-menu li a {
+    @apply text-body-sm leading-[15px];
+  }
+
+  /* .footer-menu-menu-container .menu-item a {
+    @apply  leading-[21px];
+  } */
+}
+
+.footer-menu-menu-container .menu-item a {
+  @apply font-noto font-bold sub-heading3 leading-[30px] capitalize;
 }

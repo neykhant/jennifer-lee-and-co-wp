@@ -11,9 +11,9 @@ $header_contact_link = !empty(get_field('header_contact_link', 'option')) ? get_
 
 <header id="header" x-header :class="$store.header.isScrollDown ? 'scrolled-down' : 'scrolled-up'">
    <div class=" bg-dark-blue">
-      <div class="container-lg flex justify-between py-[21px]">
+      <div class="container-lg flex justify-between px-5 py-6">
          <div>
-            <a href="<?php echo home_url(); ?>" class="lg:inline-flex items-center hidden">
+            <a href="<?php echo home_url(); ?>" class="lg:inline-flex items-center">
                <?php if ($header_logo): ?><img class="xl:w-[399px] md:w-[300px] w-[250px] max-w-[399px]" src="<?= $header_logo['url'] ?>" alt="<?= $header_logo['alt'] ?>" /> <?php endif; ?>
             </a>
          </div>

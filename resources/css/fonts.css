@@ -52,6 +52,7 @@
   --sub-h1: 28;
   --sub-h2: 24;
   --sub-h3: 20;
+  --mobile-sub-h3: 22;
   --text-body-lg: 20;
   --text-menu: 20;
   --text-body-md: 18;
@@ -59,8 +60,10 @@
   --text-eye-brow: 16;
   --text-eye-brow-sm: 14;
   --text-button: 18;
+  --text-mobile-subheading: 17;
   --text-body-3: 16;
   --text-base: 16;
+  --text-mobile-base: 10;
 
   /* font sizes at --min-vw */
   --text-h1-min: 40;
@@ -71,16 +74,19 @@
   --sub-h1-min: calc(var(--sub-h1) * 0.75);
   --sub-h2-min: calc(var(--sub-h2) * 0.75);
   --sub-h3-min: calc(var(--sub-h3) * 0.75);
+  --mobile-sub-h3-min: calc(var(--mobile-sub-h3) * 0.75);
   --text-body-1-min: calc(var(--text-body-1) * 0.7);
   --text-body-lg-min: calc(var(--text-body-lg) * 0.7);
   --text-menu-min: calc(var(--text-menu) * 0.7);
   --text-button-min: calc(var(--text-button) * 0.7);
+  --text-mobile-subheading-min: calc(var(--text-mobile-subheading) * 0.7);
   --text-body-md-min: calc(var(--text-body-md) * 0.75);
   --text-body-sm-min: calc(var(--text-body-sm) * 0.75);
   --text-eye-brow-min: calc(var(--text-eye-brow) * 0.75);
   --text-eye-brow-sm-min: calc(var(--text-eye-brow-sm) * 0.75);
   --text-body-3-min: calc(var(--text-body-3) * 0.75);
   --text-base-min: 14;
+  --text-mobile-base-min: calc(var(--text-mobile-base) * 0.75);;
 }
 body {
   @apply font-primary;
@@ -162,6 +168,13 @@ body {
     line-height: 1.5;
   }
 
+  .mobile-sub-heading3 {
+    @apply fluid-fs;
+
+    --max-fs: var(--mobile-sub-h3);
+    --min-fs: var(--mobile-sub-h3-min);
+    line-height: 1.5;
+  }
   .sub-heading3 {
     @apply fluid-fs;
 
@@ -202,6 +215,14 @@ body {
     line-height: 150%;
   }
 
+  .mobile-subheading {
+    @apply fluid-fs;
+
+    --max-fs: var(--text-mobile-subheading);
+    --min-fs: var(--text-mobile-subheading-min);
+    line-height: 150%;
+  }
+
   .text-body-md {
     @apply fluid-fs;
 
@@ -239,6 +260,14 @@ body {
 
     --max-fs: var(--text-body-3);
     --min-fs: var(--text-body-3-min);
+    line-height: 1.5;
+  }
+
+  .text-mobile-base {
+    @apply fluid-fs;
+
+    --max-fs: var(--text-mobile-base);
+    --min-fs: var(--text-mobile-base-min);
     line-height: 1.5;
   }
 }

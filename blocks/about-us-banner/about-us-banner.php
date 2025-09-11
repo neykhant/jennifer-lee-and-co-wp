@@ -26,13 +26,13 @@ $title = !empty(get_field('title')) ? get_field('title') : 'Your text here...';
         <!-- Content -->
         <div class="relative flex flex-col justify-center items-center z-10">
             <h2 class="heading1 font-bold text-white text-center font-noto"><?= $title ?></h2>
-            <div class="bg-brown-1 w-[90px] h-[4px] my-10 rounded-lg"></div>
+            <div class="bg-brown-1 w-[90px] h-[6px] my-10"></div>
         </div>
 
 
         <!-- <div class="flex justify-center items-center flex-col">
             <h2 class="heading1 font-bold text-white text-center font-noto "><?= $title ?></h2>
-            <div class="bg-brown-1 w-[90px] h-[4px] my-10 rounded-lg"></div>
+            <div class="bg-brown-1 w-[90px] h-[6px] my-10"></div>
         </div> -->
     </div>
 
