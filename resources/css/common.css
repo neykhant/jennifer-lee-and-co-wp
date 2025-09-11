@@ -1,3 +1,5 @@
+
+
 /* .primary-menu-menu-container {
   display: flex;
   flex-direction: row;
@@ -100,14 +102,14 @@
 } */
 
 @media (min-width: 1024px) {
-  #menu-item-1141 {
+  /* #menu-item-1141 {
     background-color: #947541 !important;
     padding: 1px 24px !important;
-  }
+  } */
 }
 
 #menu-item-1141 {
-  padding: 8px 14px !important;
+  /* padding: 8px 14px !important; */
 }
 
 .footer-menu-container {
@@ -132,9 +134,7 @@
     /* gap: 120px; */
   }
 }
-.footer-menu-menu-container .menu-item.menu-item-type-custom {
-  @apply mb-[20px] lg:mb-0  mr-[20px] lg:mr-[100px] xl:mr-[120px] last:mr-0;
-}
+
 
 .footer-menu-menu-container li.menu-item.menu-item-type-custom > a {
   margin-bottom: 20px !important;
@@ -149,13 +149,7 @@
   align-items: start !important;
 }
 
-.footer-menu-menu-container .sub-menu {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  column-gap: 60px;
-  white-space: nowrap;
-  margin-top: 20px;
-}
+
 
 .footer-menu-menu-container #menu-item-1186 .sub-menu {
   display: grid !important;
@@ -191,13 +185,9 @@
   margin-bottom: 0px !important;
 }
 
-.footer-menu-menu-container .menu-item a {
-  @apply font-noto font-bold sub-heading3 leading-[30px] capitalize;
-}
 
-.footer-menu-menu-container .sub-menu li a {
-  @apply font-lato font-normal text-body-sm leading-[24px];
-}
+
+
 
 ul.custom-list > li {
   line-height: 30px !important;
@@ -260,9 +250,6 @@ ul.custom-list > li {
   padding: 5px 0px !important;
 }
 
-.wpforms-field-label {
-  margin-bottom: 4px !important;
-}
 
 .wpforms-container,
 .wpforms-container-full,
@@ -377,6 +364,21 @@ div.wpforms-container-full input[type="text"]:focus {
   outline: none !important;
 }
 
+div.wpforms-container-full input[type=text]{
+  /* @apply px-[10px] py-3; */
+  padding: 10px 12px !important;
+}
+
+div.wpforms-container-full input[type=text]::placeholder{
+  @apply font-lato text-body-md font-normal leading-[27px] text-red-600;
+  /* padding: 10px 12px !important; */
+  /* color: red !important; */
+  line-height: 27px !important;
+  font-size: 18px !important;
+  font-family: "Lato", sans-serif !important;
+  
+}
+
 .wpforms-container .wpforms-form textarea {
   border: 1px solid #a99066 !important;
   outline: none !important;
@@ -417,20 +419,7 @@ div.wpforms-container-full input[type="text"]:focus {
   outline: none !important;
 }
 
-div.wpforms-container-full button[type="submit"] {
-  background-color: #947541 !important;
-  padding-left: 24px;
-  padding-right: 24px;
-  padding-top: 16px;
-  padding-bottom: 16px;
-  color: #fff !important;
-  min-height: 60px !important;
-  transition: opacity 0.3s ease;
-}
 
-div.wpforms-container-full button[type="submit"]:hover {
-  opacity: 0.8 !important;
-}
 
 /* Tailwind (via @apply in your CSS) */
 .primary-nav li {
@@ -443,8 +432,8 @@ div.wpforms-container-full button[type="submit"]:hover {
 
 
 #menu-item-1141 a {
-  pointer-events: none !important;
-  cursor: default !important;
+  /* pointer-events: none !important;
+  cursor: default !important; */
 }
 
 div.wpforms-container .wpforms-form .choices[data-type*="select-multiple"] .choices__button{

@@ -1,3 +1,4 @@
+
 <?php
 
 /**
@@ -13,11 +14,11 @@ $homeFooterBannerList = !empty(get_field('home-page-footer-banner-list')) ? get_
 
 ?>
 
-<div block-name="home-service-professional" class="container m-auto container-md  py-7 md:py-[60px] xl:py-[120px] flex justify-center items-center flex-col">
+<div block-name="home-service-professional" class="container m-auto container-md py-[60px] xl:py-[120px] flex justify-center items-center flex-col">
     <div class="max-w-[1000px] flex justify-center items-center flex-col">
-        <h2 class="text-dark-blue heading2 font-noto font-bold leading-normal"><?= $homeFooterBannerTitle ?></h2>
-        <div class="bg-brown-1 w-[90px] h-[4px] my-2 md:my-4 xl:my-8 rounded-lg"></div>
-        <p class=" font-lato font-normal text-body-lg leading-[30px] text-brown-3 text-center mb-3 md:mb-9 xl:mb-[60px]"><?= $homeFooterBannerDescription ?></p>
+        <h2 class="text-dark-blue heading2 font-noto font-semibold leading-normal"><?= $homeFooterBannerTitle ?></h2>
+        <div class="bg-brown-1 w-[90px] h-[6px] mt-8 mb-5 lg:mb-8 "></div>
+        <p class=" font-lato font-normal text-body-lg leading-[30px] text-brown-3 text-center mb-10 xl:mb-[60px]"><?= $homeFooterBannerDescription ?></p>
     </div>
     <div class="flex flex-col w-full  md:flex-row gap-8 max-w-[1360px]">
         <?php foreach ($homeFooterBannerList as $index => $item): ?>

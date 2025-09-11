@@ -19,15 +19,15 @@ $chooseDescription = !empty(get_field('choose-description')) ? get_field('choose
         <p class=" flex-[1_0_0] text-nowrap heading4 font-semibold leading-[54px] font-noto text-dark-blue"><?= $title ?></p>
         <p class="text-body-text font-lato font-normal text-body-lg leading-[30px]"><?= $description ?></p>
     </div>
-    <div class="relative xl:pb-[120px] md:pb-[60px] py-10">
+    <div class="relative xl:pb-[120px] md:pb-[60px] py-10 flex flex-col gap-5 md:gap-0 md:hidden">
         <div class="max-w-[900px]  aspect-[900/473]">
             <?php if ($image) : ?>
                 <img class=" h-full w-full object-center object-cover " src="<?= $image['url'] ?>" alt="<?= $image['alt'] ?>" />
             <?php endif; ?>
         </div>
-        <div class="bg-light-blue p-[28px] md:p-[40px] xl:p-[80px] z-10  
-        absolute top-[45%] left-[80%]
-              -translate-x-[80%] -translate-y-1/2
+        <div class="bg-light-blue p-[28px] md:p-[40px] xl:p-[80px] z-10 
+        md:absolute top-[45%] left-[80%]
+              md:-translate-x-[80%] md:-translate-y-1/2
          text-center  w-full max-w-[900px] flex flex-col justify-center items-start gap-[10px] lg:gap-[20px]">
             <p class="heading4 font-semibold font-noto text-dark-blue leading-[54px]"><?= $chooseTitle ?></p>
             <p class="text-start text-body-text font-lato font-normal text-body-lg leading-[30px] "><?= $chooseDescription ?></p>

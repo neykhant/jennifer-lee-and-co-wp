@@ -40,7 +40,7 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
         <!-- Content -->
         <div class="relative flex flex-col justify-center items-center z-10">
             <h2 class="heading1 font-bold text-white text-center font-noto"><?= $title ?></h2>
-            <div class="bg-brown-1 w-[90px] h-[4px] my-10 rounded-lg"></div>
+            <div class="bg-brown-1 w-[90px] h-[6px] my-10 "></div>
         </div>
     </div>
 

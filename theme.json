@@ -82,6 +82,11 @@
           "color": "#25D366"
         },
         {
+          "name": "Green-2",
+          "slug": "green-2",
+          "color": "#1EBF5A"
+        },
+        {
           "name": "Dark-White",
           "slug": "dark-white",
           "color": "#CECECE"

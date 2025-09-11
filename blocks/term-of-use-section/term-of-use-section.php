@@ -22,7 +22,7 @@ $contents = !empty(get_field('content-list')) ? get_field('content-list') : [];
         <?php endif; ?>
         <div class="flex justify-center items-center flex-col">
             <h2 class="heading1 font-bold text-white text-center font-noto "><?= $title ?></h2>
-            <div class="bg-brown-1 w-[90px] h-[4px] my-10 rounded-lg"></div>
+            <div class="bg-brown-1 w-[90px] h-[6px] my-10 "></div>
         </div>
     </div>
 
@@ -34,7 +34,7 @@ $contents = !empty(get_field('content-list')) ? get_field('content-list') : [];
 
     <?php foreach ($contents as $index => $product_item): ?>
         <div class="flex flex-col justify-center items-start  mb-2 md:mb-5 xl:mb-10 last:mb-0">
-            <div class="sub-heading1  font-bold leading-[36px] uppercase font-noto"><?= $product_item['title']; ?></div>
+            <div class="sub-heading2  font-bold leading-[36px] uppercase font-noto mb-[10px]"><?= $product_item['title']; ?></div>
             <div class="text-body-lg copyright-section font-lato leading-[30px] font-normal text-body-text"><?= $product_item['description']; ?></div>
         </div>
     <?php endforeach; ?>
