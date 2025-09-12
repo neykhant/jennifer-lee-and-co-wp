@@ -196,13 +196,13 @@ ul.custom-list > li {
 .copyright-section > ol > li {
   line-height: 30px;
   list-style-type: decimal;
-  margin-left: 10px;
+  margin-left: 24px;
 }
 
 .copyright-section > ul > li {
   line-height: 30px;
   list-style-type: disc;
-  margin-left: 15px;
+  margin-left: 24px;
 }
 
 .copyright-section > p {
