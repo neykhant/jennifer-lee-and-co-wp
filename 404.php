@@ -31,10 +31,9 @@
 
 			<main>
 				<div class="container container-sm m-auto sm:max-w-none sm:px-0 w-full flex justify-center items-center">
-					<div class=" w-full h-auto max-w-[1360px] flex flex-col xl:flex-row items-center justify-center">
-						<!-- h-[calc(100vh-150px)] -->
+					<div class=" w-full h-auto max-w-[1360px] py-[100px] lg:py-[200px] min-h-[calc(100vh-150px)] flex flex-col xl:flex-row items-center gap-16 lg:gap-[120px] justify-center">
 						<?php if ($image) : ?>
-							<img class="mr-[0px] md:mr-[60px] xl:mr-[120px] h-auto w-[625px] object-center object-cover " src="<?= $image['url'] ?>" alt="<?= $image['alt'] ?>" />
+							<img class=" h-auto w-[625px] object-center object-cover " src="<?= $image['url'] ?>" alt="<?= $image['alt'] ?>" />
 						<?php endif; ?>
 						<div class="flex justify-start items-start flex-col mb-5 md:mb-9 xl:mb-0">
 							<h2 class="heading1 font-bold text-dark-blue mb-2 xl:mb-5 text-center font-noto capitalize leading-normal"><?= $title ?></h2>

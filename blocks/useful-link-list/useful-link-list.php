@@ -19,8 +19,8 @@ $product_items = !empty(get_field('useful-list')) ? get_field('useful-list') : [
             $link_target = $product_item['url-1']['target'] ? $product_item['url-1']['target'] : '_self'; ?>
             <a href="<?= $link_url ?>" target="<?= $link_target ?>" class=" group cursor-pointer hover:bg-[rgba(169,144,102,0.20)] border-[0.5px] hover:text-brown-2 border-dark-blue hover:border-brown-2 transition duration-500 ease-in-out">
                 <div class="text-center">
-                    <div class="overflow-hidden p-5 flex justify-between items-center gap-3">
-                        <h5 class=" sub-heading2 font-noto font-semibold leading-[36px] uppercase"><?= $link_title ?></h5>
+                    <div class="overflow-hidden p-3 lg:p-5 flex justify-between items-center gap-2 lg:gap-3">
+                        <h5 class="text-black sub-heading2 font-noto font-semibold leading-5 lg:leading-[36px] text-left uppercase"><?= $link_title ?></h5>
                         <img src="<?= get_template_directory_uri(); ?>/public/images/arrow2.png"
                             class="group-hover:hidden block  w-[9px] h-[15px] object-cover" />
                         <img src="<?= get_template_directory_uri(); ?>/public/images/color_arrow.png"

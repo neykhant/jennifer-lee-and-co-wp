@@ -28,13 +28,15 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
     renderDropdown("Select", $menuList, "menu1");
     ?>
 
-    <div class="flex flex-col justify-between items-start gap-[24px] col-span-full lg:col-span-9 lg:pr-[80px] lg:border-r-2 lg:border-r-light-grey">
-        <div class="heading5  w-full text-start px-[24px] py-[16px] font-semibold text-dark-blue font-noto bg-light-grey"><?= $heading ?></div>
-        <div class="px-[24px] flex flex-col gap-[24px] w-full">
+    <div class="flex flex-col justify-between items-start gap-[0px] col-span-full lg:col-span-9 lg:pr-[80px] lg:border-r-2 lg:border-r-light-grey">
+
+        <div class="heading5 mb-6 w-full text-start px-[24px] py-[16px] font-semibold text-dark-blue font-noto bg-light-grey"><?= $heading ?></div>
+
+        <div class="px-[24px] flex flex-col gap-5 w-full mb-8 lg:mb-[60px]">
             <p class="text-body-lg font-normal leading-[30px] text-body-text"><?= $subHeading ?></p>
             <?php foreach ($contents as $index => $product_item): ?>
-                <div class="bg-[rgba(238,244,248,0.50)] p-[24px] flex flex-col gap-[12px]">
-                    <div class=" sub-heading2 font-noto font-semibold leading-[30px]"><?= $product_item['title'] ?></div>
+                <div class="bg-[rgba(238,244,248,0.50)] p-[24px] flex flex-col gap-4">
+                    <div class=" sub-heading2 font-noto font-semibold leading-[30px] text-dark-blue"><?= $product_item['title'] ?></div>
                     <div class="text-body-lg font-lato font-normal leading-[30px] text-body-text"><?= $product_item['heading'] ?></div>
                     <div class="text-body-md font-lato font-normal leading-[30px] text-body-text copyright-section">
                         <?= $product_item['description'] ?>
@@ -42,7 +44,8 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
                 </div>
             <?php endforeach; ?>
         </div>
-        <div class=" w-full text-start bg-light-grey font-noto heading5 px-[24px] py-[16px] font-semibold ">
+
+        <div class=" w-full mb-6 text-start text-dark-blue bg-light-grey font-noto heading5 px-[24px] py-[16px] font-semibold ">
             <?= $heading2 ?>
         </div>
         <div class="w-full grid grid-cols-1 md:grid-cols-2  gap-[20px]">
@@ -50,7 +53,7 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
                 <div class="p-[20px] lg:p-[40px]  border border-light-grey ">
                     <div class="flex justify-center items-center gap-[24px] ">
                         <?php if (!empty($product_item['image'])) : ?>
-                            <img class="h-[30px] w-[30px] object-cover" src="<?= esc_url($product_item['image']['url']) ?>" alt="<?= esc_attr($product_item['image']['alt']) ?>" />
+                            <img class="h-[56px] w-[56px] object-cover" src="<?= esc_url($product_item['image']['url']) ?>" alt="<?= esc_attr($product_item['image']['alt']) ?>" />
                         <?php endif; ?>
                         <div class="flex flex-col gap-[8px] flex-1">
                             <div class="text-black font-noto sub-heading2 font-semibold leading-[30px]"><?= esc_html($product_item['title']) ?></div>
@@ -70,9 +73,9 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
             ?>
 
                 <?php if ($index === 0): ?>
-                    <a href="<?= $link_url ?>" target="<?= $link_target ?>" class="text-dark-blue hover:text-brown-1 transition-colors duration-500 ease-in cursor-pointer sub-heading2 font-noto font-semibold leading-[30px]">
+                    <div class="text-dark-blue sub-heading2 font-noto font-semibold leading-[30px]">
                         <?= $link_title ?>
-                    </a>
+                    </div>
                     <div class="bg-brown-1 w-[90px] h-[6px] my-[10px]"></div>
                 <?php else: ?>
                     <a href="<?= $link_url ?>" target="<?= $link_target ?>" class="text-black group hover:text-brown-1 cursor-pointer flex justify-start items-center text-body-lg font-lato font-normal leading-[30px]">
@@ -85,7 +88,6 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
         </div>
     </div>
     <?php include get_template_directory() . '/blocks/common/employee-container/employee-container-end.php'; ?>
-
 </div>
 
 

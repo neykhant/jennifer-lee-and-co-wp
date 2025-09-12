@@ -26,7 +26,7 @@ if (!function_exists('render_page_banner')) {
             <!-- Content -->
             <div class="relative flex flex-col justify-center items-center z-10 text-center gap-10">
                 <?php if (!empty($title)) : ?>
-                    <h2 class="heading1 font-bold text-white font-noto">
+                    <h2 class="heading1 font-bold text-white font-noto container mx-auto">
                         <?= esc_html($title) ?>
                     </h2>
                     <div class="bg-brown-1 w-[90px] h-[6px]"></div>

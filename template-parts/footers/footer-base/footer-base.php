@@ -12,12 +12,12 @@ $copyRight = get_field('copy_right_text', 'option');
 <footer>
     <div class=" bg-dark-blue lg:bg-none">
         <div class="container mx-auto container-md flex flex-col py-[40px] lg:py-[60px] bg-dark-blue">
-            <div class="flex flex-col md:flex-row justify-between items-start md:items-center sm:items-start mb-[12] md:mb-[22px] xl:mb-[44px]">
+            <div class="flex flex-col md:flex-row justify-between items-start lg:items-center sm:items-start mb-[12] md:mb-[22px] xl:mb-[44px]">
                 <div class="xl:mr-6 md:mr-3 mr-0 mb-[60px] lg:mb-0">
                     <a href="<?php echo home_url(); ?>">
                         <?php
                         if (!empty($footerLogo)): ?>
-                            <img src="<?php echo esc_url($footerLogo['url']); ?>" alt="<?php echo esc_attr($footerLogo['alt']); ?>" class="md::w-[250px] w-full lg:w-[429px] h-auto" />
+                            <img src="<?php echo esc_url($footerLogo['url']); ?>" alt="<?php echo esc_attr($footerLogo['alt']); ?>" class="md::w-[250px] w-full px-5 lg:px-0 lg:w-[429px] h-auto" />
                         <?php endif; ?>
                     </a>
                 </div>

@@ -15,11 +15,9 @@ $contents = !empty(get_field('content-list')) ? get_field('content-list') : [];
 $cards = !empty(get_field('card-list')) ? get_field('card-list') : [];
 $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
 
-
 ?>
 
 <div block-name="civil-litigation">
-
     <?php include get_template_directory() . '/blocks/common/others/banner/other-page-banner.php';
     render_page_banner($image, $title);
     ?>
