@@ -48,12 +48,13 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
         <div class="container-sm grid grid-cols-1 place-items-center py-[60px] lg:py-[120px]">
             <div class="w-full max-w-[1360px] justify-between flex flex-col xl:flex-row items-stretch gap-[32px] lg:gap-[40px] col-span-full lg:col-span-12">
                 <?php foreach ($cards as $index => $product_item): ?>
-                    <div class="p-[0px] w-full xl:min-w-[660px] basis-[calc(50%-10px)]  flex  flex-col justify-center items-start gap-[32px] ">
+                    <!-- 2xl:min-w-[660px] -->
+                    <div class="p-[0px] w-full  basis-[calc(50%-10px)]  flex  flex-col justify-center items-start gap-[32px] ">
                         <div class="flex lg:p-10 p-5 <?= $index == 0 ? '' : 'bg-[rgba(230,230,230,0.30)]' ?>  border border-light-grey w-full  flex-col justify-center items-start gap-[32px]">
                             <?php if (!empty($product_item['image'])) : ?>
                                 <img class="h-[60px] w-[60px] object-cover aspect-square" src="<?= esc_url($product_item['image']['url']) ?>" alt="<?= esc_attr($product_item['image']['alt']) ?>" />
                             <?php endif; ?>
-                            <div class="flex flex-col items-start gap-[15px] lg:gap-[32px]">
+                            <div class="flex flex-col items-start gap-[15px] lg:gap-8">
                                 <div>
                                     <div class="text-dark-blue font-noto sub-heading1 font-bold leading-[42px]"><?= esc_html($product_item['title']) ?></div>
                                     <p class="text-body-text leading-[30px] text-body-lg font-lato font-normal"><?= esc_html($product_item['description']) ?></p>
@@ -61,7 +62,7 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
                                 <?php if (!empty($product_item['button-text'])) : ?>
                                     <button
                                         onclick="document.getElementById('section2').scrollIntoView({ behavior: 'smooth' });"
-                                        class=" text-black hover:bg-brown-1 hover:border-brown-1 transition duration-300 ease-in-out hover:text-white font-lato font-medium px-[24px] py-[16px] border border-black leading-normal capitalize">
+                                        class=" text-black text-body-md hover:bg-brown-1 hover:border-brown-1 transition duration-300 ease-in-out hover:text-white font-lato font-medium px-6 py-4 border border-black leading-normal capitalize">
                                         <?= esc_html($product_item['button-text']) ?>
                                     </button>
                                 <?php endif; ?>
@@ -74,8 +75,8 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
                             </div>
                         </div>
 
-                        <div class="w-full flex flex-col p-4 lg:p-8 bg-light-blue flex-1">
-                            <div class="relative w-full h-[214px] min-h-[399px] max-h-[400px] overflow-hidden mb-6">
+                        <div class="w-full flex flex-col p-4 lg:p-8 bg-light-blue flex-1 gap-6">
+                            <div class="relative w-full h-auto md:h-[214px] md:min-h-[399px] lg:max-h-[400px] overflow-hidden">
                                 <iframe
                                     class="w-full h-full"
                                     src="<?= $product_item['location_link'] ?>"
@@ -85,7 +86,7 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
                                     referrerpolicy="no-referrer-when-downgrade">
                                 </iframe>
                             </div>
-                            <div class="mb-6 sub-heading1 font-noto font-bold leading-[42px] text-black"><?= esc_html($product_item['location-title']) ?></div>
+                            <div class="sub-heading1 font-noto font-bold leading-[42px] text-black"><?= esc_html($product_item['location-title']) ?></div>
                             <div class="flex flex-col gap-5">
                                 <div class="flex justify-start gap-[10px] items-center w-full">
                                     <?php if ($product_item['location-phone1-image']) : ?>

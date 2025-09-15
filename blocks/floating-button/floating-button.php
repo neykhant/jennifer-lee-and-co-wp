@@ -21,7 +21,7 @@ $floatingWhatsappText = !empty(get_field('floating_button_whatsapp_text')) ? get
         class=" fixed bottom-5  right-5   z-50 text-white  rounded-[8px] cursor-pointer  transition bg-green-1 hover:bg-green-2 ">
         <div class="flex justify-center items-center px-[10px] py-[8px] xl:px-[16px] xl:py-[12px]">
             <?php if ($floatingImageBtn) : ?>
-                <img class="mr-0 lg:mr-[10px] h-[40px] w-[40px] object-cover  bg-green-1 " src="<?= $floatingImageBtn['url'] ?>" alt="<?= $floatingImageBtn['alt'] ?>" />
+                <img class="mr-0 lg:mr-[10px] h-[40px] w-[40px] object-cover  bg-green-1 hover:bg-green-2 bg-transparent" src="<?= $floatingImageBtn['url'] ?>" alt="<?= $floatingImageBtn['alt'] ?>" />
             <?php endif; ?>
             <div class=" hidden lg:flex flex-col text-body-lg font-lato justify-start  align-baseline">
                 <span class="font-semibold font-lato text-body-lg leading-[30px] capitalize"><?= $floatingImageTex ?></span>

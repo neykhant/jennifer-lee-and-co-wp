@@ -10,10 +10,11 @@ $copyRight = get_field('copy_right_text', 'option');
 ?>
 <!-- sm:max-w-none sm:px-0 -->
 <footer>
-    <div class=" bg-dark-blue lg:bg-none">
-        <div class="container mx-auto container-md flex flex-col py-[40px] lg:py-[60px] bg-dark-blue">
-            <div class="flex flex-col md:flex-row justify-between items-start lg:items-center sm:items-start mb-[12] md:mb-[22px] xl:mb-[44px]">
-                <div class="xl:mr-6 md:mr-3 mr-0 mb-[60px] lg:mb-0">
+    <div class=" bg-dark-blue lg:bg-none ">
+        <div class="w-full container-md flex flex-col py-[40px] lg:py-[60px] bg-dark-blue">
+            <div class="container flex flex-col mb-6 lg:flex-row justify-between items-start lg:items-center sm:items-start  2xl:gap-[60px]">
+                <div class="">
+                    <!-- xl:mr-6 md:mr-3 mr-0 mb-[60px] lg:mb-0 -->
                     <a href="<?php echo home_url(); ?>">
                         <?php
                         if (!empty($footerLogo)): ?>
@@ -21,8 +22,8 @@ $copyRight = get_field('copy_right_text', 'option');
                         <?php endif; ?>
                     </a>
                 </div>
-                <div class="flex flex-col justify-between items-end gap-[120px] mb-6 lg:mb-0">
-                    <nav>
+                <div class="flex w-full flex-col justify-between items-end mb-6 lg:mb-0">
+                    <nav class="w-full">
                         <?php wp_nav_menu(
                             array(
                                 'container_id' => 'footer-menu',
@@ -36,8 +37,8 @@ $copyRight = get_field('copy_right_text', 'option');
                     </nav>
                 </div>
             </div>
-            <div class="mx-auto w-full max-w-[1560px] bg-[rgba(255,255,255,0.20)] h-[1px] mb-6 xl:mb-5"></div>
-            <div class="text-body-sm flex justify-center lg:justify-start  font-lato font-normal leading-[24px] text-white">
+            <div class="container mx-auto w-full max-w-[1560px] bg-[rgba(255,255,255,0.20)] h-[1px] mb-6 xl:mb-5"></div>
+            <div class="container text-body-sm flex justify-center lg:justify-start  font-lato font-normal leading-[24px] text-white">
                 <span class="copy-right"><?= $copyRight ?></span>
             </div>
         </div>
