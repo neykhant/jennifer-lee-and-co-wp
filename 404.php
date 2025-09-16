@@ -31,7 +31,7 @@
 
 			<main>
 				<div class="container container-sm m-auto sm:max-w-none sm:px-0 w-full flex justify-center items-center">
-					<div class=" w-full h-auto max-w-[1360px] py-[100px] lg:py-[200px] min-h-[calc(100vh-150px)] flex flex-col xl:flex-row items-center gap-16 lg:gap-[120px] justify-center">
+					<div class=" w-full h-auto max-w-[1360px] py-[100px] lg:py-[200px] xl:min-h-[calc(100vh-150px)] flex flex-col xl:flex-row items-center gap-16 lg:gap-[120px] justify-center">
 						<?php if ($image) : ?>
 							<img class=" h-auto w-[625px] object-center object-cover " src="<?= $image['url'] ?>" alt="<?= $image['alt'] ?>" />
 						<?php endif; ?>

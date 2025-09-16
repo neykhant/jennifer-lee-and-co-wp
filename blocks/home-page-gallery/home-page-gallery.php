@@ -26,7 +26,7 @@ $image_array = !empty(get_field('home-page-gallery')) ? get_field('home-page-gal
                 </div>
 
                 <!-- Content -->
-                <div class="absolute left-1/2 <?= $index === 0 ? 'bottom-[-8rem] lg:bottom-[-2rem]' : 'bottom-[-6rem]' ?> 
+                <div class="w-full absolute left-1/2 <?= $index === 0 ? 'bottom-[-5rem] lg:bottom-[-4rem]' : 'bottom-[-5rem] lg:bottom-[-6rem]' ?> 
                 transform -translate-x-1/2 transition-all duration-500
                 group-hover:top-1/2 group-hover:bottom-auto group-hover:-translate-y-1/2 
                 flex flex-col items-center text-white text-center px-4">
@@ -44,7 +44,7 @@ $image_array = !empty(get_field('home-page-gallery')) ? get_field('home-page-gal
 
                     <div class="bg-white my-2 opacity-0 translate-y-4 transition-all duration-500
                     group-hover:opacity-100 group-hover:translate-y-0 rounded-full">
-                        <img src="<?= get_template_directory_uri(); ?>/public/images/arrow2.png"
+                        <img src="<?= get_template_directory_uri(); ?>/public/images/arrow.png"
                             class="p-[2px] w-[32px] h-[32px] object-cover object-center" />
                     </div>
                 </div>

@@ -41,7 +41,7 @@ $image_array = !empty(get_field('coperate_list')) ? get_field('coperate_list') :
 
 
                     <?php if ($index !== array_key_last($image_array)): ?>
-                        <div class="hidden xl:block w-[150px] bg-dark-white h-[2px] <?= $index === array_key_last($image_array) ? 'lg:hidden w-0' : '' ?>">
+                        <div class="hidden 2xl:block w-[150px] bg-dark-white h-[2px] <?= $index === array_key_last($image_array) ? 'lg:hidden w-0' : '' ?>">
                         </div>
                     <?php endif; ?>
                 </div>

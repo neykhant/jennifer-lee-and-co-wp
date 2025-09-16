@@ -29,7 +29,7 @@ $contents = !empty(get_field('content-list')) ? get_field('content-list') : [];
 
         <?php foreach ($contents as $index => $product_item): ?>
             <div class="flex flex-col justify-center items-start  gap-[12px]">
-                <div class="sub-heading2  font-bold leading-[36px] uppercase font-noto"><?= $product_item['title']; ?></div>
+                <div class="sub-heading2 text-black  font-bold leading-[36px] uppercase font-noto"><?= $product_item['title']; ?></div>
                 <div class="text-body-lg copyright-section font-lato leading-[30px] font-normal text-body-text"><?= $product_item['description']; ?></div>
             </div>
         <?php endforeach; ?>

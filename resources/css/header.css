@@ -29,8 +29,12 @@ header .primary-menu-menu-container > .primary-menu-li:last-child{
 }
 
 header .primary-menu-menu-container li a:hover {
-  /* kahnt */
   @apply underline underline-offset-1;
+}
+
+header .primary-menu-menu-container li:last-child a:hover {
+  /* kahnt */
+  @apply no-underline;
 }
 
 header .primary-menu-menu-container > .primary-menu-li:last-child:hover{

@@ -1,5 +1,3 @@
-
-
 /* .primary-menu-menu-container {
   display: flex;
   flex-direction: row;
@@ -116,79 +114,6 @@
   color: white;
 }
 
-.footer-menu-menu-container {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  align-items: start;
-  /* gap: 60px; */
-  /* margin-right: 30px; */
-}
-
-@media (min-width: 1024px) {
-  /* lg breakpoint */
-  .footer-menu-menu-container {
-    flex-direction: row; /* desktop: side by side */
-    justify-content: space-between;
-    align-items: flex-start;
-    /* gap: 120px; */
-  }
-}
-
-
-.footer-menu-menu-container li.menu-item.menu-item-type-custom > a {
-  margin-bottom: 20px !important;
-  /* @apply mb-[10px] lg:mb-[20px]; */
-}
-
-.footer-menu-menu-container .menu-item .sub-menu .menu-item {
-  /* khant */
-  display: flex;
-  flex-direction: column;
-  gap: 8px !important;
-  align-items: start !important;
-}
-
-
-
-.footer-menu-menu-container #menu-item-1186 .sub-menu {
-  display: grid !important;
-  grid-template-columns: repeat(1, 1fr) !important;
-  white-space: nowrap;
-}
-
-.footer-menu-menu-container #menu-item-1186 .sub-menu .menu-item {
-  display: grid !important;
-  grid-template-columns: repeat(1, 1fr) !important;
-  margin-bottom: 10px;
-  white-space: nowrap;
-}
-.footer-menu-menu-container #menu-item-1186 .sub-menu .menu-item:last-child {
-  margin-bottom: 0px;
-}
-
-.footer-menu-menu-container #menu-item-1175 .sub-menu .menu-item {
-  margin-bottom: 10px;
-}
-
-.footer-menu-menu-container #menu-item-1190 .sub-menu {
-  display: grid !important;
-  grid-template-columns: repeat(1, 1fr) !important;
-  white-space: nowrap;
-}
-
-.footer-menu-menu-container #menu-item-1190 .sub-menu .menu-item {
-  margin-bottom: 10px !important;
-}
-
-.footer-menu-menu-container #menu-item-1190 .sub-menu .menu-item:last-child {
-  margin-bottom: 0px !important;
-}
-
-
-
-
-
 ul.custom-list > li {
   line-height: 30px !important;
 }
@@ -250,7 +175,6 @@ ul.custom-list > li {
   padding: 5px 0px !important;
 }
 
-
 .wpforms-container,
 .wpforms-container-full,
 .wpforms-render-modern {
@@ -299,7 +223,7 @@ ul.custom-list > li {
   outline: none !important;
 }
 
-.choices__list .choices__item{
+.choices__list .choices__item {
   font-size: 16px !important;
   font-weight: 400 !important;
   line-height: 24px !important;
@@ -308,7 +232,7 @@ ul.custom-list > li {
 
 .choices__list .choices__item.is-highlighted {
   /* @apply bg-[rgba(169,144,102,0.20)]; */
-  background-color: rgba(169,144,102,0.20) !important; 
+  background-color: rgba(169, 144, 102, 0.2) !important;
   color: #232323 !important;
 }
 
@@ -319,17 +243,19 @@ ul.custom-list > li {
   .choices__inner
   .choices__list--multiple
   .choices__item {
-  background-color: #E6E6E6 !important;
+  background-color: #e6e6e6 !important;
   color: #232323 !important;
   font-size: 16px !important;
   border: none !important;
   outline: none !important;
 }
 
-.wpforms-container .wpforms-form .choices[data-type*="select-multiple"] .choices__button{
+.wpforms-container
+  .wpforms-form
+  .choices[data-type*="select-multiple"]
+  .choices__button {
   /* background-color: fff !important; */
-  color:  black !important;
-
+  color: black !important;
 }
 
 .choices__inner:focus {
@@ -364,19 +290,18 @@ div.wpforms-container-full input[type="text"]:focus {
   outline: none !important;
 }
 
-div.wpforms-container-full input[type=text]{
+div.wpforms-container-full input[type="text"] {
   /* @apply px-[10px] py-3; */
   padding: 10px 12px !important;
 }
 
-div.wpforms-container-full input[type=text]::placeholder{
+div.wpforms-container-full input[type="text"]::placeholder {
   @apply font-lato text-body-md font-normal leading-[27px] text-red-600;
   /* padding: 10px 12px !important; */
   /* color: red !important; */
   line-height: 27px !important;
   font-size: 18px !important;
   font-family: "Lato", sans-serif !important;
-  
 }
 
 .wpforms-container .wpforms-form textarea {
@@ -419,8 +344,6 @@ div.wpforms-container-full input[type=text]::placeholder{
   outline: none !important;
 }
 
-
-
 /* Tailwind (via @apply in your CSS) */
 .primary-nav li {
   @apply relative;
@@ -429,14 +352,9 @@ div.wpforms-container-full input[type=text]::placeholder{
   @apply hidden flex-col ml-4 lg:absolute lg:left-0 lg:mt-2 lg:bg-white lg:shadow-md lg:rounded-md;
 }
 
-
-
 #menu-item-1141 a {
   /* pointer-events: none !important;
   cursor: default !important; */
 }
 
-div.wpforms-container .wpforms-form .choices[data-type*="select-multiple"] .choices__button{
-  margin-top: 5px !important;
-  background-color: #E6E6E6 !important;
-}
+

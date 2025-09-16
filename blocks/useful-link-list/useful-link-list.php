@@ -21,7 +21,7 @@ $product_items = !empty(get_field('useful-list')) ? get_field('useful-list') : [
                 <div class="text-center">
                     <div class="overflow-hidden p-3 lg:p-5 flex justify-between items-center gap-2 lg:gap-3">
                         <h5 class="text-black sub-heading2 font-noto font-semibold leading-5 lg:leading-[36px] text-left uppercase"><?= $link_title ?></h5>
-                        <img src="<?= get_template_directory_uri(); ?>/public/images/arrow2.png"
+                        <img src="<?= get_template_directory_uri(); ?>/public/images/arrow.png"
                             class="group-hover:hidden block  w-[9px] h-[15px] object-cover" />
                         <img src="<?= get_template_directory_uri(); ?>/public/images/color_arrow.png"
                             class="group-hover:block hidden  w-[9px] h-[15px] object-cover" />

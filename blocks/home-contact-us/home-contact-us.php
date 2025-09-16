@@ -51,7 +51,8 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
                 <div class="flex flex-col justify-center items-start mb-4 md:mb-[30px] xl:mb-[60px] last:mb-0 w-full ">
                     <?php foreach ($homeFooterLocationList as $index => $product_item): ?>
                         <div class="flex justify-start w-full items-start flex-col sm:flex-row mb-5 xl:mb-12 last:mb-0">
-                            <div class="relative w-full max-w-[300px] min-w-[300px] lg:max-w-[300px] h-[214px] max-h-[215px] overflow-hidden mr-4 xl:mr-6 last:mr-0">
+                            <!-- lg:min-w-[300px] lg:max-w-[300px] -->
+                            <div class="relative w-full  h-[214px] max-h-[215px] overflow-hidden mr-4 xl:mr-6 last:mr-0">
                                 <iframe
                                     class="w-full h-full"
                                     src="<?= $product_item['location-link'] ?>"
@@ -61,7 +62,7 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
                                     referrerpolicy="no-referrer-when-downgrade">
                                 </iframe>
                             </div>
-                            <div class="flex flex-col gap-2 justify-center items-start">
+                            <div class="flex  w-full flex-col gap-2 justify-center items-start">
                                 <h4 class="heading5 font-noto font-semibold leading-normal "><?= $product_item['title'] ?></h4>
                                 <div class="flex flex-row justify-center items-center gap-2">
                                     <img class="w-[15px] text-body-3 h-[15px] object-cover" src="<?= $product_item['phone-1-icon']['url'] ?>" alt="<?= $product_item['phone-1-icon']['alt'] ?>">

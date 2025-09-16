@@ -63,3 +63,54 @@ div.wpforms-container-full .wpforms-form textarea.wpforms-field-medium {
   white-space: nowrap;
   margin-top: 20px;
 }
+
+div.wpforms-container
+  .wpforms-form
+  .choices[data-type*="select-multiple"]
+  .choices__button {
+  margin-top: 5px !important;
+  background-color: #e6e6e6 !important;
+  font-size: 0 !important;
+}
+
+div.wpforms-container
+  .wpforms-form
+  .choices[data-type*="select-multiple"]
+  .choices__button::before {
+  content: "X" !important;
+  font-size: 14px !important;
+  display: inline-block !important;
+}
+
+div.wpforms-container
+  .wpforms-form
+  .choices[data-type*="select-multiple"]
+  .choices__button {
+  font-size: 0 !important;
+}
+
+div.wpforms-container .wpforms-form .choices__button {
+  text-indent: 0 !important;
+}
+
+.choices.wpforms-field-row.wpforms-field-medium.is-focused.is-open {
+  background-color: red !important;
+}
+
+div.wpforms-container-full
+  .wpforms-form
+  .wpforms-field.wpforms-field-select-style-modern
+  .choices.is-focused
+  .choices__inner,
+div.wpforms-container-full
+  .wpforms-form
+  .wpforms-field.wpforms-field-select-style-modern
+  .choices.is-open
+  .choices__inner,
+div.wpforms-container-full
+  .wpforms-form
+  .wpforms-field.wpforms-field-select-style-modern
+  .choices.is-open
+  .choices__list--dropdown {
+    box-shadow:0 0 2px 1px #a99066 !important;
+}
