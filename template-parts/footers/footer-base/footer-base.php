@@ -12,7 +12,7 @@ $copyRight = get_field('copy_right_text', 'option');
 <footer>
     <div class=" bg-dark-blue lg:bg-none ">
         <div class="w-full container-md flex flex-col py-[40px] lg:py-[60px] bg-dark-blue">
-            <div class="container flex flex-col mb-6 lg:flex-row justify-between items-start lg:items-center sm:items-start  2xl:gap-[60px]">
+            <div class="container flex flex-col mb-6 lg:flex-row justify-between items-start lg:items-center sm:items-start gap-8 2xl:gap-[60px]">
                 <div class="">
                     <!-- xl:mr-6 md:mr-3 mr-0 mb-[60px] lg:mb-0 -->
                     <a href="<?php echo home_url(); ?>">

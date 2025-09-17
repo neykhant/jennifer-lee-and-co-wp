@@ -15,7 +15,7 @@ $image_array = !empty(get_field('coperate_list')) ? get_field('coperate_list') :
 <div block-name="about-coperate-list" class="bg-[rgba(169,144,102,0.05)] container m-auto sm:max-w-none sm:px-0">
     <div class="md:mb-10 mb-5 xl:mb-[100px] container-md py-[40px] lg:py-[60px] xl:py-[100px] relative h-auto w-full flex flex-col justify-center items-center gap-[30px] lg:gap-[80px]">
         <h2 class="heading3 font-semibold leading-[60px] not-italic  text-center font-noto text-dark-blue"><?= $title ?></h2>
-        <div class="flex flex-col xl:flex-row justify-center items-center gap-10  ">
+        <div class="flex flex-col lg:flex-row justify-center items-center gap-10  ">
             <!-- grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 -->
             <?php foreach ($image_array as $index => $product_item): ?>
                 <div class="flex items-center gap-[40px] <?= $index === array_key_last($image_array) ? 'lg:flex-col'  : 'lg:flex-row' ?>">
@@ -39,9 +39,8 @@ $image_array = !empty(get_field('coperate_list')) ? get_field('coperate_list') :
                         </p>
                     </div>
 
-
                     <?php if ($index !== array_key_last($image_array)): ?>
-                        <div class="hidden 2xl:block w-[150px] bg-dark-white h-[2px] <?= $index === array_key_last($image_array) ? 'lg:hidden w-0' : '' ?>">
+                        <div class="hidden 3xl:block min-w-[30px] w-[150px] sm:w-[20px] lg:w-[30px] xl:w-[50px] 2xl:w-[50px] 4xl:w-[100px] 6xl:w-[150px] bg-dark-white h-[2px] <?= $index === array_key_last($image_array) ? 'lg:hidden w-0' : '' ?>">
                         </div>
                     <?php endif; ?>
                 </div>

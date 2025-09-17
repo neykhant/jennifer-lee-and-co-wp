@@ -30,7 +30,7 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
         style="background: linear-gradient(0deg, rgba(22, 40, 52, 0.80), rgba(22, 40, 52, 0.80)), url('<?= $homeFooterBannerFormImage['url'] ?>') lightgray 50% / cover no-repeat;">
         <!-- Optional: Content over background -->
         <div class="">
-            <div class="heading3 grid grid-cols-1 justify-center  pt-[30px] px-2 md:px-0 h-full text-white">
+            <div class="grid grid-cols-1 justify-center  pt-[30px] px-2 md:px-0 h-full text-white">
                 <h2 class="text-start leading-normal heading2 font-noto font-bold "><?= $homeFooterBannerFormTitle ?></h2>
                 <div class="bg-brown-1 w-[90px] h-[6px]  mb-10 xl:mb-[60px] mt-8 "></div>
                 <div class="flex flex-col lg:flex-row lg:flex-wrap xl:flex-row  justify-start xl:justify-center items-center px-5 py-3 gap-3 mb-[30px] xl:mb-[60px]"
@@ -38,21 +38,22 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
                     <div class="flex justify-between items-center gap-x-3">
                         <img class="w-[60px] h-auto object-center" src="<?= $homeFooterBannerIcon['url'] ?>" alt="<?= $homeFooterBannerIcon['alt'] ?>" />
                         <div class="flex flex-col justify-center ">
-                            <h1 class="mobile-subheading lg:heading5 text-nowrap leading-normal font-noto font-semibold"><?= $homeFooterBannerFormInfoTitle ?></h1>
-                            <h1 class=" text-mobile-base lg:text-body-sm leading-[15px] lg:leading-[24px] text-nowrap font-normal font-lato"><?= $homeFooterBannerFormInfoDescription ?></h1>
+                            <h1 class="heading5 text-nowrap leading-normal font-noto font-semibold"><?= $homeFooterBannerFormInfoTitle ?></h1>
+                            <h1 class=" text-body-sm leading-[15px] lg:leading-[24px] text-nowrap font-normal font-lato"><?= $homeFooterBannerFormInfoDescription ?></h1>
                         </div>
                     </div>
                     <div class=" w-full md:w-[160px] bg-white h-[2px] mb-5"></div>
-                    <a href="tel:<?= $homeFooterBannerFormInfoPhoneNo ?>" class=" mobile-sub-h3 xl:heading3 font-noto font-semibold leading-[33px] xl:leading-[60px] whitespace-nowrap">
+                    <a href="tel:<?= $homeFooterBannerFormInfoPhoneNo ?>" class="heading3 font-noto font-semibold leading-[33px] xl:leading-[60px] whitespace-nowrap">
                         <?= $homeFooterBannerFormInfoPhoneNo ?>
                     </a>
                     <!-- <p class="heading3 font-noto font-semibold leading-[60px] whitespace-nowrap"><?= $homeFooterBannerFormInfoPhoneNo ?></p> -->
                 </div>
-                <div class="flex flex-col justify-center items-start mb-4 md:mb-[30px] xl:mb-[60px] last:mb-0 w-full ">
+                <div class="flex flex-col justify-center items-start gap-12 w-full ">
+                    <!-- mb-4 md:mb-[30px] xl:mb-[60px] last:mb-0 -->
                     <?php foreach ($homeFooterLocationList as $index => $product_item): ?>
-                        <div class="flex justify-start w-full items-start flex-col sm:flex-row mb-5 xl:mb-12 last:mb-0">
+                        <div class="flex justify-start w-full items-start flex-col sm:flex-row gap-x-3 lg:gap-x-6 gap-y-3 lg:gap-y-6">
                             <!-- lg:min-w-[300px] lg:max-w-[300px] -->
-                            <div class="relative w-full  h-[214px] max-h-[215px] overflow-hidden mr-4 xl:mr-6 last:mr-0">
+                            <div class="relative w-full  h-[220px] max-h-[220px] overflow-hidden">
                                 <iframe
                                     class="w-full h-full"
                                     src="<?= $product_item['location-link'] ?>"
@@ -62,24 +63,24 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
                                     referrerpolicy="no-referrer-when-downgrade">
                                 </iframe>
                             </div>
-                            <div class="flex  w-full flex-col gap-2 justify-center items-start">
+                            <div class="flex flex-wrap w-full flex-col gap-2 justify-center items-start">
                                 <h4 class="heading5 font-noto font-semibold leading-normal "><?= $product_item['title'] ?></h4>
                                 <div class="flex flex-row justify-center items-center gap-2">
                                     <img class="w-[15px] text-body-3 h-[15px] object-cover" src="<?= $product_item['phone-1-icon']['url'] ?>" alt="<?= $product_item['phone-1-icon']['alt'] ?>">
                                     <!-- <h4 class="text-body-sm leading-[24px] font-normal font-lato"><?= $product_item['phone1'] ?></h4> -->
-                                    <a href="tel:<?= $product_item['phone1'] ?>" class="text-body-sm leading-[24px] font-normal font-lato">
+                                    <a href="tel:<?= $product_item['phone1'] ?>" class="inline-block text-body-sm leading-[24px] font-normal font-lato">
                                         <?= $product_item['phone1'] ?>
                                     </a>
                                 </div>
                                 <div class="flex flex-row justify-center items-center gap-2">
                                     <img class="w-[15px] text-body-3 h-[15px] object-cover" src="<?= $product_item['phone-2-icon']['url'] ?>" alt="<?= $product_item['phone-1-icon']['alt'] ?>">
-                                    <a href="tel:<?= $product_item['phone2'] ?>" class="text-body-sm leading-[24px] font-normal font-lato">
+                                    <a href="tel:<?= $product_item['phone2'] ?>" class="inline-block text-body-sm leading-[24px] font-normal font-lato">
                                         <?= $product_item['phone2'] ?>
                                     </a>
                                 </div>
-                                <div class="flex flex-row justify-center items-center gap-2">
+                                <div class="flex flex-wrap justify-start lg:justify-center items-center gap-2">
                                     <img class="w-[15px] text-body-3 h-[15px] object-cover" src="<?= $product_item['mail-icon']['url'] ?>" alt="<?= $product_item['mail-icon']['alt'] ?>">
-                                    <a href="mailto:<?= $product_item['mail'] ?>" class="text-body-sm leading-[24px] font-normal font-lato">
+                                    <a href="mailto:<?= $product_item['mail'] ?>" class="inline-block break-all text-body-sm leading-[24px] font-normal font-lato">
                                         <?= $product_item['mail'] ?>
                                     </a>
                                 </div>

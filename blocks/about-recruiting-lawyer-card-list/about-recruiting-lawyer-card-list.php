@@ -14,7 +14,7 @@ $headingTitle = !empty(get_field('heading')) ? get_field('heading') : 'Your text
 
 <div block-name="about-recruiting-lawyer-card-list" class="container mx-auto container-md py-[30px] md:py-[60px] xl:py-[120px]">
     <div class="flex justify-center items-center pb-[15px] md:pb-[30px] xl:pb-[60px]">
-        <p class="font-noto heading4  font-semibold leading-[54px]"> <?= $headingTitle ?> </p>
+        <p class="font-noto heading4 text-dark-blue font-semibold leading-[54px]"> <?= $headingTitle ?> </p>
     </div>
 
     <div class="grid grid-cols-1 gap-2 xl:gap-4 w-full">
@@ -28,7 +28,7 @@ $headingTitle = !empty(get_field('heading')) ? get_field('heading') : 'Your text
                         </div>
                         <div class="text-body-lg font-lato font-normal leading-[30px] text-black"><?= $product_item['description'] ?></div>
                     </div>
-                    <img id="btn-<?= $index ?>" src="<?= get_template_directory_uri(); ?>/public/images/<?= $index == 0 ? 'remove' : 'plus' ?>.png"
+                    <img id="btn-<?= $index ?>" src="<?= get_template_directory_uri(); ?>/public/images/<?= $index == 0 ? 'negative' : 'pluss' ?>.svg"
                         class=" collapse-btn p-[2px] w-5 lg:w-[32px]  h-auto cursor-pointer  object-cover object-center"
                         onclick="toggleCollapse('collapse-<?= $index ?>', 
                         'collapse2-<?= $index ?>',

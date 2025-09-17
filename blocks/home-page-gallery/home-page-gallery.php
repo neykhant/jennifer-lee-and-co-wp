@@ -31,14 +31,14 @@ $image_array = !empty(get_field('home-page-gallery')) ? get_field('home-page-gal
                 group-hover:top-1/2 group-hover:bottom-auto group-hover:-translate-y-1/2 
                 flex flex-col items-center text-white text-center px-4">
 
-                    <h5 class="text-button lg:sub-heading1 font-bold font-noto leading-[42px]">
+                    <h5 class="sub-heading1 font-bold font-noto leading-[42px]">
                         <?= $product_item['title'] ?>
                     </h5>
                     <div class="bg-brown-1 w-[90px] h-[6px] my-2 "></div>
 
                     <p class="mt-2 opacity-0 translate-y-4 transition-all duration-500
                   group-hover:opacity-100 group-hover:translate-y-0 
-                  font-normal leading-[27px] font-lato text-button lg:text-body-md">
+                  font-normal leading-[27px] font-lato text-body-md">
                         <?= $product_item['description'] ?>
                     </p>
 

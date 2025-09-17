@@ -9,12 +9,7 @@
 $footerImage = !empty(get_field('footer-image')) ? get_field('footer-image') : 'Your text here...';
 $image = !empty(get_field('image')) ? get_field('image') : 'Your text here...';
 $title = !empty(get_field('title')) ? get_field('title') : 'Your text here...';
-// $heading = !empty(get_field('heading')) ? get_field('heading') : 'Your text here...';
-// $heading2 = !empty(get_field('heading-2')) ? get_field('heading-2') : 'Your text here...';
-// $subHeading = !empty(get_field('sub-heading')) ? get_field('sub-heading') : 'Your text here...';
-// $contents = !empty(get_field('content-list')) ? get_field('content-list') : [];
 $cards = !empty(get_field('location-list')) ? get_field('location-list') : [];
-// $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
 $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
 
 
@@ -46,87 +41,97 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
 
     <div class="container sm:max-w-none sm:px-0">
         <div class="container-sm grid grid-cols-1 place-items-center py-[60px] lg:py-[120px]">
-            <div class="w-full max-w-[1360px] justify-between flex flex-col xl:flex-row items-stretch gap-[32px] lg:gap-[40px] col-span-full lg:col-span-12">
-                <?php foreach ($cards as $index => $product_item): ?>
-                    <!-- 2xl:min-w-[660px] -->
-                    <div class="p-[0px] w-full  basis-[calc(50%-10px)]  flex  flex-col justify-center items-start gap-[32px] ">
-                        <div class="flex lg:p-10 p-5 <?= $index == 0 ? '' : 'bg-[rgba(230,230,230,0.30)]' ?>  border border-light-grey w-full  flex-col justify-center items-start gap-[32px]">
-                            <?php if (!empty($product_item['image'])) : ?>
-                                <img class="h-[60px] w-[60px] object-cover aspect-square" src="<?= esc_url($product_item['image']['url']) ?>" alt="<?= esc_attr($product_item['image']['alt']) ?>" />
-                            <?php endif; ?>
-                            <div class="flex flex-col items-start gap-[15px] lg:gap-8">
-                                <div>
-                                    <div class="text-dark-blue font-noto sub-heading1 font-bold leading-[42px]"><?= esc_html($product_item['title']) ?></div>
-                                    <p class="text-body-text leading-[30px] text-body-lg font-lato font-normal"><?= esc_html($product_item['description']) ?></p>
-                                </div>
-                                <?php if (!empty($product_item['button-text'])) : ?>
-                                    <button
-                                        onclick="document.getElementById('section2').scrollIntoView({ behavior: 'smooth' });"
-                                        class=" text-black text-body-md hover:bg-brown-1 hover:border-brown-1 transition duration-300 ease-in-out hover:text-white font-lato font-medium px-6 py-4 border border-black leading-normal capitalize">
-                                        <?= esc_html($product_item['button-text']) ?>
-                                    </button>
+            <div class="w-full max-w-[1360px] justify-between flex xl:flex-col flex-col items-stretch gap-[32px] lg:gap-[40px] col-span-full lg:col-span-12">
+                <div class="flex flex-col xl:flex-row gap-10">
+                    <?php foreach ($cards as $index => $product_item): ?>
+                        <div class="p-[0px] w-full  basis-[calc(50%-10px)]  flex  flex-col justify-center items-start gap-[32px] ">
+                            <div class="flex lg:p-10 p-5 <?= $index == 0 ? '' : 'bg-[rgba(230,230,230,0.30)]' ?>  border border-light-grey w-full  flex-col justify-center items-start gap-[32px]">
+                                <?php if (!empty($product_item['image'])) : ?>
+                                    <img class="h-[60px] w-[60px] object-cover aspect-square" src="<?= esc_url($product_item['image']['url']) ?>" alt="<?= esc_attr($product_item['image']['alt']) ?>" />
                                 <?php endif; ?>
+                                <div class="flex flex-col items-start gap-[15px] lg:gap-8">
+                                    <div>
+                                        <div class="text-dark-blue font-noto sub-heading1 font-bold leading-[42px]"><?= esc_html($product_item['title']) ?></div>
+                                        <p class="text-body-text leading-[30px] text-body-lg font-lato font-normal"><?= esc_html($product_item['description']) ?></p>
+                                    </div>
+                                    <?php if (!empty($product_item['button-text'])) : ?>
+                                        <button
+                                            onclick="document.getElementById('section2').scrollIntoView({ behavior: 'smooth' });"
+                                            class=" text-black text-body-md hover:bg-brown-1 hover:border-brown-1 transition duration-300 ease-in-out hover:text-white font-lato font-medium px-6 py-4 border border-black leading-normal capitalize">
+                                            <?= esc_html($product_item['button-text']) ?>
+                                        </button>
+                                    <?php endif; ?>
 
-                                <?php if (!empty($product_item['phone-no'])) : ?>
-                                    <a href="tel:<?= esc_html($product_item['phone-no']) ?>" class="  heading3 font-noto font-semibold text-dark-blue leading-[60px]">
-                                        <?= esc_html($product_item['phone-no']) ?>
-                                    </a>
-                                <?php endif; ?>
-                            </div>
-                        </div>
-
-                        <div class="w-full flex flex-col p-4 lg:p-8 bg-light-blue flex-1 gap-6">
-                            <div class="relative w-full h-auto md:h-[214px] md:min-h-[399px] lg:max-h-[400px] overflow-hidden">
-                                <iframe
-                                    class="w-full h-full"
-                                    src="<?= $product_item['location_link'] ?>"
-                                    style="border:0;"
-                                    allowfullscreen=""
-                                    loading="lazy"
-                                    referrerpolicy="no-referrer-when-downgrade">
-                                </iframe>
-                            </div>
-                            <div class="sub-heading1 font-noto font-bold leading-[42px] text-black"><?= esc_html($product_item['location-title']) ?></div>
-                            <div class="flex flex-col gap-5">
-                                <div class="flex justify-start gap-[10px] items-center w-full">
-                                    <?php if ($product_item['location-phone1-image']) : ?>
-                                        <img class=" h-[24px] w-[24px] object-cover " src="<?= $product_item['location-phone1-image']['url'] ?>" alt="<?= $product_item['location-phone1-image']['alt'] ?>" />
+                                    <?php if (!empty($product_item['phone-no'])) : ?>
+                                        <a href="tel:<?= esc_html($product_item['phone-no']) ?>" class="  heading3 font-noto font-semibold text-dark-blue leading-[60px]">
+                                            <?= esc_html($product_item['phone-no']) ?>
+                                        </a>
                                     <?php endif; ?>
-                                    <a href="tel:<?= $product_item['location-phone-no-1'] ?>" class="text-body-lg font-lato font-normal leading-[30px] text-body-text">
-                                        <?= $product_item['location-phone-no-1'] ?>
-                                    </a>
-                                    <!-- <p class="text-body-lg font-lato font-normal leading-[30px] text-body-text"><?= esc_html($product_item['location-phone-no-1']) ?></p> -->
-                                </div>
-                                <div class="flex justify-start gap-[10px] items-center w-full">
-                                    <?php if ($product_item['location-phone2-image']) : ?>
-                                        <img class=" h-[24px] w-[24px] object-cover " src="<?= $product_item['location-phone2-image']['url'] ?>" alt="<?= $product_item['location-phone2-image']['alt'] ?>" />
-                                    <?php endif; ?>
-                                    <a href="tel:<?= $product_item['location-phone-no-2'] ?>" class="text-body-lg font-lato font-normal leading-[30px] text-body-text">
-                                        <?= $product_item['location-phone-no-2'] ?>
-                                    </a>
-                                    <!-- <p class="text-body-lg font-lato font-normal leading-[30px] text-body-text"><?= esc_html($product_item['location-phone-no-2']) ?></p> -->
-                                </div>
-                                <div class="flex justify-start gap-[10px] items-center w-full">
-                                    <?php if ($product_item['location-mail-image']) : ?>
-                                        <img class=" h-[24px] w-[24px] object-cover " src="<?= $product_item['location-mail-image']['url'] ?>" alt="<?= $product_item['location-mail-image']['alt'] ?>" />
-                                    <?php endif; ?>
-                                    <a href="mailto:<?= $product_item['location-mail-text'] ?>" class="text-body-lg font-lato font-normal leading-[30px] text-body-text">
-                                        <?= $product_item['location-mail-text'] ?>
-                                    </a>
-                                    <!-- <p class="text-body-lg font-lato font-normal leading-[30px] text-body-text"><?= esc_html($product_item['location-mail-text']) ?></p> -->
-                                </div>
-                                <div class="flex justify-start gap-[10px] items-center w-full">
-                                    <?php if ($product_item['location-icon']) : ?>
-                                        <img class=" h-[24px] w-[24px] object-cover " src="<?= $product_item['location-icon']['url'] ?>" alt="<?= $product_item['location-icon']['alt'] ?>" />
-                                    <?php endif; ?>
-                                    <p class="text-body-lg font-lato font-normal leading-[30px] text-body-text"><?= esc_html($product_item['location-text']) ?></p>
                                 </div>
                             </div>
                         </div>
-                    </div>
-                <?php endforeach; ?>
+                    <?php endforeach; ?>
+                </div>
+
+                <div class="flex flex-col xl:flex-row gap-10">
+                    <?php foreach ($cards as $index => $product_item): ?>
+                        <div class="p-[0px] w-full  basis-[calc(50%-10px)]  flex  flex-col justify-center items-start gap-[32px] ">
+                            <div class="w-full flex flex-col p-4 lg:p-8 bg-light-blue flex-1 gap-6">
+                                <div class="relative w-full h-auto md:h-[214px] md:min-h-[399px] lg:max-h-[400px] overflow-hidden">
+                                    <iframe
+                                        class="w-full h-full"
+                                        src="<?= $product_item['location_link'] ?>"
+                                        style="border:0;"
+                                        allowfullscreen=""
+                                        loading="lazy"
+                                        referrerpolicy="no-referrer-when-downgrade">
+                                    </iframe>
+                                </div>
+                                <div class="sub-heading1 font-noto font-bold leading-[42px] text-black"><?= esc_html($product_item['location-title']) ?></div>
+                                <div class="flex flex-col gap-4 xl:gap-5">
+                                    <div class="flex justify-start gap-[10px] items-center w-full">
+                                        <?php if ($product_item['location-phone1-image']) : ?>
+                                            <img class=" h-[24px] w-[24px] object-cover " src="<?= $product_item['location-phone1-image']['url'] ?>" alt="<?= $product_item['location-phone1-image']['alt'] ?>" />
+                                        <?php endif; ?>
+                                        <a href="tel:<?= $product_item['location-phone-no-1'] ?>" class="text-body-lg font-lato font-normal leading-[30px] text-body-text">
+                                            <?= $product_item['location-phone-no-1'] ?>
+                                        </a>
+                                    </div>
+                                    <div class="flex justify-start gap-[10px] items-center w-full">
+                                        <?php if ($product_item['location-phone2-image']) : ?>
+                                            <img class=" h-[24px] w-[24px] object-cover " src="<?= $product_item['location-phone2-image']['url'] ?>" alt="<?= $product_item['location-phone2-image']['alt'] ?>" />
+                                        <?php endif; ?>
+                                        <a href="tel:<?= $product_item['location-phone-no-2'] ?>" class="text-body-lg font-lato font-normal leading-[30px] text-body-text">
+                                            <?= $product_item['location-phone-no-2'] ?>
+                                        </a>
+                                    </div>
+                                    <div class="flex justify-start gap-[10px] items-center w-full">
+                                        <?php if ($product_item['location-mail-image']) : ?>
+                                            <img class=" h-[24px] w-[24px] object-cover " src="<?= $product_item['location-mail-image']['url'] ?>" alt="<?= $product_item['location-mail-image']['alt'] ?>" />
+                                        <?php endif; ?>
+                                        <a href="mailto:<?= $product_item['location-mail-text'] ?>" class="text-body-lg font-lato font-normal leading-[30px] text-body-text">
+                                            <?= $product_item['location-mail-text'] ?>
+                                        </a>
+                                    </div>
+                                    <div class="flex justify-start gap-[10px] items-center w-full">
+                                        <?php if ($product_item['location-icon']) : ?>
+                                            <img class=" h-[24px] w-[24px] object-cover " src="<?= $product_item['location-icon']['url'] ?>" alt="<?= $product_item['location-icon']['alt'] ?>" />
+                                        <?php endif; ?>
+                                        <p class="text-body-lg font-lato font-normal leading-[30px] text-body-text"><?= esc_html($product_item['location-text']) ?></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    <?php endforeach; ?>
+                </div>
+
             </div>
         </div>
+
+
+
+
+
         <!-- <div class="bg-gradient-to-r from-black/70 to-black/70 w-full h-[1052px] relative flex justify-center">
         <?php if ($footerImage) : ?>
             <img class="absolute h-full w-full object-cover mix-blend-overlay opacity-90 " src="<?= $footerImage['url'] ?>" alt="<?= $footerImage['alt'] ?>" />
@@ -145,7 +150,7 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
             <div class="absolute inset-0 bg-[rgba(243,241,239,0.70)]"></div>
             <div class="relative w-[80%] lg:w-1/2 xl:max-w-[1000px] flex flex-col justify-center items-center p-[30px] lg:p-[60px]  bg-white">
                 <!-- Your right side content -->
-                 <div class="heading5 font-noto font-semibold leading-normal text-black mb-8">發送諮詢</div>
+                <div class="heading5 font-noto font-semibold leading-normal text-black mb-8">發送諮詢</div>
                 <div class="right-form-column w-full" id="contactUs-form">
                     <?= ($form_id) ? do_shortcode('[wpforms id="' . $form_id . '"]') : '' ?>
                 </div>
