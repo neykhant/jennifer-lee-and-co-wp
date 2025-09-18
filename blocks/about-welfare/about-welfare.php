@@ -20,11 +20,11 @@ $image_array = !empty(get_field('welfare-list')) ? get_field('welfare-list') : [
         </div>
         <div class="grid grid-cols-1 lg:grid-cols-3 justify-items-center gap-4 md:gap-[30px] xl:gap-[60px] w-full">
             <?php foreach ($image_array as $index => $product_item): ?>
-                <div class=" flex w-full  flex-col justify-start items-start space-y-[20px] border-t-2 border-brown-2   <?= $index === 0 ? '' : '' ?>">
-                    <div class="mt-[20px]">
-                        <?php if ($product_item['image']) : ?> <img class=" w-[44px] h-[43px] object-cover" src="<?= $product_item['image']['url'] ?>" alt="<?= $product_item['image']['alt'] ?>" /><?php endif; ?>
+                <div class=" flex w-full  flex-col justify-start items-start space-y-[20px] border-t-4 border-brown-2   <?= $index === 0 ? '' : '' ?>">
+                    <div class="mt-[40px]">
+                        <?php if ($product_item['image']) : ?> <img class=" w-[80px] h-[80px] object-cover" src="<?= $product_item['image']['url'] ?>" alt="<?= $product_item['image']['alt'] ?>" /><?php endif; ?>
                     </div>
-                    <div class="flex flex-col justify-center items-center ml-[10px]">
+                    <div class="copyright-section flex flex-col justify-center items-center ml-[0px]">
                         <ul class=" list-disc space-y-[5px]">
                             <li class="mt-1  marker:text-brown-1 font-normal font-lato text-body-lg text-black">
                                 <?= $product_item['text-1'] ?>

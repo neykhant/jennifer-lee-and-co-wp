@@ -22,53 +22,139 @@
 
 @font-face {
   font-family: "Noto Serif HK";
-  src: url("../fonts/Noto_Serif_HK//NotoSerifHK-Regular.ttf")
-    format("truetype");
+  src: url("../fonts/Noto_Serif_HK//NotoSerifHK-Regular.ttf") format("truetype");
   font-weight: 400;
 }
 
 @font-face {
   font-family: "Lato";
-  src: url("../fonts/Lato/Lato-Regular.ttf")
-    format("truetype");
+  src: url("../fonts/Lato/Lato-Regular.ttf") format("truetype");
   font-weight: 400;
 }
 
-
 :root {
-  --min-vw: 640;
+  /* --min-vw: 640;
+  --max-vw: 1920; */
+
+  --min-vw: 430;
+  --min-vw-lg: 1280;
+  --min-vw-md: 430;
   --max-vw: 1920;
 
   /* convert to px */
   --min-vw-px: calc(var(--min-vw) * 1px);
+  --min-vw-lg-px: calc(var(--min-vw-lg) * 1px);
+  --min-vw-md-px: calc(var(--min-md-lg) * 1px);
   --max-vw-px: calc(var(--max-vw) * 1px);
 
   /* font sizes at --max-vw */
   --text-h1: 56;
+  --text-h1-lg: 50;
+  --text-h1-md: 47;
+  --text-h1-xs: 30;
+
   --text-h2: 48;
+  --text-h2-ld: 43;
+  --text-h2-md: 40;
+  --text-h2-xs: 26;
+
   --text-h3: 40;
+  --text-h3-lg: 36;
+  --text-h3-md: 33;
+  --text-h3-xs: 24;
+
   --text-h4: 36;
+  --text-h4-lg: 32;
+  --text-h4-md: 30;
+  --text-h4-xs: 22;
+
   --text-h5: 32;
+  --text-h5-lg: 29;
+  --text-h5-md: 27;
+  --text-h5-xs: 20;
+
   --sub-h1: 28;
+  --sub-h1-lg: 25;
+  --sub-h1-md: 23;
+  --sub-h1-xs: 18;
+
   --sub-h2: 24;
+  --sub-h2-lg: 22;
+  --sub-h2-md: 20;
+  --sub-h2-xs: 16;
+
+  --sub-h2-bold: 24;
+  --sub-h2-bold-lg: 22;
+  --sub-h2-bold-md: 20;
+  --sub-h2-bold-xs: 16;
+
   --sub-h3: 20;
-  --mobile-sub-h3: 22;
+  --sub-h3-lg: 18;
+  --sub-h3-md: 17;
+  --sub-h3-xs: 14;
+
+  --sub-h3-bold: 20;
+  --sub-h3-bold-lg: 18;
+  --sub-h3-bold-md: 17;
+  --sub-h3-bold-xs: 14;
+
   --text-body-lg: 20;
-  --text-menu: 20;
+  --text-body-lg-lg: 18;
+  --text-body-lg-md: 17;
+  --text-body-lg-xs: 14;
+
+  --text-body-lg-bold: 20;
+  --text-body-lg-bold-lg: 18;
+  --text-body-lg-bold-md: 17;
+  --text-body-lg-bold-xs: 14;
+
   --text-body-md: 18;
+  --text-body-md-lg: 16;
+  --text-body-md-md: 15;
+  --text-body-md-xs: 12;
+
+  --text-body-md-bold: 18;
+  --text-body-md-bold-lg: 16;
+  --text-body-md-bold-md: 15;
+  --text-body-md-bold-xs: 12;
+
   --text-body-sm: 16;
+  --text-body-sm-lg: 14;
+  --text-body-sm-md: 13.5;
+  --text-body-sm-xs: 11;
+
   --text-eye-brow: 16;
+  --text-eye-brow-lg: 14;
+  --text-eye-brow-md: 13.5;
+  --text-eye-brow-xs: 11;
+
   --text-eye-brow-sm: 14;
+  --text-eye-brow-sm-lg: 13;
+  --text-eye-brow-sm-md: 11;
+  --text-eye-brow-sm-xs: 10;
+
   --text-button: 18;
+  --text-button-lg: 16;
+  --text-button-md: 15;
+  --text-button-xs: 12;
+
+  --text-menu: 20;
+  --text-menu-lg: 18;
+  --text-menu-md: 17;
+  --text-menu-xs: 14;
+
+
+  
+  --mobile-sub-h3: 22;
   --text-mobile-subheading: 17;
   --text-body-3: 16;
   --text-base: 16;
   --text-mobile-base: 10;
 
   /* font sizes at --min-vw */
-  --text-h1-min: 40;
-  --text-h2-min: calc(var(--text-h2) * 0.5);
-  --text-h3-min: calc(var(--text-h3) * 0.6);
+  /* --text-h1-min: 40; */
+  /* --text-h2-min: calc(var(--text-h2) * 0.5); */
+  /* --text-h3-min: calc(var(--text-h3) * 0.6);
   --text-h4-min: calc(var(--text-h4) * 0.7);
   --text-h5-min: calc(var(--text-h5) * 0.75);
   --sub-h1-min: calc(var(--sub-h1) * 0.75);
@@ -86,25 +172,25 @@
   --text-eye-brow-sm-min: calc(var(--text-eye-brow-sm) * 0.75);
   --text-body-3-min: calc(var(--text-body-3) * 0.75);
   --text-base-min: 14;
-  --text-mobile-base-min: calc(var(--text-mobile-base) * 0.75);;
+  --text-mobile-base-min: calc(var(--text-mobile-base) * 0.75); */
 }
 body {
-  @apply font-primary;
+  /* @apply font-primary; */
 }
 
 @layer components {
-  .font-primary {
+  /* .font-primary {
     font-family: "Palatino Linotype", serif;
-  }
+  } */
 
   .fluid-fs {
     --max-fs: var(--text-base);
     --min-fs: var(--text-base-min);
-
+    /* screen size */
     --slope: calc(
       (var(--max-fs) - var(--min-fs)) / (var(--max-vw) - var(--min-vw))
     );
-
+    /* ----end */
     --min-fs-px: calc(var(--min-fs) * 1px);
     --max-fs-px: calc(var(--max-fs) * 1px);
     --fs-px: calc(var(--slope) * (100vw - var(--min-vw-px)) + var(--min-fs-px));
@@ -116,70 +202,483 @@ body {
     @apply fluid-fs;
 
     --max-fs: var(--text-h1);
-    --min-fs: var(--text-h1-min);
-    line-height: 1.5;
+    --min-fs: var(--text-h1-xs);
+
+    @media screen and (min-width: 430px) {
+      --min-vw: 430;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1279;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-h1-lg);
+      --min-fs: var(--text-h1-md);
+    }
+
+    @media screen and (min-width: 1280px) {
+      --min-vw: 1280;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1919;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-h1);
+      --min-fs: var(--text-h1-lg);
+    }
   }
 
   .heading2 {
     @apply fluid-fs;
 
     --max-fs: var(--text-h2);
-    --min-fs: var(--text-h2-min);
-    line-height: 1.5;
+    --min-fs: var(--text-h2-xs);
+
+    @media screen and (min-width: 430px) {
+      --min-vw: 430;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1279;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-h2-lg);
+      --min-fs: var(--text-h2-md);
+    }
+
+    @media screen and (min-width: 1280px) {
+      --min-vw: 1280;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1919;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-h2);
+      --min-fs: var(--text-h2-lg);
+    }
   }
 
   .heading3 {
     @apply fluid-fs;
 
     --max-fs: var(--text-h3);
-    --min-fs: var(--text-h3-min);
-    line-height: 1.25;
+    --min-fs: var(--text-h3-xs);
+
+    @media screen and (min-width: 430px) {
+      --min-vw: 430;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1279;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-h3-lg);
+      --min-fs: var(--text-h3-md);
+    }
+
+    @media screen and (min-width: 1280px) {
+      --min-vw: 1280;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1919;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-h3);
+      --min-fs: var(--text-h3-lg);
+    }
   }
 
   .heading4 {
     @apply fluid-fs;
 
     --max-fs: var(--text-h4);
-    --min-fs: var(--text-h4-min);
-    line-height: 1.25;
+    --min-fs: var(--text-h4-xs);
+
+    @media screen and (min-width: 430px) {
+      --min-vw: 430;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1279;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-h4-lg);
+      --min-fs: var(--text-h4-md);
+    }
+
+    @media screen and (min-width: 1280px) {
+      --min-vw: 1280;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1919;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-h4);
+      --min-fs: var(--text-h4-lg);
+    }
   }
 
   .heading5 {
     @apply fluid-fs;
 
     --max-fs: var(--text-h5);
-    --min-fs: var(--text-h5-min);
-    line-height: 1.5;
+    --min-fs: var(--text-h5-xs);
+
+    @media screen and (min-width: 430px) {
+      --min-vw: 430;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1279;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-h5-lg);
+      --min-fs: var(--text-h5-md);
+    }
+
+    @media screen and (min-width: 1280px) {
+      --min-vw: 1280;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1919;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-h5);
+      --min-fs: var(--text-h5-lg);
+    }
   }
 
   .sub-heading1 {
     @apply fluid-fs;
 
     --max-fs: var(--sub-h1);
-    --min-fs: var(--sub-h1-min);
-    line-height: 1.5;
+    --min-fs: var(--sub-h1-xs);
+
+    @media screen and (min-width: 430px) {
+      --min-vw: 430;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1279;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--sub-h1-lg);
+      --min-fs: var(--sub-h1-md);
+    }
+
+    @media screen and (min-width: 1280px) {
+      --min-vw: 1280;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1919;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--sub-h1);
+      --min-fs: var(--sub-h1-lg);
+    }
   }
 
   .sub-heading2 {
     @apply fluid-fs;
 
     --max-fs: var(--sub-h2);
-    --min-fs: var(--sub-h2-min);
-    line-height: 1.5;
+    --min-fs: var(--sub-h2-xs);
+
+    @media screen and (min-width: 430px) {
+      --min-vw: 430;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1279;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--sub-h2-lg);
+      --min-fs: var(--sub-h2-md);
+    }
+
+    @media screen and (min-width: 1280px) {
+      --min-vw: 1280;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1919;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--sub-h2);
+      --min-fs: var(--sub-h2-lg);
+    }
   }
 
+  .sub-heading2-bold {
+    @apply fluid-fs;
+
+    --max-fs: var(--sub-h2-bold);
+    --min-fs: var(--sub-h2-bold-xs);
+
+    @media screen and (min-width: 430px) {
+      --min-vw: 430;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1279;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--sub-h2-bold-lg);
+      --min-fs: var(--sub-h2-bold-md);
+    }
+
+    @media screen and (min-width: 1280px) {
+      --min-vw: 1280;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1919;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--sub-h2-bold);
+      --min-fs: var(--sub-h2-bold-lg);
+    }
+  }
+
+  .sub-heading3 {
+    @apply fluid-fs;
+
+    --max-fs: var(--sub-h3);
+    --min-fs: var(--sub-h3-xs);
+
+    @media screen and (min-width: 430px) {
+      --min-vw: 430;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1279;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--sub-h3-lg);
+      --min-fs: var(--sub-h3-md);
+    }
+
+    @media screen and (min-width: 1280px) {
+      --min-vw: 1280;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1919;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--sub-h3);
+      --min-fs: var(--sub-h3-lg);
+    }
+  }
+
+  .sub-heading3-bold {
+    @apply fluid-fs;
+
+    --max-fs: var(--sub-h3-bold);
+    --min-fs: var(--sub-h3-bold-xs);
+
+    @media screen and (min-width: 430px) {
+      --min-vw: 430;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1279;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--sub-h3-bold-lg);
+      --min-fs: var(--sub-h3-bold-md);
+    }
+
+    @media screen and (min-width: 1280px) {
+      --min-vw: 1280;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1919;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--sub-h3-bold);
+      --min-fs: var(--sub-h3-bold-lg);
+    }
+  }
+
+  .text-body-lg {
+    @apply fluid-fs;
+
+    --max-fs: var(--text-body-lg);
+    --min-fs: var(--text-body-lg-xs);
+
+    @media screen and (min-width: 430px) {
+      --min-vw: 430;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1279;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-body-lg-lg);
+      --min-fs: var(--text-body-lg-md);
+    }
+
+    @media screen and (min-width: 1280px) {
+      --min-vw: 1280;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1919;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-body-lg);
+      --min-fs: var(--text-body-lg-lg);
+    }
+  }
+
+  .text-body-lg-bold {
+    @apply fluid-fs;
+
+    --max-fs: var(--text-body-lg-bold);
+    --min-fs: var(--text-body-lg-bold-xs);
+
+    @media screen and (min-width: 430px) {
+      --min-vw: 430;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1279;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-body-lg-bold-lg);
+      --min-fs: var(--text-body-lg-bold-md);
+    }
+
+    @media screen and (min-width: 1280px) {
+      --min-vw: 1280;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1919;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-body-lg-bold);
+      --min-fs: var(--text-body-lg-bold-lg);
+    }
+  }
+
+  .text-body-md {
+    @apply fluid-fs;
+
+    --max-fs: var(--text-body-md);
+    --min-fs: var(--text-body-md-xs);
+
+    @media screen and (min-width: 430px) {
+      --min-vw: 430;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1279;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-body-md-lg);
+      --min-fs: var(--text-body-md-md);
+    }
+
+    @media screen and (min-width: 1280px) {
+      --min-vw: 1280;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1919;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-body-md);
+      --min-fs: var(--text-body-md-lg);
+    }
+  }
+
+  .text-body-md-bold {
+    @apply fluid-fs;
+
+    --max-fs: var(--text-body-md-bold);
+    --min-fs: var(--text-body-md-bold-xs);
+
+    @media screen and (min-width: 430px) {
+      --min-vw: 430;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1279;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-body-md-bold-lg);
+      --min-fs: var(--text-body-md-bold-md);
+    }
+
+    @media screen and (min-width: 1280px) {
+      --min-vw: 1280;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1919;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-body-md-bold);
+      --min-fs: var(--text-body-md-bold-lg);
+    }
+  }
+
+  .text-body-sm {
+    @apply fluid-fs;
+
+    --max-fs: var(--text-body-sm);
+    --min-fs: var(--text-body-sm-xs);
+
+    @media screen and (min-width: 430px) {
+      --min-vw: 430;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1279;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-body-sm-lg);
+      --min-fs: var(--text-body-sm-md);
+    }
+
+    @media screen and (min-width: 1280px) {
+      --min-vw: 1280;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1919;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-body-sm);
+      --min-fs: var(--text-body-sm-lg);
+    }
+  }
+
+  .text-eye-brow {
+    @apply fluid-fs;
+
+    --max-fs: var(--text-eye-brow);
+    --min-fs: var(--text-eye-brow-xs);
+
+    @media screen and (min-width: 430px) {
+      --min-vw: 430;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1279;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-eye-brow-lg);
+      --min-fs: var(--text-eye-brow-md);
+    }
+
+    @media screen and (min-width: 1280px) {
+      --min-vw: 1280;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1919;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-eye-brow);
+      --min-fs: var(--text-eye-brow-lg);
+    }
+  }
+
+  .text-eye-brow-sm {
+    @apply fluid-fs;
+
+    --max-fs: var(--text-eye-brow-sm);
+    --min-fs: var(--text-eye-brow-sm-xs);
+
+    @media screen and (min-width: 430px) {
+      --min-vw: 430;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1279;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-eye-brow-sm-lg);
+      --min-fs: var(--text-eye-brow-sm-md);
+    }
+
+    @media screen and (min-width: 1280px) {
+      --min-vw: 1280;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1919;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-eye-brow-sm);
+      --min-fs: var(--text-eye-brow-sm-lg);
+    }
+  }
+
+  .text-button {
+    @apply fluid-fs;
+
+    --max-fs: var(--text-button);
+    --min-fs: var(--text-button-xs);
+
+    @media screen and (min-width: 430px) {
+      --min-vw: 430;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1279;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-button-lg);
+      --min-fs: var(--text-button-md);
+    }
+
+    @media screen and (min-width: 1280px) {
+      --min-vw: 1280;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1919;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-button);
+      --min-fs: var(--text-button-lg);
+    }
+  }
+
+  .text-menu {
+    @apply fluid-fs;
+
+    --max-fs: var(--text-menu);
+    --min-fs: var(--text-menu-xs);
+
+    @media screen and (min-width: 430px) {
+      --min-vw: 430;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1279;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-menu-lg);
+      --min-fs: var(--text-menu-md);
+    }
+
+    @media screen and (min-width: 1280px) {
+      --min-vw: 1280;
+      --min-vw-px: calc(var(--min-vw) * 1px);
+      --max-vw: 1919;
+      --max-vw-px: calc(var(--max-vw) * 1px);
+      --max-fs: var(--text-menu);
+      --min-fs: var(--text-menu-lg);
+    }
+  }
+
+/*   
   .mobile-sub-heading3 {
     @apply fluid-fs;
 
     --max-fs: var(--mobile-sub-h3);
     --min-fs: var(--mobile-sub-h3-min);
-    line-height: 1.5;
-  }
-  .sub-heading3 {
-    @apply fluid-fs;
-
-    --max-fs: var(--sub-h3);
-    --min-fs: var(--sub-h3-min);
     line-height: 1.5;
   }
 
@@ -191,68 +690,12 @@ body {
     line-height: 1.5;
   }
 
-  .text-body-lg {
-    @apply fluid-fs;
-
-    --max-fs: var(--text-body-lg);
-    --min-fs: var(--text-body-lg-min);
-    line-height: 150%;
-  }
-
-  .text-menu {
-    @apply fluid-fs;
-
-    --max-fs: var(--text-menu);
-    --min-fs: var(--text-menu-min);
-    line-height: 150%;
-  }
-
-  .text-button {
-    @apply fluid-fs;
-
-    --max-fs: var(--text-button);
-    --min-fs: var(--text-button-min);
-    line-height: 150%;
-  }
-
   .mobile-subheading {
     @apply fluid-fs;
 
     --max-fs: var(--text-mobile-subheading);
     --min-fs: var(--text-mobile-subheading-min);
     line-height: 150%;
-  }
-
-  .text-body-md {
-    @apply fluid-fs;
-
-    --max-fs: var(--text-body-md);
-    --min-fs: var(--text-body-md-min);
-    line-height: 1.5;
-  }
-
-  .text-body-sm {
-    @apply fluid-fs;
-
-    --max-fs: var(--text-body-sm);
-    --min-fs: var(--text-body-sm-min);
-    line-height: 1.5;
-  }
-
-  .text-eye-brow {
-    @apply fluid-fs;
-
-    --max-fs: var(--text-eye-brow);
-    --min-fs: var(--text-eye-brow-min);
-    line-height: 1.5;
-  }
-
-  .text-eye-brow-sm {
-    @apply fluid-fs;
-
-    --max-fs: var(--text-eye-brow-sm);
-    --min-fs: var(--text-eye-brow-sm-min);
-    line-height: 1.5;
   }
 
   .text-body-3 {
@@ -269,5 +712,5 @@ body {
     --max-fs: var(--text-mobile-base);
     --min-fs: var(--text-mobile-base-min);
     line-height: 1.5;
-  }
+  } */
 }

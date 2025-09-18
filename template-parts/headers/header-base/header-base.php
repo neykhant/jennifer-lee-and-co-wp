@@ -182,7 +182,7 @@ $header_contact_link = !empty(get_field('header_contact_link', 'option')) ? get_
       if (secondMenu && secondMenuLink) {
          secondMenuLink.addEventListener("click", (e) => {
             e.preventDefault(); // stop navigation
-            secondMenu.classList.toggle("open"); // toggle class to show/hide submenu
+            // secondMenu.classList.toggle("open"); // toggle class to show/hide submenu
          });
       }
    });
