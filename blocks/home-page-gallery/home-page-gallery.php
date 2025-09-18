@@ -17,12 +17,15 @@ $image_array = !empty(get_field('home-page-gallery')) ? get_field('home-page-gal
             $link_url = $product_item['link']['url'];
             $link_target = $product_item['link']['target'] ? $product_item['link']['target'] : '_self';
         ?>
-            <a href="<?= $link_url ?>" target="<?= $link_target ?>" class="relative group <?= $index === 0 ? 'md:col-span-3' : 'col-span-1' ?>">
+            <a href="<?= $link_url ?>" target="<?= $link_target ?>" class="relative overflow-hidden group <?= $index === 0 ? 'md:col-span-3' : 'col-span-1' ?>">
                 <!-- Image -->
                 <?php if ($product_item['image']) : ?> <img class="w-full h-full object-cover" src="<?= $product_item['image']['url'] ?>" alt="<?= $product_item['image']['alt'] ?>" /><?php endif; ?>
                 <!-- Overlay -->
-                <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 
+                <div class="absolute inset-0 opacity-1000 
+                transition-opacity duration-500 
+                group-hover:[background:linear-gradient(180deg,rgba(0,0,0,0.48)_0%,rgba(0,0,0,0.63)_28.37%,rgba(0,0,0,0.80)_60.17%)]
             [background:linear-gradient(180deg,rgba(0,0,0,0)_0%,rgba(0,0,0,0.70)_60.17%)]">
+
                 </div>
 
                 <!-- Content -->

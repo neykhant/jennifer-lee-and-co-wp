@@ -30,7 +30,7 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
 
     <div class="flex flex-col justify-between items-start gap-[0px] col-span-full lg:col-span-9 lg:pr-[80px] lg:border-r-2 lg:border-r-light-grey">
 
-        <div class="heading5 mb-6 w-full text-start px-[24px] py-[16px] font-semibold text-dark-blue font-noto bg-light-grey"><?= $heading ?></div>
+        <div class="heading5 mb-6 w-full text-start px-6 py-4 font-semibold text-dark-blue font-noto bg-light-grey"><?= $heading ?></div>
 
         <div class="px-[24px] flex flex-col gap-5 w-full mb-8 lg:mb-[60px]">
             <p class="text-body-lg font-normal leading-[30px] text-body-text"><?= $subHeading ?></p>
@@ -45,7 +45,7 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
             <?php endforeach; ?>
         </div>
 
-        <div class=" w-full mb-6 text-start text-dark-blue bg-light-grey font-noto heading5 px-[24px] py-[16px] font-semibold ">
+        <div class=" w-full mb-6 text-start text-dark-blue bg-light-grey font-noto heading5 px-6 py-4 font-semibold ">
             <?= $heading2 ?>
         </div>
         <div class="w-full grid grid-cols-1 md:grid-cols-2  gap-[20px]">

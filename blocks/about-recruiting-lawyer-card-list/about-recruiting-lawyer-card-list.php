@@ -85,7 +85,7 @@ $headingTitle = !empty(get_field('heading')) ? get_field('heading') : 'Your text
             line.style.display = "none";
             content.style.display = "none";
             section.classList.remove("bg-[rgba(169,144,102,0.05)]");
-            button.src = "<?= get_template_directory_uri(); ?>/public/images/plus.png";
+            button.src = "<?= get_template_directory_uri(); ?>/public/images/pluss.svg";
 
         }
         
