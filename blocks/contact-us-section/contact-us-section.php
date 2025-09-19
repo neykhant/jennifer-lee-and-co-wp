@@ -41,8 +41,8 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
 
     <div class="container sm:max-w-none sm:px-0">
         <div class="container-sm grid grid-cols-1 place-items-center py-[60px] lg:py-[120px]">
-            <div class="w-full max-w-[1360px] justify-between flex xl:flex-col flex-col items-stretch gap-[32px] lg:gap-[40px] col-span-full lg:col-span-12">
-                <div class="flex flex-col xl:flex-row gap-10">
+            <div class="w-full max-w-[1360px] justify-between flex xl:flex-col flex-col items-stretch gap-8 lg:gap-10 col-span-full lg:col-span-12">
+                <div class="flex flex-col xl:flex-row gap-8 lg:gap-10">
                     <?php foreach ($cards as $index => $product_item): ?>
                         <div class="p-[0px] w-full  basis-[calc(50%-10px)]  flex  flex-col justify-center items-start gap-[32px] ">
                             <div class="flex lg:p-10 p-5 <?= $index == 0 ? '' : 'bg-[rgba(230,230,230,0.30)]' ?>  border border-light-grey w-full  flex-col justify-center items-start gap-[32px]">
@@ -73,7 +73,7 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
                     <?php endforeach; ?>
                 </div>
 
-                <div class="flex flex-col xl:flex-row gap-10">
+                <div class="flex flex-col xl:flex-row gap-8 lg:gap-10">
                     <?php foreach ($cards as $index => $product_item): ?>
                         <div class="p-[0px] w-full  basis-[calc(50%-10px)]  flex  flex-col justify-center items-start gap-[32px] ">
                             <div class="w-full flex flex-col p-4 lg:p-8 bg-light-blue flex-1 gap-6">

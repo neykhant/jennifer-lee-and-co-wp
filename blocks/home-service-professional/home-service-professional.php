@@ -24,7 +24,7 @@ $homeFooterBannerList = !empty(get_field('home-page-footer-banner-list')) ? get_
         <?php foreach ($homeFooterBannerList as $index => $item): ?>
             <div class="flex flex-col gap-5 w-full md:w-[calc(25%-8px)] items-center">
                 <img class="w-auto h-[100px] object-contain " src="<?= $item['image']['url'] ?>" alt="<?= $item['image']['alt'] ?>" />
-                <p class=" font-noto font-bold sub-heading3 capitalize text-dark-blue"><?= $item['title'] ?></p>
+                <p class="text-center font-noto font-bold sub-heading3 capitalize text-dark-blue"><?= $item['title'] ?></p>
             </div>
         <?php endforeach; ?>
 

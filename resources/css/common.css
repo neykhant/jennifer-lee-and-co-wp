@@ -143,13 +143,7 @@ ul.custom-list > li {
   /* margin-right: 100px !important; */
 }
 
-.wpforms-field-label {
-  font-weight: 400 !important;
-  font-size: calc(var(--text-body-md) * 0.75) !important;
-  font-family: "Lato", sans-serif !important;
-  line-height: 27px !important;
-  color: #656363 !important;
-}
+
 
 .wpforms-field-medium {
   min-width: 100% !important;
@@ -358,3 +352,20 @@ div.wpforms-container-full input[type="text"]::placeholder {
 }
 
 
+
+
+.dropdown-btn {
+  position: relative; /* so ::after can position inside */
+  padding-right: 2rem; /* space for arrow */
+}
+
+.dropdown-btn::after {
+  content: "▼";                /* ▼ arrow (you can use '▾' or '\25BC') */
+  position: absolute;
+  right: 1rem;                 /* distance from right edge */
+  top: 50%;
+  transform: translateY(-50%); /* vertically center */
+  font-size: 0.8rem;
+  color: #333;                 /* arrow color */
+  pointer-events: none;        /* avoid click issues */
+}

@@ -23,7 +23,7 @@ function renderDropdown(
     <div class="relative inline-block text-left my-5 lg:hidden">
         <button
             id="dropdownButton"
-            class=" w-full px-4 py-2 bg-light-grey text-black rounded-lg shadow hover:bg-slate-200 focus:outline-none">
+            class="dropdown-btn w-full px-4 py-2 bg-light-grey text-black rounded-lg shadow hover:bg-slate-200 focus:outline-none">
             <?= $firstItem['name']['title'] ?>
         </button>
         <div
