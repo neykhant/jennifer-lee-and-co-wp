@@ -50,7 +50,7 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
         </div>
         <div class="w-full grid grid-cols-1 md:grid-cols-2  gap-[20px]">
             <?php foreach ($cards as $index => $product_item): ?>
-                <div class="p-[20px] lg:p-[40px]  border border-light-grey ">
+                <!-- <div class="p-[20px] lg:p-[40px]  border border-light-grey ">
                     <div class="flex justify-center items-center gap-[24px] ">
                         <?php if (!empty($product_item['image'])) : ?>
                             <img class="h-[56px] w-[56px] object-cover" src="<?= esc_url($product_item['image']['url']) ?>" alt="<?= esc_attr($product_item['image']['alt']) ?>" />
@@ -60,7 +60,11 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
                             <p class="text-body-text leading-[30px] text-body-lg font-lato font-normal"><?= esc_html($product_item['description']) ?></p>
                         </div>
                     </div>
-                </div>
+                </div> -->
+                <?php include get_template_directory() . '/blocks/common/other-card/other-card.php';
+                render_card($product_item);
+                ?>
+
             <?php endforeach; ?>
         </div>
     </div>
