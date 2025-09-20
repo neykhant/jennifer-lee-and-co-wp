@@ -12,6 +12,7 @@ $titleBtnText = !empty(get_field('title-button')) ? get_field('title-button') : 
 $lastBtnText = !empty(get_field('last-button-text')) ? get_field('last-button-text') : 'Your text here...';
 $description = !empty(get_field('description')) ? get_field('description') : 'Your text here...';
 $image_array = !empty(get_field('recruiting-list')) ? get_field('recruiting-list') : [];
+
 ?>
 
 <!-- <div block-name="about-recuiting-section" class="container m-auto sm:max-w-none sm:px-0">

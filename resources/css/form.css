@@ -225,9 +225,21 @@ div.wpforms-container-full input[type="checkbox"]:checked:before {
 }
 
 .wpforms-container .wpforms-recaptcha-container {
-  @apply mb-8;
+  /* @apply mb-8; */
 }
 
 .wpforms-field:last-child {
   margin-bottom: 0px !important;
+}
+
+.wpforms-is-turnstile .g-recaptcha > div {
+  transform: scale(0.8);
+  transform-origin: left;
+}
+
+@media (max-width: 640px) {
+  .wpforms-is-turnstile .g-recaptcha > div {
+    transform: scale(0.5);
+    transform-origin: left;
+  }
 }

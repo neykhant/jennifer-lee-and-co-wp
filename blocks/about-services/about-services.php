@@ -19,7 +19,7 @@ $chooseDescription = !empty(get_field('choose-description')) ? get_field('choose
         <p class=" flex-[1_0_0] text-nowrap heading4 font-semibold leading-[54px] font-noto text-dark-blue"><?= $title ?></p>
         <p class="text-body-text font-lato font-normal text-body-lg leading-[30px]"><?= $description ?></p>
     </div>
-    <div class="relative xl:pb-[120px] md:pb-[60px] py-10 flex flex-col gap-5 md:gap-0 md:hidden">
+    <div class="relative xl:pb-[120px] md:pb-[60px] py-10 flex flex-col gap-10 md:gap-0">
         <div class="max-w-[900px]  aspect-[900/473]">
             <?php if ($image) : ?>
                 <img class=" h-full w-full object-center object-cover " src="<?= $image['url'] ?>" alt="<?= $image['alt'] ?>" />

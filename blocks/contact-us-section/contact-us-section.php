@@ -143,12 +143,12 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
         </div> -->
     </div>
     <div id="section2">
-        <div class="relative  flex justify-center items-center py-[30px] lg:py-[60px]">
+        <div class="relative  flex justify-center items-center py-3 lg:py-[30px] xl:py-[60px]">
             <?php if ($footerImage) : ?>
                 <img class="absolute h-full w-full object-cover filter blur-[2px] " src="<?= $footerImage['url'] ?>" alt="<?= $footerImage['alt'] ?>" />
             <?php endif; ?>
             <div class="absolute inset-0 bg-[rgba(243,241,239,0.70)]"></div>
-            <div class="relative w-[80%] lg:w-1/2 xl:max-w-[1000px] flex flex-col justify-center items-center p-[30px] lg:p-[60px]  bg-white">
+            <div class="relative w-[80%] lg:w-1/2 xl:max-w-[1000px] flex flex-col justify-center items-center p-[20px] md:p-[30px] xl:p-[60px]  bg-white">
                 <!-- Your right side content -->
                 <div class="heading5 font-noto font-semibold leading-normal text-black mb-8">發送諮詢</div>
                 <div class="right-form-column w-full" id="contactUs-form">
