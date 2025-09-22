@@ -24,7 +24,8 @@ header .primary-menu-menu-container .primary-menu-li {
 }
 
 header .primary-menu-menu-container > .primary-menu-li:last-child {
-  @apply bg-brown-2 xl:px-6 xl:py-4 px-3 py-2;
+  /* @apply bg-brown-2 xl:px-6 xl:py-4 px-3 py-2; */
+  /* @apply text-brown-2; */
 }
 
 header .primary-menu-menu-container li a:hover {
@@ -38,7 +39,7 @@ header .primary-menu-menu-container > li:last-child a:hover {
 
 header .primary-menu-menu-container > .primary-menu-li:last-child:hover {
   /* kahnt222 */
-  @apply bg-brown-1;
+  /* @apply bg-brown-1; */
 }
 
 header .primary-menu-menu-container .primary-menu-li > a {
@@ -53,9 +54,8 @@ header .primary-menu-menu-container .sub-menu {
 } */
 
 .zr-menu-close img {
-  filter: brightness(0) invert(1) ; /* turns black → white */
+  filter: brightness(0) invert(1); /* turns black → white */
 }
-
 
 @media (min-width: 1024px) {
   header .primary-menu-menu-container > .menu-item:hover .sub-menu {
@@ -64,19 +64,24 @@ header .primary-menu-menu-container .sub-menu {
 }
 
 header .primary-menu-menu-container .sub-menu .menu-item {
-    /* khant 87797*/
+  /* khant 87797*/
   @apply mb-[26px] last:mb-1;
 }
 
 header .primary-menu-menu-container .sub-menu a {
   @apply font-normal capitalize text-menu leading-[30px] font-lato text-black inline-block text-nowrap;
 }
+
 header .zr-mobile-menu img {
   filter: brightness(0) invert(1);
   /* filter: brightness(0) saturate(100%) invert(20%) sepia(21%) saturate(4900%) hue-rotate(207deg) brightness(92%) contrast(88%); */
 }
 
 @media (max-width: 1023px) {
+  header .primary-menu-menu-container .sub-menu a {
+    @apply text-white;
+  }
+
   header .primary-menu-menu-container .sub-menu .menu-item {
     /* khant */
     @apply mb-[10px] last:mb-1;
@@ -117,7 +122,8 @@ header .zr-mobile-menu img {
   }
 
   header .primary-menu-container {
-    @apply py-5 xs:py-10;
+    /* khant */
+    @apply pt-5 xs:py-10;
   }
 
   header .primary-menu-menu-container {
@@ -125,11 +131,11 @@ header .zr-mobile-menu img {
   }
 
   header .primary-menu-menu-container li:not(.sub-menu li) {
-    @apply mb-7 last:mb-0 block text-white relative last:bg-brown-2 last:text-white;
+    @apply mb-7 last:mb-0 block text-white relative  last:text-white;
   }
 
   header .primary-menu-menu-container li:not(.sub-menu li):last-child {
-    @apply text-center;
+    /* @apply ; */
   }
 
   header .primary-menu-menu-container .menu-item li:last-child {
@@ -266,4 +272,39 @@ header .zr-mobile-menu img {
 
 .primary-menu-menu-container .menu-item:hover > .sub-menu li {
   @apply text-black text-menu font-lato leading-[30px] capitalize font-medium;
+}
+
+.lang-contact {
+  @apply text-body-lg font-lato leading-[30px] font-semibold text-white;
+}
+
+.chinese-text {
+  @apply text-brown-2;
+}
+
+.contact-us-btn {
+  @apply px-6 py-4 bg-brown-2 hover:bg-brown-1;
+}
+
+.language-menu .wpml-ls-legacy-list-horizontal li {
+  @apply text-body-lg font-lato leading-[30px] font-semibold text-white flex;
+}
+
+.language-menu .wpml-ls-legacy-list-horizontal li:first-child::after {
+  content: "|";         /* the separator */
+  display: inline-block; /* ensures spacing works */
+  margin: 0 10px;         /* adjust horizontal spacing */
+  color: #fff; 
+}
+
+.wpml-ls-current-language {
+  @apply !text-brown-2;
+}
+
+.language-menu ul {
+  @apply flex;
+}
+
+.language-menu{
+  @apply lg:ml-8 mb-6 lg:mb-0;
 }

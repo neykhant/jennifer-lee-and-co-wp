@@ -5,7 +5,7 @@
  */
 
 $header_logo = get_field('header_logo', 'option');
-$header_contact_link = !empty(get_field('header_contact_link', 'option')) ? get_field('header_contact_link', 'option') : [];
+$header_contact_link = !empty(get_field('header_link_contact', 'option')) ? get_field('header_link_contact', 'option') : [];
 
 ?>
 
@@ -22,7 +22,7 @@ $header_contact_link = !empty(get_field('header_contact_link', 'option')) ? get_
             <div class="py-5 w-full block lg:hidden zr-menu-close">
                <img class="ml-auto w-6 h-6 cursor-pointer" src="<?php echo get_template_directory_uri(); ?>/public/images/close-icon.svg" alt="mobile menu close icon" />
             </div>
-            <nav class="">
+            <nav class="lg:flex justify-between items-center">
                <?php
                wp_nav_menu(
                   array(
@@ -35,31 +35,26 @@ $header_contact_link = !empty(get_field('header_contact_link', 'option')) ? get_
                   )
                );
                ?>
-               <div><?php do_action('wpml_add_language_selector'); ?></div>
+               <div class="language-menu"><?php do_action('wpml_add_language_selector'); ?></div>
+               <div class="flex justify-between items-center lang-contact">
+                  <?php if ($header_contact_link):
+                     $link_url = $header_contact_link['url'];
+                     $link_title = $header_contact_link['title'];
+                     $link_target = $header_contact_link['target'] ? $header_contact_link['target'] : '_self'; ?>
+                     <div class="lg:ml-8 w-full mt-5 xs:mt-1 lg:mt-0 block lg:inline-flex items-center lg:h-full">
+                        <a href="<?= $link_url ?>" target="<?= $link_target ?>" class="bg-brown-2 text-center w-full hover:bg-brown-1 inline-flex text-white items-center justify-center text-body-bold-3 bg-primary-2 py-4 max-h-[48px] px-8 transition-all duration-300">
+                           <span class="mr-2"><?= $link_title ?></span>
+                        </a>
+                     </div>
+                  <?php endif; ?>
+
+               </div>
             </nav>
 
-            <?php if ($header_contact_link):
-               $link_url = $header_contact_link['url'];
-               $link_title = $header_contact_link['title'];
-               $link_target = $header_contact_link['target'] ? $header_contact_link['target'] : '_self'; ?>
-               <div class="lg:ml-8 mt-5 xs:mt-1 lg:mt-0 block lg:inline-flex items-center lg:h-full">
-                  <a href="<?= $link_url ?>" target="<?= $link_target ?>" class="inline-flex text-white items-center text-body-bold-3 bg-primary-2 py-3 max-h-[48px] px-6 transition-all duration-300 hover:bg-primary">
-                     <span class="mr-2"><?= $link_title ?></span>
-                     <img class="inline-flex items-center" src="<?php echo get_template_directory_uri(); ?>/public/images/contact-icon.svg" alt="contact icon" />
-                  </a>
-               </div>
-            <?php endif; ?>
-            <?php if (($showLanguage ?? false) == true): ?>
-               <div class="mt-10 lg:mt-0 lg:ml-8 flex zr-language-wrapper">
-                  <?php
-                  wp_nav_menu(array(
-                     'theme_location' => 'language',
-                     'menu_class' => 'flex language-menu',
-                     'container' => false,
-                  ));
-                  ?>
-               </div>
-            <?php endif; ?>
+
+
+
+            
          </div>
 
          <div class="flex items-center lg:hidden zr-mobile-menu">
@@ -188,7 +183,7 @@ $header_contact_link = !empty(get_field('header_contact_link', 'option')) ? get_
       }
    });
 
-     document.addEventListener("DOMContentLoaded", () => {
+   document.addEventListener("DOMContentLoaded", () => {
       // Select the 2nd top-level menu item
       const secondMenu = document.querySelector(
          ".primary-menu-menu-container > .menu-item:nth-child(3)"
