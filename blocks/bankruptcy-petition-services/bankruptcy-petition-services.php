@@ -16,10 +16,6 @@ $cards = !empty(get_field('card-list')) ? get_field('card-list') : [];
 $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
 
 
-// echo '<script>';
-// echo 'console.log(' . json_encode($cards) . ');';
-// echo '</script>';
-
 
 ?>
 
