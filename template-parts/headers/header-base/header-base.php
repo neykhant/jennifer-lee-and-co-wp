@@ -35,6 +35,7 @@ $header_contact_link = !empty(get_field('header_contact_link', 'option')) ? get_
                   )
                );
                ?>
+               <div><?php do_action('wpml_add_language_selector'); ?></div>
             </nav>
 
             <?php if ($header_contact_link):
