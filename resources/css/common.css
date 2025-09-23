@@ -222,6 +222,7 @@ ul.custom-list > li {
   font-weight: 400 !important;
   line-height: 24px !important;
   font-family: "Lato", sans-serif !important;
+
 }
 
 .choices__list .choices__item.is-highlighted {
@@ -289,13 +290,16 @@ div.wpforms-container-full input[type="text"] {
   padding: 10px 12px !important;
 }
 
+
 div.wpforms-container-full input[type="text"]::placeholder {
-  @apply font-lato text-body-md font-normal leading-[27px] text-red-600;
+  /* khant */
+  /* @apply  text-body-md font-normal leading-[27px] text-red-600 !font-lato; */
   /* padding: 10px 12px !important; */
   /* color: red !important; */
   line-height: 27px !important;
   font-size: 18px !important;
   font-family: "Lato", sans-serif !important;
+
 }
 
 .wpforms-container .wpforms-form textarea {

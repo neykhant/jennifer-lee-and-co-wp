@@ -1,25 +1,5 @@
 /* Configure all fonts here */
 
-/* @font-face {
-  font-family: "Palatino Linotype";
-  src: url("../fonts/pala-regular.ttf") format("truetype");
-  font-weight: 400;
-}
-
-
-@font-face {
-  font-family: "Palatino Linotype";
-  src: url("../fonts/pala-bold.ttf") format("truetype");
-  font-weight: 700;
-} */
-
-@font-face {
-  font-family: "KaiseiTokumin-Regular";
-  src: url("../fonts/Kaisei-Tokumin/KaiseiTokumin-Regular.ttf")
-    format("truetype");
-  font-weight: 400;
-}
-
 @font-face {
   font-family: "Noto Serif HK";
   src: url("../fonts/Noto_Serif_HK//NotoSerifHK-Regular.ttf") format("truetype");
