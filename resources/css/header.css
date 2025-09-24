@@ -15,8 +15,9 @@
 header .primary-menu-container {
   @apply h-full;
 }
+
 header .primary-menu-menu-container {
-  @apply h-full flex gap-3 xl:gap-8;
+  @apply h-full flex gap-3 xl:gap-10;
 }
 
 header .primary-menu-menu-container .primary-menu-li {
@@ -291,10 +292,17 @@ header .zr-mobile-menu img {
 }
 
 .language-menu .wpml-ls-legacy-list-horizontal li:first-child::after {
-  content: "|";         /* the separator */
+  content: "|"; /* the separator */
   display: inline-block; /* ensures spacing works */
-  margin: 0 10px;         /* adjust horizontal spacing */
-  color: #fff; 
+  margin: 0 10px; /* adjust horizontal spacing */
+  color: #fff;
+}
+
+.language-menu
+  .wpml-ls-legacy-list-horizontal
+  ul
+  li:not(.wpml-ls-current-language):hover {
+  @apply !text-light-grey;
 }
 
 .wpml-ls-current-language {
@@ -305,6 +313,6 @@ header .zr-mobile-menu img {
   @apply flex;
 }
 
-.language-menu{
-  @apply lg:ml-8 mb-6 lg:mb-0;
+.language-menu {
+  @apply xl:ml-10 ml-0 mb-6 lg:mb-0;
 }

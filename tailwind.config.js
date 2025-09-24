@@ -17,8 +17,8 @@ module.exports = {
   theme: {
     extend: {
       fontFamily: {
-        noto: ['"Noto Serif HK"', "serif"],
-        lato: ['"Lato"', "serif"],
+        noto: ['"Noto Serif HK"', "sans-serif"],
+        lato: ['"Lato"', "sans-serif"],
       },
       colors: tailpress.colorMapper(
         tailpress.theme("settings.color.palette", theme)

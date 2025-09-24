@@ -39,6 +39,7 @@ div.wpforms-container-full button[type="submit"] {
   font-size: clamp(12px, 2vw, 18px) !important;
   font-weight: 500 !important;
   font-family: "Lato", sans-serif !important;
+
 }
 
 div.wpforms-container-full button[type="submit"]:hover {
@@ -124,10 +125,13 @@ div.wpforms-container-full
 }
 
 div.wpforms-container-full input[type="text"] {
+  /* khant */
+  @apply !font-lato;
+
   font-size: clamp(12px, 2vw, 18px) !important;
   font-weight: 400 !important;
   line-height: 27px !important;
-  font-family: "Lato", sans-serif !important;
+  /* font-family: "Lato", sans-serif !important;*/
   color: rgba(101, 99, 99, 0.7) !important;
 }
 
@@ -137,6 +141,7 @@ div.wpforms-container-full input[type="search"] {
   font-weight: 400 !important;
   line-height: 27px !important;
   font-family: "Lato", sans-serif !important;
+
   color: rgba(101, 99, 99, 0.7) !important;
 }
 
@@ -146,6 +151,7 @@ div.wpforms-container-full textarea {
   font-weight: 400 !important;
   line-height: 27px !important;
   font-family: "Lato", sans-serif !important;
+
   color: rgba(101, 99, 99, 0.7) !important;
 }
 
@@ -155,6 +161,7 @@ div.wpforms-container .wpforms-form .choices__list--multiple .choices__item {
   font-weight: 400 !important;
   line-height: 24px !important;
   font-family: "Lato", sans-serif !important;
+
   color: rgba(101, 99, 99, 0.7) !important;
 }
 
@@ -163,6 +170,7 @@ div.wpforms-container-full .wpforms-field-label-inline {
   font-weight: 400 !important;
   line-height: 27px !important;
   font-family: "Lato", sans-serif !important;
+
   color: #656363 !important;
 }
 
@@ -171,6 +179,7 @@ div.wpforms-container-full .wpforms-field-label {
   font-weight: 400 !important;
   line-height: 27px !important;
   font-family: "Lato", sans-serif !important;
+
   color: #232323 !important;
 }
 
