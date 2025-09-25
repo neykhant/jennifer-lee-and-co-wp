@@ -39,7 +39,7 @@ $image_array = !empty(get_field('home-page-gallery')) ? get_field('home-page-gal
                     </h5>
                     <div class="bg-brown-1 w-[90px] h-[6px] my-2 "></div>
 
-                    <p class="mt-2 opacity-0 translate-y-4 transition-all duration-500
+                    <p class="mt-2 opacity-0 line-clamp-2 translate-y-4 transition-all duration-500
                   group-hover:opacity-100 group-hover:translate-y-0 
                   font-normal leading-[27px] font-lato text-body-md">
                         <?= $product_item['description'] ?>
