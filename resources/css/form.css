@@ -55,23 +55,6 @@ div.wpforms-container-full .wpforms-form textarea.wpforms-field-medium {
   height: 120px !important;
 }
 
-@media (max-width: 1023px) {
-  .footer-menu-menu-container .sub-menu {
-    display: grid;
-    grid-template-columns: repeat(1, 1fr) !important;
-    column-gap: 60px;
-    white-space: nowrap;
-    margin-top: 20px;
-  }
-}
-
-.footer-menu-menu-container .sub-menu {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  column-gap: 60px;
-  white-space: nowrap;
-  margin-top: 20px;
-}
 
 div.wpforms-container
   .wpforms-form

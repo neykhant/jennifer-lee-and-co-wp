@@ -6,7 +6,7 @@
  * @param array $block The block settings and attributes.
  */
 
-$image = !empty(get_field('image')) ? get_field('image') : 'Your text here...';
+$image = !empty(get_field('image')) ? get_field('image') : [];
 $title = !empty(get_field('title')) ? get_field('title') : 'Your text here...';
 $heading = !empty(get_field('heading')) ? get_field('heading') : 'Your text here...';
 $heading2 = !empty(get_field('heading-2')) ? get_field('heading-2') : 'Your text here...';
@@ -26,9 +26,15 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
 
     <?php include get_template_directory() . '/blocks/common/employee-container/employee-container-start.php'; ?>
 
-    <?php include get_template_directory() . '/blocks/common/employee-dropdown/employee-dropdown.php';
-    renderDropdown("Select", $menuList, "menu1");
+    <?php
+    if (!defined('REST_REQUEST') || !REST_REQUEST) {
+        if (count($menuList) > 0) {
+            include get_template_directory() . '/blocks/common/employee-dropdown/employee-dropdown.php';
+            renderDropdown("Select", $menuList, "menu1");
+        }
+    }
     ?>
+
     <div class="flex flex-col justify-between items-start gap-[14px] lg:gap-[24px] col-span-full lg:col-span-9 lg:pr-[80px] lg:border-r-2 lg:border-r-light-grey">
         <?php include get_template_directory() . '/blocks/common/others/header/other-page-header.php';
         render_page_header($heading, $subHeading, $heading2);

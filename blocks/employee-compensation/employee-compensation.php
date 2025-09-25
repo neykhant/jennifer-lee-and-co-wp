@@ -6,7 +6,7 @@
  * @param array $block The block settings and attributes.
  */
 
-$image = !empty(get_field('image')) ? get_field('image') : 'Your text here...';
+$image = !empty(get_field('image')) ? get_field('image') : [];
 $title = !empty(get_field('title')) ? get_field('title') : 'Your text here...';
 $heading = !empty(get_field('heading')) ? get_field('heading') : 'Your text here...';
 $heading2 = !empty(get_field('heading-2')) ? get_field('heading-2') : 'Your text here...';
@@ -14,19 +14,36 @@ $subHeading = !empty(get_field('sub-heading')) ? get_field('sub-heading') : 'You
 $contents = !empty(get_field('content-list')) ? get_field('content-list') : [];
 $cards = !empty(get_field('card-list')) ? get_field('card-list') : [];
 $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
+// $menuList = get_field('menu-list') ?: [];
+
+echo '<script>';
+echo 'console.log(' . json_encode($menuList) . ');';
+echo '</script>';
+
 
 ?>
 
 <div block-name="employee-compensation">
-    <?php include get_template_directory() . '/blocks/common/others/banner/other-page-banner.php';
-    render_page_banner($image, $title);
-    ?>
+
+    <?php if (!empty($image) && !empty($title)): ?>
+        <?php include get_template_directory() . '/blocks/common/others/banner/other-page-banner.php';
+        render_page_banner($image, $title);
+        ?>
+    <?php endif; ?>
+
 
     <?php include get_template_directory() . '/blocks/common/employee-container/employee-container-start.php'; ?>
 
-    <?php include get_template_directory() . '/blocks/common/employee-dropdown/employee-dropdown.php';
-    renderDropdown("Select", $menuList, "menu1");
+    <?php
+    if (!defined('REST_REQUEST') || !REST_REQUEST) {
+        if (count($menuList) > 0) {
+            include get_template_directory() . '/blocks/common/employee-dropdown/employee-dropdown.php';
+            renderDropdown("Select", $menuList, "menu1");
+        }
+    }
     ?>
+
+
 
     <div class="flex flex-col justify-between items-start gap-[0px] col-span-full lg:col-span-9 lg:pr-[80px] lg:border-r-2 lg:border-r-light-grey">
 
@@ -50,17 +67,7 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
         </div>
         <div class="w-full grid grid-cols-1 md:grid-cols-2  gap-[20px]">
             <?php foreach ($cards as $index => $product_item): ?>
-                <!-- <div class="p-[20px] lg:p-[40px]  border border-light-grey ">
-                    <div class="flex justify-center items-center gap-[24px] ">
-                        <?php if (!empty($product_item['image'])) : ?>
-                            <img class="h-[56px] w-[56px] object-cover" src="<?= esc_url($product_item['image']['url']) ?>" alt="<?= esc_attr($product_item['image']['alt']) ?>" />
-                        <?php endif; ?>
-                        <div class="flex flex-col gap-[8px] flex-1">
-                            <div class="text-black font-noto sub-heading2 font-semibold leading-[30px]"><?= esc_html($product_item['title']) ?></div>
-                            <p class="text-body-text leading-[30px] text-body-lg font-lato font-normal"><?= esc_html($product_item['description']) ?></p>
-                        </div>
-                    </div>
-                </div> -->
+
                 <?php include get_template_directory() . '/blocks/common/other-card/other-card.php';
                 render_card($product_item);
                 ?>
@@ -92,6 +99,8 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
         </div>
     </div>
     <?php include get_template_directory() . '/blocks/common/employee-container/employee-container-end.php'; ?>
+    
+
 </div>
 
 

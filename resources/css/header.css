@@ -35,7 +35,6 @@ header .primary-menu-menu-container li a:hover {
 
 header .primary-menu-menu-container > li:last-child a:hover {
   /* kahnt */
-  @apply no-underline;
 }
 
 header .primary-menu-menu-container > .primary-menu-li:last-child:hover {
@@ -302,7 +301,7 @@ header .zr-mobile-menu img {
   .wpml-ls-legacy-list-horizontal
   ul
   li:not(.wpml-ls-current-language):hover {
-  @apply !text-light-grey;
+  @apply !text-light-grey !underline !underline-offset-[3px] my-[1px];
 }
 
 .wpml-ls-current-language {
