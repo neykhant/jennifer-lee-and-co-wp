@@ -22,7 +22,7 @@ $copyRight = get_field('copy_right_text', 'option');
                         <?php endif; ?>
                     </a>
                 </div>
-                <div class="flex w-full flex-col justify-between items-end mb-6 lg:mb-0">
+                <div class="flex w-full flex-col justify-between items-end mb-0 lg:mb-0">
                     <nav class="w-full">
                         <?php wp_nav_menu(
                             array(
@@ -37,7 +37,7 @@ $copyRight = get_field('copy_right_text', 'option');
                     </nav>
                 </div>
             </div>
-            <div class="container mx-auto w-full max-w-[1560px] bg-[rgba(255,255,255,0.20)] h-[1px] mb-6 xl:mb-5"></div>
+            <div class="container mx-auto w-full max-w-[1560px] bg-[rgba(255,255,255,0.20)] h-[1px] mb-0 xl:mb-0"></div>
             <div class="container text-body-sm flex justify-center lg:justify-start  font-lato font-normal leading-[24px] text-white">
                 <span class="copy-right"><?= $copyRight ?></span>
             </div>
