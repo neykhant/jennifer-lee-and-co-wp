@@ -11,6 +11,7 @@ $image = !empty(get_field('image')) ? get_field('image') : 'Your text here...';
 $title = !empty(get_field('title')) ? get_field('title') : 'Your text here...';
 $cards = !empty(get_field('location-list')) ? get_field('location-list') : [];
 $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
+$contact_form_title = !empty(get_field('contact_form_title')) ? get_field('contact_form_title') : null;
 
 
 // echo '<script>';
@@ -150,7 +151,7 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
             <div class="absolute inset-0 bg-[rgba(243,241,239,0.70)]"></div>
             <div class="relative w-[80%] lg:w-1/2 xl:max-w-[1000px] flex flex-col justify-center items-center p-[20px] md:p-[30px] xl:p-[60px]  bg-white">
                 <!-- Your right side content -->
-                <div class="heading5 font-noto font-semibold leading-normal text-black mb-8">發送諮詢</div>
+                <div class="heading5 font-noto font-semibold leading-normal text-black mb-8"><?= $contact_form_title ?></div>
                 <div class="right-form-column w-full" id="contactUs-form">
                     <?= ($form_id) ? do_shortcode('[wpforms id="' . $form_id . '"]') : '' ?>
                 </div>

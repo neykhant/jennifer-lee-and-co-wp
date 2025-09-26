@@ -53,5 +53,8 @@ module.exports = {
     },
   },
   layers: ["./resources/css/app.css"],
-  plugins: [tailpress.tailwind, require("./class-intellisense")],
+  plugins: [
+    tailpress.tailwind,
+    require("./class-intellisense")
+  ],
 };

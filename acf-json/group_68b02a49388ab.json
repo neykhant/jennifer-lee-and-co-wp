@@ -68,7 +68,7 @@
             "min": 0,
             "max": 0,
             "collapsed": "",
-            "button_label": "Add Row",
+            "button_label": "新增列",
             "rows_per_page": 20,
             "sub_fields": [
                 {
@@ -427,6 +427,28 @@
                     "parent_repeater": "field_68b02c7a43bc4"
                 }
             ]
+        },
+        {
+            "key": "field_68d5034318f9b",
+            "label": "contact_form_title",
+            "name": "contact_form_title",
+            "aria-label": "",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "wpml_cf_preferences": 0,
+            "default_value": "",
+            "maxlength": "",
+            "allow_in_bindings": 0,
+            "placeholder": "",
+            "prepend": "",
+            "append": ""
         }
     ],
     "location": [
@@ -447,5 +469,6 @@
     "active": true,
     "description": "",
     "show_in_rest": 0,
-    "modified": 1757260755
+    "acfml_field_group_mode": "advanced",
+    "modified": 1758790488
 }
