@@ -34,7 +34,6 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
     ?>
 
 
-
     <div class="flex flex-col justify-between items-start gap-[14px] lg:gap-[24px] col-span-full lg:col-span-9 lg:pr-[80px] lg:border-r-2 lg:border-r-light-grey">
 
         <!-- <div class="heading5  w-full text-start px-[14px] xl:px-[24px] py-[10px] lg:py-[16px] font-semibold text-dark-blue font-noto bg-light-grey"><?= $heading ?></div>

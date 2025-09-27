@@ -6,7 +6,7 @@
  * @param array $block The block settings and attributes.
  */
 
-$floatingImageBtn = !empty(get_field('floating_btn_image')) ? get_field('floating_btn_image') : 'Your text here...';
+$floatingImageBtn = !empty(get_field('floating_btn_image')) ? get_field('floating_btn_image') : [];
 $floatingImageTex = !empty(get_field('floating_btn_text')) ? get_field('floating_btn_text') : 'Your text here...';
 $floatingImagePhone = !empty(get_field('floating_btn_phone_no')) ? get_field('floating_btn_phone_no') : 'Your text here...';
 $floatingWhatsappText = !empty(get_field('floating_button_whatsapp_text')) ? get_field('floating_button_whatsapp_text') : 'Your text here...';
