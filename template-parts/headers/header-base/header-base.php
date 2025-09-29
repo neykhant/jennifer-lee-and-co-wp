@@ -42,7 +42,7 @@ $header_contact_link = !empty(get_field('header_link_contact', 'option')) ? get_
                      $link_title = $header_contact_link['title'];
                      $link_target = $header_contact_link['target'] ? $header_contact_link['target'] : '_self'; ?>
                      <div class="xl:ml-10 ml-0 w-full mt-5 xs:mt-1 lg:mt-0 block lg:inline-flex items-center lg:h-full">
-                        <a href="<?= $link_url ?>" target="<?= $link_target ?>" class="bg-brown-2 text-center w-full hover:bg-brown-1 inline-flex text-white items-center justify-center text-body-bold-3 bg-primary-2 py-3 xl:py-4 max-h-[48px] px-6 xl:px-8 transition-all duration-300">
+                        <a href="<?= $link_url ?>" target="<?= $link_target ?>" class="bg-brown-2 text-center w-full hover:bg-brown-1 inline-flex text-white items-center justify-center text-body-bold-3 bg-primary-2 py-2 xl:py-4 max-h-[48px] px-4 xl:px-8 transition-all duration-300">
                            <span class="mr-2"><?= $link_title ?></span>
                         </a>
                      </div>
