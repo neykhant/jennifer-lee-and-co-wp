@@ -15,8 +15,8 @@ $chooseDescription = !empty(get_field('choose-description')) ? get_field('choose
 ?>
 
 <div block-name="about-services" class="container m-auto sm:max-w-none sm:px-0">
-    <div class="container-md flex flex-col lg:flex-row justify-between items-center gap-[15px] md:gap-[30px]  xl:gap-[60px] py-[30px] md:py-[60px] xl:py-[120px]">
-        <p class=" flex-[1_0_0] text-nowrap heading4 font-semibold leading-[54px] font-noto text-dark-blue"><?= $title ?></p>
+    <div class="container-md flex flex-col xl:flex-row justify-between items-center gap-[15px] md:gap-[30px]  xl:gap-[60px] py-[30px] md:py-[60px] xl:py-[120px]">
+        <p class=" flex-[1_0_0] text-wrap xl:text-nowrap heading4 font-semibold leading-[54px] font-noto text-dark-blue"><?= $title ?></p>
         <p class="text-body-text font-lato font-normal text-body-lg leading-[30px]"><?= $description ?></p>
     </div>
     <div class="relative xl:pb-[120px] md:pb-[60px] py-10 flex flex-col gap-10 md:gap-0">
