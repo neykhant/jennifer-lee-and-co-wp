@@ -17,7 +17,7 @@ header .primary-menu-container {
 }
 
 header .primary-menu-menu-container {
-  @apply h-full flex gap-2 lg:gap-[6px] xl:gap-6 2xl:gap-10;
+  @apply h-full flex gap-2 lg:gap-[6px] xl:gap-4 4xl:gap-10;
 }
 
 header .primary-menu-menu-container .primary-menu-li {

@@ -14,7 +14,7 @@ $header_contact_link = !empty(get_field('header_link_contact', 'option')) ? get_
       <div class="container-lg flex justify-between px-5 py-6">
          <div>
             <a href="<?php echo home_url(); ?>" class="lg:inline-flex items-center">
-               <?php if ($header_logo): ?><img class=" w-[200px] md:w-[220px] lg:w-[260px] xl:w-[399px] max-w-[399px]" src="<?= $header_logo['url'] ?>" alt="<?= $header_logo['alt'] ?>" /> <?php endif; ?>
+               <?php if ($header_logo): ?><img class=" w-[200px] lg:w-[210px] xl:w-[240px] 2xl:w-[399px] max-w-[399px]" src="<?= $header_logo['url'] ?>" alt="<?= $header_logo['alt'] ?>" /> <?php endif; ?>
             </a>
          </div>
 
