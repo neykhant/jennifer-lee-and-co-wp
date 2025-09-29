@@ -14,7 +14,7 @@ $header_contact_link = !empty(get_field('header_link_contact', 'option')) ? get_
       <div class="container-lg flex justify-between px-5 py-6">
          <div>
             <a href="<?php echo home_url(); ?>" class="lg:inline-flex items-center">
-               <?php if ($header_logo): ?><img class="xl:w-[399px] md:w-[300px] w-[250px] max-w-[399px]" src="<?= $header_logo['url'] ?>" alt="<?= $header_logo['alt'] ?>" /> <?php endif; ?>
+               <?php if ($header_logo): ?><img class=" w-[200px] md:w-[220px] lg:w-[260px] xl:w-[399px] max-w-[399px]" src="<?= $header_logo['url'] ?>" alt="<?= $header_logo['alt'] ?>" /> <?php endif; ?>
             </a>
          </div>
 
@@ -42,7 +42,7 @@ $header_contact_link = !empty(get_field('header_link_contact', 'option')) ? get_
                      $link_title = $header_contact_link['title'];
                      $link_target = $header_contact_link['target'] ? $header_contact_link['target'] : '_self'; ?>
                      <div class="xl:ml-10 ml-0 w-full mt-5 xs:mt-1 lg:mt-0 block lg:inline-flex items-center lg:h-full">
-                        <a href="<?= $link_url ?>" target="<?= $link_target ?>" class="bg-brown-2 text-center w-full hover:bg-brown-1 inline-flex text-white items-center justify-center text-body-bold-3 bg-primary-2 py-4 max-h-[48px] px-8 transition-all duration-300">
+                        <a href="<?= $link_url ?>" target="<?= $link_target ?>" class="bg-brown-2 text-center w-full hover:bg-brown-1 inline-flex text-white items-center justify-center text-body-bold-3 bg-primary-2 py-3 xl:py-4 max-h-[48px] px-6 xl:px-8 transition-all duration-300">
                            <span class="mr-2"><?= $link_title ?></span>
                         </a>
                      </div>
@@ -54,7 +54,7 @@ $header_contact_link = !empty(get_field('header_link_contact', 'option')) ? get_
 
 
 
-            
+
          </div>
 
          <div class="flex items-center lg:hidden zr-mobile-menu">
