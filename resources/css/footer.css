@@ -33,6 +33,15 @@
   margin-bottom: 10px !important;
 }
 
+.footer-menu-menu-container .menu-item .sub-menu .menu-item:hover {
+  display: flex;
+  flex-direction: column;
+  gap: 8px !important;
+  align-items: start !important;
+  margin-bottom: 10px !important;
+  color: rgba(255, 255, 255, 0.50) !important;
+}
+
 @media (max-width: 1023px) {
   .footer-menu-menu-container .sub-menu {
     display: grid;
@@ -71,6 +80,8 @@
   margin-bottom: 10px;
   white-space: nowrap;
 }
+
+
 .footer-menu-menu-container:first-child .sub-menu .menu-item:last-child {
   margin-bottom: 0px;
 }

@@ -37,7 +37,7 @@ $image_array = !empty(get_field('our-team-card-list')) ? get_field('our-team-car
                             </p>
 
                         </div>
-                        <div class="w-full h-[2px] bg-light-grey my-[20px] md:my-[40px] xl:my-[70px]"></div>
+                        <div class="w-full h-[2px] bg-light-grey my-[10px] md:my-[20px] xl:my-[40px]"></div>
                         <div class="flex flex-col gap-[5px]">
                             <p class="mt-1
                                    font-normal font-noto text-eye-brow leading-[27px] text-black-400">

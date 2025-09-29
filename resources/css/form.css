@@ -39,7 +39,6 @@ div.wpforms-container-full button[type="submit"] {
   font-size: clamp(12px, 2vw, 18px) !important;
   font-weight: 500 !important;
   font-family: "Lato", sans-serif !important;
-
 }
 
 div.wpforms-container-full button[type="submit"]:hover {
@@ -54,7 +53,6 @@ div.wpforms-container-full button[type="submit"]:hover {
 div.wpforms-container-full .wpforms-form textarea.wpforms-field-medium {
   height: 120px !important;
 }
-
 
 div.wpforms-container
   .wpforms-form
@@ -234,4 +232,8 @@ div.wpforms-container-full input[type="checkbox"]:checked:before {
     transform: scale(0.5);
     transform-origin: left;
   }
+}
+
+.wpforms-field.wpforms-field-checkbox > fieldset > .wpforms-field-label {
+  @apply !hidden;
 }
