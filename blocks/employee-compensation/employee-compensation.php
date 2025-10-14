@@ -34,14 +34,7 @@ echo '</script>';
 
     <?php include get_template_directory() . '/blocks/common/employee-container/employee-container-start.php'; ?>
 
-    <?php
-    if (!defined('REST_REQUEST') || !REST_REQUEST) {
-        if (count($menuList) > 0) {
-            include get_template_directory() . '/blocks/common/employee-dropdown/employee-dropdown.php';
-            renderDropdown("Select", $menuList, "menu1");
-        }
-    }
-    ?>
+
 
 
 
@@ -98,8 +91,16 @@ echo '</script>';
             <?php endforeach; ?>
         </div>
     </div>
+    <?php
+    if (!defined('REST_REQUEST') || !REST_REQUEST) {
+        if (count($menuList) > 0) {
+            include get_template_directory() . '/blocks/common/employee-dropdown/employee-dropdown.php';
+            renderDropdown("Select", $menuList, "menu1");
+        }
+    }
+    ?>
     <?php include get_template_directory() . '/blocks/common/employee-container/employee-container-end.php'; ?>
-    
+
 
 </div>
 

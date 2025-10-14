@@ -19,9 +19,9 @@ $image_array = !empty(get_field('coperate_list')) ? get_field('coperate_list') :
             <!-- grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 -->
             <?php foreach ($image_array as $index => $product_item): ?>
                 <div class="flex items-center gap-[40px] <?= $index === array_key_last($image_array) ? 'lg:flex-col'  : 'lg:flex-row' ?>">
-                    <div tabindex="0" onclick="setActive(this)" class="group image-card cursor-pointer group focus:opacity-100 
-                    <?= $index === 0 ? 'active opacity-100' : '' ?> 
-                     relative  md:w-[250px]  2xl:w-[300px] flex flex-col justify-between items-center text-center gap-4">
+                    <div tabindex="0" onclick="setActive(this)" class="group image-card group focus:opacity-100 
+                  
+                     relative active opacity-100  md:w-[250px]  2xl:w-[300px] flex flex-col justify-between items-center text-center gap-4">
                         <?php if ($product_item['image']) : ?>
                             <!-- <img class=" group-[.active]:opacity-100  opacity-50  w-[80px] h-[80px] object-cover " src="<?= $product_item['image']['url'] ?>" alt="<?= $product_item['image']['alt'] ?>" /> -->
                             <img class="w-[80px] h-[80px] object-cover 
@@ -31,10 +31,11 @@ $image_array = !empty(get_field('coperate_list')) ? get_field('coperate_list') :
                                 src="<?= $product_item['image']['url'] ?>"
                                 alt="<?= $product_item['image']['alt'] ?>" />
                         <?php endif; ?>
-                        <div class=" font-bold font-noto sub-heading2  group-[.active]:text-brown-1 text-dark-white">
+                        <div class=" font-bold font-noto sub-heading2  text-brown-1">
                             <?= $product_item['title'] ?>
                         </div>
-                        <p class=" font-normal font-lato text-body-md  group-[.active]:text-brown-3 text-dark-white">
+                        <p class=" font-normal font-lato text-body-md  text-brown-3">
+                            <!-- group-[.active]: -->
                             <?= $product_item['description'] ?>
                         </p>
                     </div>
@@ -51,14 +52,14 @@ $image_array = !empty(get_field('coperate_list')) ? get_field('coperate_list') :
 
 
 <script>
-    function setActive(clickedDiv) {
-        document.querySelectorAll('.image-card').forEach(div => {
-            div.classList.remove('active', 'opacity-100');
-            div.classList.add('opacity-100');
-        });
+    // function setActive(clickedDiv) {
+    //     document.querySelectorAll('.image-card').forEach(div => {
+    //         div.classList.remove('active', 'opacity-100');
+    //         div.classList.add('opacity-100');
+    //     });
 
-        // Set clicked div to opacity-100
-        clickedDiv.classList.add('active', 'opacity-100');
-        clickedDiv.classList.remove('opacity-100');
-    }
+    //     // Set clicked div to opacity-100
+    //     clickedDiv.classList.add('active', 'opacity-100');
+    //     clickedDiv.classList.remove('opacity-100');
+    // }
 </script>

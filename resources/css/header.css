@@ -24,6 +24,10 @@ header .primary-menu-menu-container .primary-menu-li {
   @apply flex items-center h-full font-lato text-menu capitalize  leading-[30px] font-medium relative text-white;
 }
 
+header .primary-menu-menu-container .primary-menu-li:nth-child(2) > a {
+  @apply !cursor-pointer;
+}
+
 header .primary-menu-menu-container > .primary-menu-li:last-child {
   /* @apply bg-brown-2 xl:px-6 xl:py-4 px-3 py-2; */
   /* @apply text-brown-2; */
@@ -320,4 +324,63 @@ header .zr-mobile-menu img {
 
 .language-menu {
   @apply 2xl:ml-10 ml-0 mb-6 lg:mb-0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.language-menu-show .wpml-ls-legacy-list-horizontal li {
+  @apply text-body-lg font-lato leading-[30px] font-semibold text-white flex;
+}
+
+.language-menu-show .wpml-ls-legacy-list-horizontal li:first-child::after {
+  content: "|"; /* the separator */
+  display: inline-block; /* ensures spacing works */
+  margin: 0 2px; /* adjust horizontal spacing */
+  color: #fff;
+}
+
+@media (min-width: 1023px) {
+  .language-menu-show .wpml-ls-legacy-list-horizontal li:first-child::after {
+    content: "|"; /* the separator */
+    display: inline-block; /* ensures spacing works */
+    margin: 0 5px; /* adjust horizontal spacing */
+    color: #fff;
+  }
+}
+
+.language-menu-show
+  .wpml-ls-legacy-list-horizontal
+  ul
+  li:not(.wpml-ls-current-language):hover {
+  @apply !text-light-grey !underline !underline-offset-[3px] my-[1px];
+}
+
+.wpml-ls-current-language {
+  @apply !text-brown-2;
+}
+
+.language-menu-show ul {
+  @apply flex;
+}
+
+.language-menu-show {
+  @apply 2xl:ml-10 ml-0 mb-0 lg:mb-0;
+}
+
+
+.language-menu-show {
+  @apply 2xl:ml-10 ml-0 !mb-0 lg:mb-0;
+}
+
+.wpml-ls-legacy-list-horizontal a {
+  @apply !px-[4px];
 }

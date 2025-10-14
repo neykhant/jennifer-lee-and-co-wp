@@ -8,13 +8,13 @@ $header_logo = get_field('header_logo', 'option');
 $header_contact_link = !empty(get_field('header_link_contact', 'option')) ? get_field('header_link_contact', 'option') : [];
 
 ?>
-
-<header id="header" x-header :class="$store.header.isScrollDown ? 'scrolled-down' : 'scrolled-up'">
-   <div class=" bg-dark-blue">
-      <div class="container-lg flex justify-between px-5 py-6">
+<!-- :class="$store.header.isScrollDown ? 'scrolled-down' : 'scrolled-up'" -->
+<header id="header" x-header class="sticky top-0 z-50 shadow">
+   <div class=" bg-dark-blue ">
+      <div class="container-lg flex justify-between items-center px-5 py-6">
          <div>
             <a href="<?php echo home_url(); ?>" class="lg:inline-flex items-center">
-               <?php if ($header_logo): ?><img class=" w-[200px] lg:w-[210px] xl:w-[240px] 2xl:w-[399px] max-w-[399px]" src="<?= $header_logo['url'] ?>" alt="<?= $header_logo['alt'] ?>" /> <?php endif; ?>
+               <?php if ($header_logo): ?><img class="w-[160px] md:w-[200px] lg:w-[210px] xl:w-[240px] 2xl:w-[399px] max-w-[399px]" src="<?= $header_logo['url'] ?>" alt="<?= $header_logo['alt'] ?>" /> <?php endif; ?>
             </a>
          </div>
 
@@ -35,7 +35,7 @@ $header_contact_link = !empty(get_field('header_link_contact', 'option')) ? get_
                   )
                );
                ?>
-               <div class="language-menu"><?php do_action('wpml_add_language_selector'); ?></div>
+               <div class="language-menu hidden lg:flex"><?php do_action('wpml_add_language_selector'); ?></div>
                <div class="flex justify-between items-center lang-contact">
                   <?php if ($header_contact_link):
                      $link_url = $header_contact_link['url'];
@@ -51,18 +51,14 @@ $header_contact_link = !empty(get_field('header_link_contact', 'option')) ? get_
                </div>
             </nav>
 
-
-
-
-
          </div>
 
          <div class="flex items-center lg:hidden zr-mobile-menu">
+            <div class="language-menu-show block lg:hidden"><?php do_action('wpml_add_language_selector'); ?></div>
             <img class="cursor-pointer" src="<?php echo get_template_directory_uri(); ?>/public/images/Hamburger.svg" alt="mobile menu icon" />
          </div>
       </div>
    </div>
-
 </header>
 
 

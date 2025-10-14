@@ -23,13 +23,13 @@ $floatingWhatsappText = !empty(get_field('floating_button_whatsapp_text')) ? get
             <?php if ($floatingImageBtn) : ?>
                 <img class="mr-0 lg:mr-[10px] h-[40px] w-[40px] object-cover  bg-green-1 hover:bg-green-2 bg-transparent" src="<?= $floatingImageBtn['url'] ?>" alt="<?= $floatingImageBtn['alt'] ?>" />
             <?php endif; ?>
-            <div class=" hidden lg:flex flex-col text-body-lg font-lato justify-start  align-baseline">
-                <span class="font-semibold font-lato text-body-lg leading-[30px] capitalize"><?= $floatingImageTex ?></span>
+            <div class="flex flex-col text-body-lg font-lato justify-start  align-baseline">
+                <span class="font-semibold font-lato text-body-lg leading-[20px] lg:leading-[30px] capitalize"><?= $floatingImageTex ?></span>
                 <div class="flex justify-center items-center">
-                    <span class="font-semibold font-lato text-body-lg leading-[30px] mr-2">
+                    <span class="font-semibold font-lato text-body-lg leading-[20px] lg:leading-[30px] mr-2">
                         <?= $floatingWhatsappText ?>
                     </span>
-                    <span class="font-semibold font-lato text-body-lg leading-[30px]">
+                    <span class="font-semibold font-lato text-body-lg leading-[20px] lg:leading-[30px]">
                         <?= $floatingImagePhone ?>
                     </span>
                 </div>
