@@ -11,7 +11,7 @@ $image_array = !empty(get_field('home-page-gallery')) ? get_field('home-page-gal
 
 ?>
 
-<div block-name="home-page-gallery" class="relative container mx-auto container-md flex flex-col justify-center items-center gap-y-16 py-[60px] md:py-[70px] xl:py-[100px]">
+<div id="home-page-gallery" block-name="home-page-gallery" class="relative container mx-auto container-md flex flex-col justify-center items-center gap-y-16 py-[60px] md:py-[70px] xl:py-[100px]">
     <div class="auto-rows-[260px] grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3  gap-5 lg:gap-2 p-0">
         <?php foreach ($image_array as $index => $product_item):
             $link_url = $product_item['link']['url'];
