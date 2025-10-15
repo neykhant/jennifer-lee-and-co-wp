@@ -18,6 +18,12 @@ $homeFooterBannerFormInfoPhoneNo = !empty(get_field('home-footer-banner-info-pho
 $homeFooterLocationList = !empty(get_field('home-location-list')) ? get_field('home-location-list') : [];
 $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
 
+
+echo '<script>';
+echo 'console.log(' . json_encode($form_id) . ');';
+echo '</script>';
+
+
 ?>
 
 <!-- <?php echo $homeFooterBannerFormTitle; ?> -->
@@ -101,7 +107,19 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
         <div class="flex justify-center items-start xl:items-start py-[60px] xl:py-[120px] container-mlg bg-light-blue">
             <!-- Your right side content -->
             <div class="right-form-column w-full " id="contactUs-form">
-                <?= ($form_id) ? do_shortcode('[wpforms id="' . $form_id . '"]') : '' ?>
+                <?php
+                if ($form_id) {
+                    gravity_form(
+                        $form_id,        // Form ID
+                        false,           // Display title
+                        false,           // Display description
+                        false,           // Display inactive
+                        '',              // Field values (array/string)
+                        true,            // AJAX enabled
+                        1                // Tab index start
+                    );
+                }
+                ?>
             </div>
         </div>
     </div>

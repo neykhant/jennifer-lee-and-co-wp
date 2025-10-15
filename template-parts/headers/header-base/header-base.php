@@ -53,9 +53,11 @@ $header_contact_link = !empty(get_field('header_link_contact', 'option')) ? get_
 
          </div>
 
-         <div class="flex items-center lg:hidden zr-mobile-menu">
-            <div class="language-menu-show block lg:hidden"><?php do_action('wpml_add_language_selector'); ?></div>
-            <img class="cursor-pointer" src="<?php echo get_template_directory_uri(); ?>/public/images/Hamburger.svg" alt="mobile menu icon" />
+         <div class="flex items-center lg:hidden">
+            <div class="language-menu-show block lg:hidden mr-2"><?php do_action('wpml_add_language_selector'); ?></div>
+            <div class="flex items-center justify-center zr-mobile-menu">
+               <img class="cursor-pointer" src="<?php echo get_template_directory_uri(); ?>/public/images/Hamburger.svg" alt="mobile menu icon" />
+            </div>
          </div>
       </div>
    </div>

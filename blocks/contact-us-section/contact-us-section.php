@@ -15,7 +15,7 @@ $contact_form_title = !empty(get_field('contact_form_title')) ? get_field('conta
 
 
 // echo '<script>';
-// echo 'console.log(' . json_encode($cards) . ');';
+// echo 'console.log(' . json_encode($form_id) . ');';
 // echo '</script>';
 
 
@@ -153,7 +153,19 @@ $contact_form_title = !empty(get_field('contact_form_title')) ? get_field('conta
                 <!-- Your right side content -->
                 <div class="heading5 font-noto font-semibold leading-normal text-black mb-8"><?= $contact_form_title ?></div>
                 <div class="right-form-column w-full" id="contactUs-form">
-                    <?= ($form_id) ? do_shortcode('[wpforms id="' . $form_id . '"]') : '' ?>
+                    <?php
+                    if ($form_id) {
+                        gravity_form(
+                            $form_id,        // Form ID
+                            false,           // Display title
+                            false,           // Display description
+                            false,           // Display inactive
+                            '',              // Field values (array/string)
+                            true,            // AJAX enabled
+                            1                // Tab index start
+                        );
+                    }
+                    ?>
                 </div>
             </div>
         </div>

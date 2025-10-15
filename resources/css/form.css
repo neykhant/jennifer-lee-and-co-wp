@@ -1,239 +1,131 @@
-.wpforms-field,
-.wpforms-field-text {
-  padding-bottom: 24px !important;
-}
-
-.wpforms-field:last-child {
-  /* margin-bottom: 32px !important; */
-}
-
-.wpforms-field-container {
-  margin-bottom: 32 !important;
-}
-
-/* div.wpforms-container-full .wpforms-form textarea {
-  margin-bottom: 32px !important;
-} */
-
-.wpforms-field-label {
-  margin-bottom: 10px !important;
-}
-
-.wpforms-field-label {
-  font-weight: 400 !important;
-  font-size: clamp(12px, 2vw, 18px) !important;
-  font-family: "Lato", sans-serif !important;
-  line-height: 27px !important;
-  color: #656363 !important;
-}
-
-div.wpforms-container-full button[type="submit"] {
-  background-color: #947541 !important;
-  padding-left: 24px !important;
-  padding-right: 24px !important;
-  padding-top: 16px !important;
-  padding-bottom: 16px !important;
-  color: #fff !important;
-  min-height: 60px !important;
-  transition: opacity 0.3s ease !important;
-  font-size: clamp(12px, 2vw, 18px) !important;
-  font-weight: 500 !important;
-  font-family: "Lato", sans-serif !important;
-}
-
-div.wpforms-container-full button[type="submit"]:hover {
-  opacity: 0.8 !important;
-}
-
-div.wpforms-container-full button[type="submit"]:hover {
-  background: none !important;
-  background-color: #a99066 !important;
-}
-
-div.wpforms-container-full .wpforms-form textarea.wpforms-field-medium {
-  height: 120px !important;
-}
-
-div.wpforms-container
-  .wpforms-form
-  .choices[data-type*="select-multiple"]
-  .choices__button {
-  margin-top: 5px !important;
-  background-color: #e6e6e6 !important;
-  /* font-size: 0 !important; */
-}
-
-div.wpforms-container
-  .wpforms-form
-  .choices[data-type*="select-multiple"]
-  .choices__button::before {
-  content: "X" !important;
-  font-size: clamp(10px, 2vw, 14px) !important;
-  display: inline-block !important;
-}
-
-div.wpforms-container
-  .wpforms-form
-  .choices[data-type*="select-multiple"]
-  .choices__button {
-  font-size: 0 !important;
-}
-
-div.wpforms-container .wpforms-form .choices__button {
-  text-indent: 0 !important;
-}
-
-.choices.wpforms-field-row.wpforms-field-medium.is-focused.is-open {
-  background-color: red !important;
-}
-
-div.wpforms-container-full
-  .wpforms-form
-  .wpforms-field.wpforms-field-select-style-modern
-  .choices.is-focused
-  .choices__inner,
-div.wpforms-container-full
-  .wpforms-form
-  .wpforms-field.wpforms-field-select-style-modern
-  .choices.is-open
-  .choices__inner,
-div.wpforms-container-full
-  .wpforms-form
-  .wpforms-field.wpforms-field-select-style-modern
-  .choices.is-open
-  .choices__list--dropdown {
-  box-shadow: 0 0 2px 1px #a99066 !important;
-}
-
-div.wpforms-container-full input[type="text"] {
-  /* khant */
-  @apply !font-lato;
-
-  font-size: clamp(12px, 2vw, 18px) !important;
-  font-weight: 400 !important;
-  line-height: 27px !important;
-  /* font-family: "Lato", sans-serif !important;*/
-  color: rgba(101, 99, 99, 0.7) !important;
-}
-
-div.wpforms-container-full input[type="search"] {
-  /* khant */
-  font-size: clamp(12px, 2vw, 18px) !important;
-  font-weight: 400 !important;
-  line-height: 27px !important;
-  font-family: "Lato", sans-serif !important;
-
-  color: rgba(101, 99, 99, 0.7) !important;
-}
-
-div.wpforms-container-full textarea {
-  /* khant */
-  font-size: clamp(12px, 2vw, 18px) !important;
-  font-weight: 400 !important;
-  line-height: 27px !important;
-  font-family: "Lato", sans-serif !important;
-
-  color: rgba(101, 99, 99, 0.7) !important;
-}
-
-div.wpforms-container .wpforms-form .choices__list--multiple .choices__item {
-  /* khant */
-  font-size: clamp(11px, 2vw, 16px) !important;
-  font-weight: 400 !important;
-  line-height: 24px !important;
-  font-family: "Lato", sans-serif !important;
-
-  color: rgba(101, 99, 99, 0.7) !important;
-}
-
-div.wpforms-container-full .wpforms-field-label-inline {
-  font-size: clamp(12px, 2vw, 18px) !important;
-  font-weight: 400 !important;
-  line-height: 27px !important;
-  font-family: "Lato", sans-serif !important;
-
-  color: #656363 !important;
-}
-
-div.wpforms-container-full .wpforms-field-label {
-  font-size: clamp(12px, 2vw, 18px) !important;
-  font-weight: 400 !important;
-  line-height: 27px !important;
-  font-family: "Lato", sans-serif !important;
-
-  color: #232323 !important;
-}
-
-div.wpforms-container-full
-  .wpforms-field.wpforms-field-checkbox
-  ul
-  li
-  input
-  + label {
-  font-size: clamp(12px, 2vw, 18px) !important;
-  font-weight: 400 !important;
-  line-height: 27px !important;
-  font-family: "Lato", sans-serif !important;
-  color: #656363 !important;
-}
-
-div.wpforms-container-full input[type="checkbox"]:before {
-  border: 2px solid #162834 !important;
-  /* background: #162834 !important; */
-  outline: none !important;
-}
-
-.wpforms-container input[type="checkbox"] {
-  border: 2px solid #162834 !important;
-  background: #fff !important;
-  outline: none !important;
-}
-
-div.wpforms-container-full input[type="checkbox"]:focus:before {
-  box-shadow: none !important;
-}
-
-div.wpforms-container-full input[type="checkbox"]:checked:before {
-  box-shadow: none !important;
-}
-
-div.wpforms-container-full input[type="checkbox"]:checked:after {
-  border-left: 4px solid white !important;
-  border-bottom: 4px solid white !important;
-}
-
-div.wpforms-container-full input[type="checkbox"]:checked:before {
-  background-color: #162834 !important;
-}
-
-.wpforms-container .wpforms-recaptcha-container .g-recaptcha > div {
-  @apply max-w-full;
-}
-
-.wpforms-container .wpforms-recaptcha-container .g-recaptcha > div > iframe {
-  width: 100% !important;
-}
-
-.wpforms-container .wpforms-recaptcha-container {
-  /* @apply mb-8; */
-}
-
-.wpforms-field:last-child {
-  margin-bottom: 0px !important;
-}
-
-.wpforms-is-turnstile .g-recaptcha > div {
-  transform: scale(0.8);
-  transform-origin: left;
-}
-
-@media (max-width: 640px) {
-  .wpforms-is-turnstile .g-recaptcha > div {
-    transform: scale(0.5);
-    transform-origin: left;
+@media (min-width: 640px) {
+  .gform-theme--foundation .gform_fields {
+    @apply !gap-3;
   }
 }
 
-.wpforms-field.wpforms-field-checkbox > fieldset > .wpforms-field-label {
-  @apply !hidden;
+@media (max-width: 1023px) {
+  .gform-theme--foundation .gform_fields {
+    @apply !gap-y-3;
+  }
+}
+
+.gform-body.gform_body {
+  @apply !pt-8;
+}
+
+.gfield_checkbox {
+  @apply !py-3;
+}
+
+.gform_button.button {
+  @apply !text-white !px-[25px] !py-[18px] !text-body-sm !font-bold;
+}
+.gform_button.button:hover {
+  @apply !text-white;
+  @apply !text-white !px-[25px] !py-[18px] !text-body-sm !font-bold;
+  /* !font-primary  */
+}
+
+.ginput_container.ginput_container_text input {
+  /* khant */
+  @apply !text-body-md !font-lato !leading-[150%] !font-lato !h-[47px] !text-brown-3 !px-6 !py-3 !outline-none !font-normal  !border !border-[rgba(139,138,138,0.2)];
+}
+
+.ginput_container.ginput_container_text input:focus {
+  /* khant */
+  @apply !border !border-[rgba(139,138,138,0.2)];
+}
+
+.ginput_container.ginput_container_email input:focus {
+  @apply !text-body-md !leading-[25.6px] !font-lato !px-6 !py-3 !text-brown-3 outline-none !shadow-none  !font-normal  !border !border-[rgba(139,138,138,0.2)];
+}
+
+.ginput_container.ginput_container_email input {
+  @apply !text-body-md !leading-[25.6px] !font-lato !text-brown-3 !h-[47px] !px-6 !py-3 outline-none !shadow-none  !font-normal  !border !border-[rgba(139,138,138,0.2)];
+}
+
+.ginput_container.ginput_container_select {
+  /* @apply !max-w-full; */
+}
+
+.ginput_container.ginput_container_select select {
+  @apply !flex !justify-center !items-center !font-lato !text-brown-3 !h-[47px] !max-w-full !text-body-sm !leading-[25.6px] outline-none !shadow-none  !font-normal  !border border-[rgba(139,138,138,0.2)];
+}
+
+.ginput_container ginput_container_select select:focus {
+  @apply !text-body-md !leading-[25.6px] !font-lato !text-brown-3 outline-none !max-w-full  !shadow-none  !font-normal  !border !border-[rgba(139,138,138,0.2)];
+}
+
+.ginput_container.ginput_container_phone input {
+  @apply !text-body-md !text-brown-3 !font-lato !leading-[25.6px] !h-[47px] !px-6 !py-3 outline-none !font-normal  !border !border-[rgba(139,138,138,0.2)];
+}
+
+.ginput_container.ginput_container_textarea textarea {
+  @apply !text-body-md !text-brown-3 !font-lato !leading-[25.6px] !px-6 !py-3 outline-none !font-normal  !border !border-[rgba(139,138,138,0.2)];
+}
+
+.ginput_container.ginput_container_text input:focus {
+  @apply !text-body-md !font-lato !leading-[25.6px] !text-brown-3 !px-6 !py-3 outline-none !font-normal  !border !border-[rgba(139,138,138,0.2)] !shadow-none;
+}
+
+.ginput_container.ginput_container_text input:focus-within {
+  @apply !text-body-sm !leading-[25.6px] !font-normal outline-none  !border !border-[rgba(139,138,138,0.2)] !shadow-none;
+  /* !font-primary */
+}
+
+.gform-theme--framework
+  input[type]:where(:not(.gform-text-input-reset):not([type="hidden"])):where(
+    :not(.gform-theme__disable):not(.gform-theme__disable *):not(
+        .gform-theme__disable-framework
+      ):not(.gform-theme__disable-framework *)
+  ):focus {
+  @apply !shadow-none outline-none;
+}
+
+.gfield_label.gform-field-label {
+  @apply !text-black;
+}
+
+.gform-field-label.gform-field-label--type-inline {
+  /* khant */
+  @apply !text-[20px] !leading-normal !font-normal  !text-primary;
+  /* !font-primary */
+}
+
+.gform-field-label.gform-field-label--type-inline a {
+  /* khant */
+  @apply underline underline-offset-1;
+}
+.gchoice.gchoice_1_3_0 {
+  @apply flex items-center;
+}
+.gchoice.gchoice_1_3_0 .gform-field-label.gform-field-label--type-inline {
+  @apply !text-brown-3 !font-lato !text-body-md;
+}
+.gchoice.gchoice_1_3_1 {
+  @apply flex items-center;
+}
+.gchoice.gchoice_1_3_1 .gform-field-label.gform-field-label--type-inline {
+  @apply !text-brown-3 !font-lato !text-body-md;
+}
+
+.gfield_checkbox .gchoice.gchoice_1_12_1 {
+  @apply flex justify-center items-center;
+}
+
+.ginput_container.ginput_container_checkbox {
+  @apply !flex;
+}
+
+.gchoice.gchoice_1_9_1 {
+  @apply !flex !items-center !justify-center;
+}
+
+.gform-footer.gform_footer.top_label .gform_button.button {
+  @apply !bg-brown-2 !text-white hover:!bg-brown-1 !border-none;
+}
+
+.gform-footer.gform_footer.top_label .gform_button.button:focus {
+  @apply !outline-none !border-none;
 }
