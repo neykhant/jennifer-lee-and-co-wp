@@ -311,7 +311,7 @@ header .zr-mobile-menu img {
   .wpml-ls-legacy-list-horizontal
   ul
   li:not(.wpml-ls-current-language):hover {
-  @apply !text-light-grey !underline !underline-offset-[3px] my-[1px];
+  @apply !text-light-grey !underline !underline-offset-[3px];
 }
 
 .wpml-ls-current-language {
@@ -328,6 +328,14 @@ header .zr-mobile-menu img {
 
 
 
+
+html[lang="en-US"] .font-language {
+  @apply text-body-lg;
+}
+
+html[lang="zh-hant"] .font-language {
+  @apply sub-heading1 tracking-widest;
+}
 
 
 
@@ -361,7 +369,7 @@ header .zr-mobile-menu img {
   .wpml-ls-legacy-list-horizontal
   ul
   li:not(.wpml-ls-current-language):hover {
-  @apply !text-light-grey !underline !underline-offset-[3px] my-[1px];
+  @apply !text-light-grey !underline !underline-offset-[3px];
 }
 
 .wpml-ls-current-language {
