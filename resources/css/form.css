@@ -27,9 +27,19 @@
   /* !font-primary  */
 }
 
+.ginput_container.ginput_container_number input {
+  /* khant */
+  @apply !text-body-md !font-lato !leading-[150%] !h-[47px] !text-brown-3 !px-6 !py-3 !outline-none !font-normal  !border !border-[rgba(139,138,138,0.2)];
+}
+
+.ginput_container.ginput_container_number input:focus {
+  /* khant */
+  @apply !border !border-[rgba(139,138,138,0.2)];
+}
+
 .ginput_container.ginput_container_text input {
   /* khant */
-  @apply !text-body-md !font-lato !leading-[150%] !font-lato !h-[47px] !text-brown-3 !px-6 !py-3 !outline-none !font-normal  !border !border-[rgba(139,138,138,0.2)];
+  @apply !text-body-md !leading-[150%] !font-lato !h-[47px] !text-brown-3 !px-6 !py-3 !outline-none !font-normal  !border !border-[rgba(139,138,138,0.2)];
 }
 
 .ginput_container.ginput_container_text input:focus {
@@ -99,16 +109,19 @@
 .gchoice.gchoice_1_3_0 {
   @apply flex items-center;
 }
-.gchoice.gchoice_1_3_0 .gform-field-label.gform-field-label--type-inline {
+/* .gchoice.gchoice_1_3_0 .gform-field-label.gform-field-label--type-inline {
   @apply !text-brown-3 !font-lato !text-body-md;
-}
+} */
 .gchoice.gchoice_1_3_1 {
   @apply flex items-center;
 }
-.gchoice.gchoice_1_3_1 .gform-field-label.gform-field-label--type-inline {
+/* .gchoice.gchoice_1_3_1 .gform-field-label.gform-field-label--type-inline {
   @apply !text-brown-3 !font-lato !text-body-md;
-}
+} */
 
+.gform-field-label.gform-field-label--type-inline {
+  @apply !text-brown-3 !font-lato !text-body-md !leading-[150%] !font-normal;
+}
 .gfield_checkbox .gchoice.gchoice_1_12_1 {
   @apply flex justify-center items-center;
 }
@@ -135,6 +148,29 @@
 
 @media (max-width: 640px) {
   .gf-turnstile-container > div {
-    @apply !scale-50 !origin-left ;
+    @apply !scale-50 !origin-left;
   }
 }
+
+.chosen-container.chosen-container-multi {
+  @apply !text-body-md !text-brown-3 !font-lato !shadow-none  !outline-none !font-normal  !border !border-[rgba(139,138,138,0.2)];
+}
+
+.chosen-container.chosen-container-multi .chosen-choices {
+  @apply !py-[10px] px-[12px];
+}
+.chosen-choices .search-choice {
+  @apply !bg-light-grey !rounded-sm !py-[4px];
+}
+
+.chosen-choices .search-choice span {
+  @apply !text-body-sm !text-black !font-normal !leading-[150%] !not-italic;
+}
+.chosen-choices .search-choice a::before {
+  @apply !text-black !bg-light-grey;
+}
+
+.gfield_required {
+  @apply !hidden;
+}
+/* .<span class=""><span class="gfield_required gfield_required_text">(Required)</span></span> */

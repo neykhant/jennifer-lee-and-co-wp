@@ -5,3 +5,4 @@ import "./_swiper-bundle.min";
 /* Import your javascript here! */
 import './common.js'
 import './header.js'
+import './form.js'
