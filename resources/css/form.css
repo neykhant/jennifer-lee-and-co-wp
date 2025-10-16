@@ -19,7 +19,7 @@
 }
 
 .gform_button.button {
-  @apply !text-white !px-[25px] !py-[18px] !text-body-sm !font-bold;
+  @apply !text-white !px-[25px] !py-[18px] !text-body-sm !font-bold !max-w-[120px];
 }
 .gform_button.button:hover {
   @apply !text-white;
@@ -89,8 +89,7 @@
 
 .gform-field-label.gform-field-label--type-inline {
   /* khant */
-  @apply !text-[20px] !leading-normal !font-normal  !text-primary;
-  /* !font-primary */
+  @apply !text-body-md !leading-[150%] !font-normal font-lato  !text-body-text;
 }
 
 .gform-field-label.gform-field-label--type-inline a {
@@ -128,4 +127,14 @@
 
 .gform-footer.gform_footer.top_label .gform_button.button:focus {
   @apply !outline-none !border-none;
+}
+
+.gform-footer.gform_footer.top_label {
+  @apply !flex !flex-col [&>*]:w-auto !items-stretch;
+}
+
+@media (max-width: 640px) {
+  .gf-turnstile-container > div {
+    @apply !scale-50 !origin-left ;
+  }
 }
