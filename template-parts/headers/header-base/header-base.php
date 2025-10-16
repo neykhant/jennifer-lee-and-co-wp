@@ -162,24 +162,24 @@ $header_contact_link = !empty(get_field('header_link_contact', 'option')) ? get_
 
    })
 
-   document.addEventListener("DOMContentLoaded", () => {
-      // Select the 2nd top-level menu item
-      const secondMenu = document.querySelector(
-         ".primary-menu-menu-container > .menu-item:nth-child(2)"
-      );
+   // document.addEventListener("DOMContentLoaded", () => {
+   //    // Select the 2nd top-level menu item
+   //    const secondMenu = document.querySelector(
+   //       ".primary-menu-menu-container > .menu-item:nth-child(2)"
+   //    );
 
-      // Select its <a> directly (no class needed)
-      const secondMenuLink = document.querySelector(
-         ".primary-menu-menu-container > .menu-item:nth-child(2) > a"
-      );
+   //    // Select its <a> directly (no class needed)
+   //    const secondMenuLink = document.querySelector(
+   //       ".primary-menu-menu-container > .menu-item:nth-child(2) > a"
+   //    );
 
-      if (secondMenu && secondMenuLink) {
-         secondMenuLink.addEventListener("click", (e) => {
-            e.preventDefault(); // stop navigation
-            // secondMenu.classList.toggle("open"); // toggle class to show/hide submenu
-         });
-      }
-   });
+   //    if (secondMenu && secondMenuLink) {
+   //       secondMenuLink.addEventListener("click", (e) => {
+   //          e.preventDefault(); // stop navigation
+   //          // secondMenu.classList.toggle("open"); // toggle class to show/hide submenu
+   //       });
+   //    }
+   // });
 
    document.addEventListener("DOMContentLoaded", () => {
       // Select the 2nd top-level menu item
