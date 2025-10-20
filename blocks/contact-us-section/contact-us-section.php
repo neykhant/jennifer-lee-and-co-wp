@@ -216,38 +216,104 @@ $contact_form_title = !empty(get_field('contact_form_title')) ? get_field('conta
 
 
 
-    document.addEventListener("DOMContentLoaded", function() {
-        // Wait for Chosen to render
-        setTimeout(() => {
-            const chosenInputs = document.querySelectorAll('.chosen-search-input');
+    // document.addEventListener("DOMContentLoaded", function() {
+    //     // Wait for Chosen to render
+    //     setTimeout(() => {
+    //         const chosenInputs = document.querySelectorAll('.chosen-search-input');
 
-            chosenInputs.forEach((input) => {
-                // Initial replace (in case it's already default)
-                if (input.classList.contains('default') && input.value.trim() === 'Click to select...') {
-                    input.value = '點擊選擇...';
-                }
+    //         chosenInputs.forEach((input) => {
+    //             // Initial replace (in case it's already default)
+    //             if (input.classList.contains('default') && input.value.trim() === 'Click to select...') {
+    //                 input.value = '點擊選擇...';
+    //             }
 
-                // Watch for class changes
-                const observer = new MutationObserver(() => {
-                    if (input.classList.contains('default')) {
-                        // When default is re-added
-                        if (input.value.trim() === 'Click to select...') {
-                            input.value = '點擊選擇...';
-                        }
-                    } else {
-                        // When typing or removing default
-                        if (input.value.trim() === '點擊選擇...') {
-                            input.value = '';
-                        }
+    //             // Watch for class changes
+    //             const observer = new MutationObserver(() => {
+    //                 if (input.classList.contains('default')) {
+    //                     // When default is re-added
+    //                     if (input.value.trim() === 'Click to select...') {
+    //                         input.value = '點擊選擇...';
+    //                     }
+    //                 } else {
+    //                     // When typing or removing default
+    //                     if (input.value.trim() === '點擊選擇...') {
+    //                         input.value = '';
+    //                     }
+    //                 }
+    //             });
+
+    //             // Observe attribute/class changes
+    //             observer.observe(input, {
+    //                 attributes: true,
+    //                 attributeFilter: ['class']
+    //             });
+    //         });
+    //     }, 500);
+    // });
+
+
+
+    // document.addEventListener('gform_post_render', function() {
+    //     const chosenInputs = document.querySelectorAll('.chosen-search-input');
+
+    //     chosenInputs.forEach((input) => {
+    //         // Initial replace (in case it's already default)
+    //         if (input.classList.contains('default') && input.value.trim() === 'Click to select...') {
+    //             input.value = '點擊選擇...';
+    //         }
+
+    //         // Watch for class changes (default toggling)
+    //         const observer = new MutationObserver(() => {
+    //             if (input.classList.contains('default')) {
+    //                 if (input.value.trim() === 'Click to select...') {
+    //                     input.value = '點擊選擇...';
+    //                 }
+    //             } else {
+    //                 if (input.value.trim() === '點擊選擇...') {
+    //                     input.value = '';
+    //                 }
+    //             }
+    //         });
+
+    //         observer.observe(input, {
+    //             attributes: true,
+    //             attributeFilter: ['class']
+    //         });
+    //     });
+    // });
+
+    document.addEventListener('gform_post_render', function() {
+        const currentLang = document.documentElement.lang || 'en-US';
+        const isChinese = currentLang.startsWith('zh');
+
+        const placeholderText = isChinese ? '點擊選擇...' : 'Click to select...';
+
+        const chosenInputs = document.querySelectorAll('.chosen-search-input');
+
+        chosenInputs.forEach((input) => {
+            // Initial replace
+            if (input.classList.contains('default') && input.value.trim() === 'Click to select...') {
+                input.value = placeholderText;
+            }
+
+            // Observe for class changes
+            const observer = new MutationObserver(() => {
+                if (input.classList.contains('default')) {
+                    if (input.value.trim() === 'Click to select...' ||
+                        input.value.trim() === '點擊選擇...') {
+                        input.value = placeholderText;
                     }
-                });
-
-                // Observe attribute/class changes
-                observer.observe(input, {
-                    attributes: true,
-                    attributeFilter: ['class']
-                });
+                } else {
+                    if (input.value.trim() === placeholderText) {
+                        input.value = '';
+                    }
+                }
             });
-        }, 500);
+
+            observer.observe(input, {
+                attributes: true,
+                attributeFilter: ['class']
+            });
+        });
     });
 </script>

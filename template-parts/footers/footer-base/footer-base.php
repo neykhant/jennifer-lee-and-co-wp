@@ -9,9 +9,9 @@ $copyRight = get_field('copy_right_text', 'option');
 
 
 
-echo '<script>';
-echo 'console.log(' . json_encode($footerLogo) . ');';
-echo '</script>';
+// echo '<script>';
+// echo 'console.log(' . json_encode($footerLogo) . ');';
+// echo '</script>';
 
 
 ?>
@@ -27,7 +27,7 @@ echo '</script>';
                         <?php
                         if (!empty($footerLogo)): ?>
                         <!-- /!min-h-[100px] lg:w-[250px] md:w-[250px] md:w-[400px]  lg:w-full xl:w-full-->
-                            <img src="<?= $footerLogo['url'] ?>" alt="<?= $footerLogo['alt'] ?>" class=" aspect-[446/204] w-full   px-5  lg:px-0 " />
+                            <img src="<?= $footerLogo['url'] ?>" alt="<?= $footerLogo['alt'] ?>" class=" aspect-[446/204] w-full lg:w-[350px] xl:w-[400px]  px-5  lg:px-0 " />
                         <?php endif; ?>
                     </a>
                 </div>
