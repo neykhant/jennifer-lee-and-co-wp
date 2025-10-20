@@ -282,38 +282,347 @@ $contact_form_title = !empty(get_field('contact_form_title')) ? get_field('conta
     //     });
     // });
 
-    document.addEventListener('gform_post_render', function() {
-        const currentLang = document.documentElement.lang || 'en-US';
-        const isChinese = currentLang.startsWith('zh');
+    // document.addEventListener('gform_post_render', function() {
+    //     const currentLang = document.documentElement.lang || 'en-US';
+    //     const isChinese = currentLang.startsWith('zh');
 
-        const placeholderText = isChinese ? '點擊選擇...' : 'Click to select...';
+    //     const placeholderText = isChinese ? '點擊選擇...' : 'Click to select...';
 
-        const chosenInputs = document.querySelectorAll('.chosen-search-input');
+    //     const chosenInputs = document.querySelectorAll('.chosen-search-input');
 
-        chosenInputs.forEach((input) => {
-            // Initial replace
-            if (input.classList.contains('default') && input.value.trim() === 'Click to select...') {
-                input.value = placeholderText;
-            }
+    //     chosenInputs.forEach((input) => {
+    //         // Initial replace
+    //         if (input.classList.contains('default') && input.value.trim() === 'Click to select...') {
+    //             input.value = placeholderText;
+    //         }
 
-            // Observe for class changes
-            const observer = new MutationObserver(() => {
-                if (input.classList.contains('default')) {
-                    if (input.value.trim() === 'Click to select...' ||
-                        input.value.trim() === '點擊選擇...') {
-                        input.value = placeholderText;
-                    }
-                } else {
-                    if (input.value.trim() === placeholderText) {
-                        input.value = '';
-                    }
+    //         // Observe for class changes
+    //         const observer = new MutationObserver(() => {
+    //             if (input.classList.contains('default')) {
+    //                 if (input.value.trim() === 'Click to select...' ||
+    //                     input.value.trim() === '點擊選擇...') {
+    //                     input.value = placeholderText;
+    //                 }
+    //             } else {
+    //                 if (input.value.trim() === placeholderText) {
+    //                     input.value = '';
+    //                 }
+    //             }
+    //         });
+
+    //         observer.observe(input, {
+    //             attributes: true,
+    //             attributeFilter: ['class']
+    //         });
+    //     });
+    // });
+
+
+    // (function() {
+    //     function updateChosenPlaceholder() {
+    //         console.log("rrrrrr")
+    //         const currentLang = document.documentElement.lang || 'en-US';
+    //         const isChinese = currentLang.startsWith('zh');
+
+    //         const placeholderText = isChinese ?
+    //             '請選擇（可多選）' // Chinese text
+    //             :
+    //             'Please select (you can choose multiple)'; // English text
+
+    //         const chosenInputs = document.querySelectorAll('.chosen-search-input');
+    //         console.log("returnsssss", chosenInputs);
+    //         if (!chosenInputs.length) return false; // form not ready yet
+
+    //         chosenInputs.forEach((input) => {
+    //             // Initial replace
+    //             if (input.classList.contains('default') &&
+    //                 (input.value.trim() === 'Click to select...' ||
+    //                     input.value.trim() === '請選擇（可多選）')) {
+    //                 input.value = placeholderText;
+    //             }
+
+    //             // Observe for class changes (default toggling)
+    //             const observer = new MutationObserver(() => {
+    //                 if (input.classList.contains('default')) {
+    //                     if (
+    //                         input.value.trim() === 'Click to select...' ||
+    //                         input.value.trim() === '請選擇（可多選）' ||
+    //                         input.value.trim() === 'Please select (you can choose multiple)' ||
+    //                         input.value.trim() === '請選擇（可多選）'
+    //                     ) {
+    //                         input.value = placeholderText;
+    //                     }
+    //                 } else {
+    //                     if (input.value.trim() === placeholderText) {
+    //                         input.value = '';
+    //                     }
+    //                 }
+    //             });
+
+    //             observer.observe(input, {
+    //                 attributes: true,
+    //                 attributeFilter: ['class'],
+    //             });
+    //         });
+
+    //         return true; // success
+    //     }
+
+    //     // --- 1️⃣ Run when Gravity Form finishes rendering ---
+    //     document.addEventListener('gform_post_render', updateChosenPlaceholder);
+
+    //     // --- 2️⃣ Poll until the form actually appears (fallback for slow loads) ---
+    //     const waitForForm = setInterval(() => {
+    //         if (updateChosenPlaceholder()) clearInterval(waitForForm);
+    //     }, 300);
+
+    //     // --- 3️⃣ Stop polling after 5 seconds (safety) ---
+    //     setTimeout(() => clearInterval(waitForForm), 5000);
+    // })();
+
+
+
+
+    // (function() {
+    //     function updateChosenPlaceholder() {
+    //         console.log("rrrrrr")
+
+    //         const placeholderText = 'Please select (you can choose multiple)';
+
+    //         const chosenInputs = document.querySelectorAll('.chosen-search-input');
+    //         if (!chosenInputs.length) return false; // form not ready yet
+    //         console.log("asdf", chosenInputs)
+    //         chosenInputs.forEach((input) => {
+    //             // Initial replace
+    //             if (
+    //                 input.classList.contains('default') &&
+    //                 (input.value.trim() === 'Click to select...' ||
+    //                     input.value.trim() === '點擊選擇...' ||
+    //                     input.value.trim() === '請選擇（可多選）')
+    //             ) {
+    //                 input.value = placeholderText;
+    //             }
+
+    //             // Observe for class changes (default toggling)
+    //             const observer = new MutationObserver(() => {
+    //                 if (input.classList.contains('default')) {
+    //                     if (
+    //                         input.value.trim() === 'Click to select...' ||
+    //                         input.value.trim() === '點擊選擇...' ||
+    //                         input.value.trim() === '請選擇（可多選）' ||
+    //                         input.value.trim() === 'Please select (you can choose multiple)'
+    //                     ) {
+    //                         input.value = placeholderText;
+    //                     }
+    //                 } else {
+    //                     if (input.value.trim() === placeholderText) {
+    //                         input.value = '';
+    //                     }
+    //                 }
+    //             });
+
+    //             observer.observe(input, {
+    //                 attributes: true,
+    //                 attributeFilter: ['class'],
+    //             });
+    //         });
+
+    //         return true; // success
+    //     }
+
+    //     // Run when Gravity Form finishes rendering
+    //     document.addEventListener('gform_post_render', updateChosenPlaceholder);
+
+    //     // Poll until the form actually appears (for slow loads)
+    //     const waitForForm = setInterval(() => {
+    //         if (updateChosenPlaceholder()) clearInterval(waitForForm);
+    //     }, 300);
+
+    //     // Stop polling after 5 seconds
+    //     setTimeout(() => clearInterval(waitForForm), 5000);
+    // })();
+
+    // (function() {
+    //     function updateChosenPlaceholder() {
+    //         console.log("asdf+=++++++")
+
+    //         const placeholderText = 'Please select (you can choose multiple)';
+    //         const chosenInputs = document.querySelectorAll('.chosen-search-input');
+
+    //         // If Chosen hasn't initialized yet, wait and retry
+    //         if (!chosenInputs.length) return false;
+    //         console.log("asdf", chosenInputs)
+    //         chosenInputs.forEach((input) => {
+    //             if (
+    //                 input.classList.contains('default') &&
+    //                 (input.value.trim() === 'Click to select...' ||
+    //                     input.value.trim() === '點擊選擇...' ||
+    //                     input.value.trim() === '請選擇（可多選）')
+    //             ) {
+    //                 input.value = placeholderText;
+    //             }
+
+    //             // Watch for default toggle
+    //             const observer = new MutationObserver(() => {
+    //                 if (input.classList.contains('default')) {
+    //                     if (
+    //                         input.value.trim() === 'Click to select...' ||
+    //                         input.value.trim() === '點擊選擇...' ||
+    //                         input.value.trim() === '請選擇（可多選）' ||
+    //                         input.value.trim() === 'Please select (you can choose multiple)'
+    //                     ) {
+    //                         input.value = placeholderText;
+    //                     }
+    //                 } else if (input.value.trim() === placeholderText) {
+    //                     input.value = '';
+    //                 }
+    //             });
+
+    //             observer.observe(input, {
+    //                 attributes: true,
+    //                 attributeFilter: ['class']
+    //             });
+    //         });
+
+    //         return true;
+    //     }
+
+    //     // 🟢 Trigger when Gravity Form is done rendering
+    //     document.addEventListener('gform_post_render', () => {
+    //         const checkInterval = setInterval(() => {
+    //             const success = updateChosenPlaceholder();
+    //             if (success) clearInterval(checkInterval);
+    //         }, 200);
+
+    //         // Stop checking after 10 seconds (safety)
+    //         setTimeout(() => clearInterval(checkInterval), 10000);
+    //     });
+    // })();
+
+
+    (function() {
+        function updateChosenPlaceholder() {
+            console.log("🎯 Updating placeholder...");
+            const placeholderText = 'Please select (you can choose multiple)';
+            const chosenInputs = document.querySelectorAll('.chosen-search-input');
+            if (!chosenInputs.length) return false;
+            console.log("🎯 iiiiiiiiiii", chosenInputs);
+
+            chosenInputs.forEach((input) => {
+                if (
+                    input.classList.contains('default') &&
+                    (input.value.trim() === 'Click to select...' ||
+                        input.value.trim() === '點擊選擇...' ||
+                        input.value.trim() === '請選擇（可多選）')
+                ) {
+                    input.value = placeholderText;
                 }
             });
 
-            observer.observe(input, {
-                attributes: true,
-                attributeFilter: ['class']
+            return true;
+        }
+
+        // ✅ For AJAX-loaded or multi-step forms
+        if (window.jQuery) {
+            jQuery(document).on('gform_post_render', function() {
+                console.log("🔥 gform_post_render triggered (AJAX form)");
+                const checkInterval = setInterval(() => {
+                    if (updateChosenPlaceholder()) clearInterval(checkInterval);
+                }, 300);
+                setTimeout(() => clearInterval(checkInterval), 10000);
             });
+        }
+
+        // ✅ For normal static forms (non-AJAX)
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log("🔥 DOMContentLoaded triggered (static form)");
+            const checkInterval = setInterval(() => {
+                if (updateChosenPlaceholder()) clearInterval(checkInterval);
+            }, 300);
+            setTimeout(() => clearInterval(checkInterval), 10000);
         });
-    });
+    })();
+
+    (function() {
+        function updateChosenPlaceholder() {
+            const placeholderText = 'Please select (you can choose multiple)';
+            const chosenInputs = document.querySelectorAll('.chosen-search-input');
+            if (!chosenInputs.length) return false;
+
+            chosenInputs.forEach((input) => {
+                // Initial placeholder
+                if (
+                    input.classList.contains('default') &&
+                    (input.value.trim() === 'Click to select...' ||
+                        input.value.trim() === '點擊選擇...' ||
+                        input.value.trim() === '請選擇（可多選）')
+                ) {
+                    input.value = placeholderText;
+                }
+
+                // Observe class changes for default toggle
+                if (!input.dataset.observerAttached) {
+                    const observer = new MutationObserver(() => {
+                        console.log("rttrtrtrtr---22222222------", placeholderText)
+
+                        if (input.classList.contains('default')) {
+                            const value = input.value.trim();
+                            console.log("Value:", value);
+
+                            if (value !== '') {
+                                input.value = placeholderText;
+                                console.log("✅ Input is not empty:", value);
+                            } else {
+                                // input.value = placeholderText;
+                                console.log("⚠️ Input is empty");
+                            }
+
+                            console.log("rttrtrtrtr---4444444------", input.value.trim())
+                            console.log("rttrtrtrtr---66666666------", input.value.trim() === placeholderText)
+
+                            // Default added → reapply placeholder if empty
+                            if (!input.value || input.value.trim() === '') {
+                                console.log("rttrtrtrtr---------", placeholderText)
+                                input.value = placeholderText;
+                            }
+                        } else {
+                            // Default removed → clear placeholder
+                            if (input.value.trim() === placeholderText) {
+                                console.log("rttrtrtrtr---------++++++", placeholderText)
+
+                                input.value = '';
+                            }
+                        }
+                    });
+
+                    observer.observe(input, {
+                        attributes: true,
+                        attributeFilter: ['class'],
+                    });
+
+                    input.dataset.observerAttached = 'true'; // prevent multiple observers
+                }
+            });
+
+            return true;
+        }
+
+        // For AJAX forms
+        if (window.jQuery) {
+            jQuery(document).on('gform_post_render', function() {
+                const checkInterval = setInterval(() => {
+                    if (updateChosenPlaceholder()) clearInterval(checkInterval);
+                }, 300);
+                setTimeout(() => clearInterval(checkInterval), 10000);
+            });
+        }
+
+        // For static forms
+        document.addEventListener('DOMContentLoaded', function() {
+            const checkInterval = setInterval(() => {
+                if (updateChosenPlaceholder()) clearInterval(checkInterval);
+            }, 300);
+            setTimeout(() => clearInterval(checkInterval), 10000);
+        });
+    })();
 </script>
