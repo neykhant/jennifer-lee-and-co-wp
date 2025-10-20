@@ -25,7 +25,7 @@ $image_array = !empty(get_field('our-team-card-list')) ? get_field('our-team-car
                         <!--  -->
                     <div class="<?= $index === 0 ? 'bg-light-blue' : '' ?> flex flex-col px-[20px]  xl:px-[40px] py-[20px] md:py-[40px] xl:py-[95px]">
                         <div class="flex flex-col gap-[20px]">
-                            <h5 class="font-semibold font-noto text-eye-brow leading-[26px] text-brown-2">
+                            <h5 class="font-semibold font-noto text-body-lg not-italic leading-[32px] text-brown-2">
                                 <?= $product_item['title'] ?>
                             </h5>
                             <p class="font-semibold font-noto heading5 leading-normal text-dark-blue">

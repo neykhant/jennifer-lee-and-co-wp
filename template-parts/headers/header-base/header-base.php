@@ -12,9 +12,10 @@ $header_contact_link = !empty(get_field('header_link_contact', 'option')) ? get_
 <header id="header" x-header class="sticky top-0 z-50 shadow">
    <div class=" bg-dark-blue ">
       <div class="container-lg flex justify-between items-center px-5 py-6">
-         <div>
+         <div class="w-auto">
             <a href="<?php echo home_url(); ?>" class="lg:inline-flex items-center">
-               <?php if ($header_logo): ?><img class="w-[160px] md:w-[200px] lg:w-[210px] xl:w-[240px] 2xl:w-[399px] max-w-[399px]" src="<?= $header_logo['url'] ?>" alt="<?= $header_logo['alt'] ?>" /> <?php endif; ?>
+               <!-- w-[160px] md:w-[200px] lg:w-[210px] xl:w-[240px] 2xl:w-[399px] max-w-[399px] -->
+               <?php if ($header_logo): ?><img class="w-full aspect-[412/78] lg:w-[350px] xl:w-full" src="<?= $header_logo['url'] ?>" alt="<?= $header_logo['alt'] ?>" /> <?php endif; ?>
             </a>
          </div>
 
