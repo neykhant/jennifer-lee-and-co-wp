@@ -7,22 +7,31 @@
 $footerLogo = get_field('footer-logo', 'option');
 $copyRight = get_field('copy_right_text', 'option');
 
+
+
+echo '<script>';
+echo 'console.log(' . json_encode($footerLogo) . ');';
+echo '</script>';
+
+
 ?>
 <!-- sm:max-w-none sm:px-0 -->
 <footer>
     <div class=" bg-dark-blue lg:bg-none ">
         <div class="w-full container-md flex flex-col py-[40px] lg:py-[60px] bg-dark-blue">
-            <div class="container flex flex-col mb-6 lg:flex-row justify-between items-start lg:items-center sm:items-start gap-8 2xl:gap-[60px]">
-                <div class="">
-                    <!-- xl:mr-6 md:mr-3 mr-0 mb-[60px] lg:mb-0 -->
-                    <a href="<?php echo home_url(); ?>">
+            <div class="container flex flex-col mb-6 md:flex-row justify-between items-start lg:items-center sm:items-start ">
+                <!-- gap-8 2xl:gap-[60px] -->
+                <!-- xl:mr-6 md:mr-3 mr-0 mb-[60px] lg:mb-0 -->
+                <div class="flex w-full lg:w-auto">
+                    <a class="max-w-full w-full" href="<?php echo home_url(); ?>">
                         <?php
                         if (!empty($footerLogo)): ?>
-                            <img src="<?php echo esc_url($footerLogo['url']); ?>" alt="<?php echo esc_attr($footerLogo['alt']); ?>" class="md::w-[250px] w-full px-5 lg:px-0 lg:w-[429px] h-auto" />
+                        <!-- /!min-h-[100px] lg:w-[250px] md:w-[250px] md:w-[400px]  lg:w-full xl:w-full-->
+                            <img src="<?= $footerLogo['url'] ?>" alt="<?= $footerLogo['alt'] ?>" class=" aspect-[446/204] w-full   px-5  lg:px-0 " />
                         <?php endif; ?>
                     </a>
                 </div>
-                <div class="flex w-full flex-col justify-between items-end mb-0 lg:mb-0">
+                <div class="flex w-full md:w-full lg:w-auto flex-col justify-between items-end mb-0 lg:mb-0">
                     <nav class="w-full">
                         <?php wp_nav_menu(
                             array(
@@ -37,7 +46,7 @@ $copyRight = get_field('copy_right_text', 'option');
                     </nav>
                 </div>
             </div>
-            <div class="container mx-auto w-full max-w-[1560px] bg-[rgba(255,255,255,0.20)] h-[1px] mb-0 xl:mb-0"></div>
+            <div class="container mx-auto w-full max-w-[1560px] bg-[rgba(255,255,255,0.20)] h-[1px] mb-5"></div>
             <div class="container text-body-sm flex justify-center lg:justify-start  font-lato font-normal leading-[24px] text-white">
                 <span class="copy-right"><?= $copyRight ?></span>
             </div>
