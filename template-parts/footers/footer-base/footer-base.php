@@ -19,14 +19,14 @@ $copyRight = get_field('copy_right_text', 'option');
 <footer>
     <div class=" bg-dark-blue lg:bg-none ">
         <div class="w-full container-md flex flex-col py-[40px] lg:py-[60px] bg-dark-blue">
-            <div class="container flex flex-col mb-6 md:flex-row justify-between items-start lg:items-center sm:items-start ">
+            <div class="container flex flex-col mb-6 md:flex-row justify-between items-start lg:items-center sm:items-start gap-2 xl:gap-4">
                 <!-- gap-8 2xl:gap-[60px] -->
                 <!-- xl:mr-6 md:mr-3 mr-0 mb-[60px] lg:mb-0 -->
                 <div class="flex w-full lg:w-auto">
                     <a class="max-w-full w-full" href="<?php echo home_url(); ?>">
                         <?php
                         if (!empty($footerLogo)): ?>
-                        <!-- /!min-h-[100px] lg:w-[250px] md:w-[250px] md:w-[400px]  lg:w-full xl:w-full-->
+                            <!-- /!min-h-[100px] lg:w-[250px] md:w-[250px] md:w-[400px]  lg:w-full xl:w-full-->
                             <img src="<?= $footerLogo['url'] ?>" alt="<?= $footerLogo['alt'] ?>" class=" aspect-[446/204] w-full lg:w-[350px] xl:w-[400px]  px-5  lg:px-0 " />
                         <?php endif; ?>
                     </a>

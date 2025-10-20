@@ -220,3 +220,11 @@
   vertical-align: middle !important;
   cursor: pointer !important;
 }
+
+.search-field .chosen-search-input.default {
+  @apply !w-full !min-w-full;
+}
+
+.chosen-choices .search-field {
+  @apply !w-[40%];
+}
