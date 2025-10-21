@@ -44,7 +44,7 @@
 
 .ginput_container.ginput_container_text input:focus {
   /* khant */
-  @apply !border !border-[rgba(139,138,138,0.2)];
+  @apply !text-body-md !leading-[150%] !font-lato !h-[47px] !text-brown-3 !px-6 !py-3 !outline-none !font-normal  !border !border-[rgba(139,138,138,0.2)];
 }
 
 .ginput_container.ginput_container_email input:focus {
@@ -71,7 +71,7 @@
   @apply !text-body-md !text-brown-3 !font-lato !leading-[25.6px] !h-[47px] !px-6 !py-3 outline-none !font-normal  !border !border-[rgba(139,138,138,0.2)];
 }
 
-.ginput_container.ginput_container_textarea textarea {
+.gfield.gfield--type-textarea .ginput_container.ginput_container_textarea textarea {
   @apply !text-body-md !text-brown-3 !font-lato !leading-[25.6px] !px-6 !py-3 outline-none !font-normal  !border !border-[rgba(139,138,138,0.2)];
 }
 
@@ -81,7 +81,6 @@
 
 .ginput_container.ginput_container_text input:focus-within {
   @apply !text-body-sm !leading-[25.6px] !font-normal outline-none  !border !border-[rgba(139,138,138,0.2)] !shadow-none;
-  /* !font-primary */
 }
 
 .gform-theme--framework
@@ -97,31 +96,26 @@
   @apply !text-black;
 }
 
-.gform-field-label.gform-field-label--type-inline {
-  /* khant */
-  @apply !text-body-md !leading-[150%] !font-normal font-lato  !text-body-text;
+.gfield_checkbox .gchoice .gform-field-label.gform-field-label--type-inline {
+  @apply !text-body-md !leading-[150%] !font-normal !font-lato  !text-body-text;
 }
 
-.gform-field-label.gform-field-label--type-inline a {
-  /* khant */
+/* .gform-field-label.gform-field-label--type-inline a {
   @apply underline underline-offset-1;
-}
+} */
+
 .gchoice.gchoice_1_3_0 {
   @apply flex items-center;
 }
-/* .gchoice.gchoice_1_3_0 .gform-field-label.gform-field-label--type-inline {
-  @apply !text-brown-3 !font-lato !text-body-md;
-} */
+
 .gchoice.gchoice_1_3_1 {
   @apply flex items-center;
 }
-/* .gchoice.gchoice_1_3_1 .gform-field-label.gform-field-label--type-inline {
-  @apply !text-brown-3 !font-lato !text-body-md;
+
+/* .gform-field-label.gform-field-label--type-inline {
+  @apply !text-brown-3 !font-lato !text-body-md !leading-[150%] !font-normal;
 } */
 
-.gform-field-label.gform-field-label--type-inline {
-  @apply !text-brown-3 !font-lato !text-body-md !leading-[150%] !font-normal;
-}
 .gfield_checkbox .gchoice.gchoice_1_12_1 {
   @apply flex justify-center items-center;
 }
@@ -157,7 +151,7 @@
 }
 
 .chosen-container.chosen-container-multi .chosen-choices {
-  @apply !py-[10px] px-[12px];
+  @apply !py-3 !px-6;
 }
 .chosen-choices .search-choice {
   @apply !bg-light-grey !rounded-sm !py-[4px];
@@ -222,9 +216,14 @@
 }
 
 .search-field .chosen-search-input.default {
-  @apply !w-full !min-w-full;
+  @apply !w-full !min-w-full !text-body-md !text-brown-3 !font-lato !shadow-none  !outline-none !font-normal  !border !border-[rgba(139,138,138,0.2)];
 }
 
 .chosen-choices .search-field {
   @apply !w-[40%];
 }
+
+.gfield .gfield_label.gform-field-label {
+  @apply font-lato text-body-md leading-[150%] not-italic font-normal text-black;
+}
+
