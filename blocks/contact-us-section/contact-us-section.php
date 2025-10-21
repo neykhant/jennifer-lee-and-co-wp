@@ -203,10 +203,7 @@ $contact_form_title = !empty(get_field('contact_form_title')) ? get_field('conta
     // document.addEventListener("DOMContentLoaded", function() {
     //     setTimeout(() => {
     //         const forms = document.querySelectorAll('.chosen-search-input.default');
-    //         console.log("found inputs:", forms);
-
     //         forms.forEach(function(input) {
-    //             console.log("inpuuuuuuu", input);
     //             if (input.value.trim() === 'Click to select...') {
     //                 input.value = '點擊選擇...';
     //             }
@@ -320,7 +317,6 @@ $contact_form_title = !empty(get_field('contact_form_title')) ? get_field('conta
 
     // (function() {
     //     function updateChosenPlaceholder() {
-    //         console.log("rrrrrr")
     //         const currentLang = document.documentElement.lang || 'en-US';
     //         const isChinese = currentLang.startsWith('zh');
 
@@ -330,7 +326,6 @@ $contact_form_title = !empty(get_field('contact_form_title')) ? get_field('conta
     //             'Please select (you can choose multiple)'; // English text
 
     //         const chosenInputs = document.querySelectorAll('.chosen-search-input');
-    //         console.log("returnsssss", chosenInputs);
     //         if (!chosenInputs.length) return false; // form not ready yet
 
     //         chosenInputs.forEach((input) => {
@@ -385,13 +380,10 @@ $contact_form_title = !empty(get_field('contact_form_title')) ? get_field('conta
 
     // (function() {
     //     function updateChosenPlaceholder() {
-    //         console.log("rrrrrr")
-
     //         const placeholderText = 'Please select (you can choose multiple)';
 
     //         const chosenInputs = document.querySelectorAll('.chosen-search-input');
     //         if (!chosenInputs.length) return false; // form not ready yet
-    //         console.log("asdf", chosenInputs)
     //         chosenInputs.forEach((input) => {
     //             // Initial replace
     //             if (
@@ -444,14 +436,11 @@ $contact_form_title = !empty(get_field('contact_form_title')) ? get_field('conta
 
     // (function() {
     //     function updateChosenPlaceholder() {
-    //         console.log("asdf+=++++++")
-
     //         const placeholderText = 'Please select (you can choose multiple)';
     //         const chosenInputs = document.querySelectorAll('.chosen-search-input');
 
     //         // If Chosen hasn't initialized yet, wait and retry
     //         if (!chosenInputs.length) return false;
-    //         console.log("asdf", chosenInputs)
     //         chosenInputs.forEach((input) => {
     //             if (
     //                 input.classList.contains('default') &&
@@ -502,12 +491,9 @@ $contact_form_title = !empty(get_field('contact_form_title')) ? get_field('conta
 
     (function() {
         function updateChosenPlaceholder() {
-            console.log("🎯 Updating placeholder...");
             const placeholderText = 'Please select (you can choose multiple)';
             const chosenInputs = document.querySelectorAll('.chosen-search-input');
             if (!chosenInputs.length) return false;
-            console.log("🎯 iiiiiiiiiii", chosenInputs);
-
             chosenInputs.forEach((input) => {
                 if (
                     input.classList.contains('default') &&
@@ -525,7 +511,6 @@ $contact_form_title = !empty(get_field('contact_form_title')) ? get_field('conta
         // ✅ For AJAX-loaded or multi-step forms
         if (window.jQuery) {
             jQuery(document).on('gform_post_render', function() {
-                console.log("🔥 gform_post_render triggered (AJAX form)");
                 const checkInterval = setInterval(() => {
                     if (updateChosenPlaceholder()) clearInterval(checkInterval);
                 }, 300);
@@ -535,7 +520,6 @@ $contact_form_title = !empty(get_field('contact_form_title')) ? get_field('conta
 
         // ✅ For normal static forms (non-AJAX)
         document.addEventListener('DOMContentLoaded', function() {
-            console.log("🔥 DOMContentLoaded triggered (static form)");
             const checkInterval = setInterval(() => {
                 if (updateChosenPlaceholder()) clearInterval(checkInterval);
             }, 300);
@@ -563,33 +547,21 @@ $contact_form_title = !empty(get_field('contact_form_title')) ? get_field('conta
                 // Observe class changes for default toggle
                 if (!input.dataset.observerAttached) {
                     const observer = new MutationObserver(() => {
-                        console.log("rttrtrtrtr---22222222------", placeholderText)
-
                         if (input.classList.contains('default')) {
                             const value = input.value.trim();
-                            console.log("Value:", value);
-
                             if (value !== '') {
                                 input.value = placeholderText;
-                                console.log("✅ Input is not empty:", value);
                             } else {
                                 // input.value = placeholderText;
                                 console.log("⚠️ Input is empty");
                             }
-
-                            console.log("rttrtrtrtr---4444444------", input.value.trim())
-                            console.log("rttrtrtrtr---66666666------", input.value.trim() === placeholderText)
-
                             // Default added → reapply placeholder if empty
                             if (!input.value || input.value.trim() === '') {
-                                console.log("rttrtrtrtr---------", placeholderText)
                                 input.value = placeholderText;
                             }
                         } else {
                             // Default removed → clear placeholder
                             if (input.value.trim() === placeholderText) {
-                                console.log("rttrtrtrtr---------++++++", placeholderText)
-
                                 input.value = '';
                             }
                         }
