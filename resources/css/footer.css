@@ -7,7 +7,7 @@
 }
 
 .footer-menu-menu-container .sub-menu li a {
-  @apply font-lato font-normal text-body-md leading-[24px] whitespace-normal;
+  @apply font-lato font-normal text-body-md leading-[150%] whitespace-normal;
 }
 
 @media (max-width: 1023px) {

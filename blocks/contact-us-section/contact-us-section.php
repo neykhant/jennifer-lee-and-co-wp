@@ -171,35 +171,38 @@ $contact_form_title = !empty(get_field('contact_form_title')) ? get_field('conta
 
 
 <script>
-    document.addEventListener("DOMContentLoaded", function() {
-        // Select all number fields inside WPForms
-        const numberInputs = document.querySelectorAll('.wpforms-field-number input[type="number"]');
+    // document.addEventListener("DOMContentLoaded", function() {
+    //     // Select all number fields inside WPForms
+    //     const numberInputs = document.querySelectorAll('.wpforms-field-number input[type="number"]');
 
-        numberInputs.forEach((input) => {
-            // Prevent typing minus sign
-            input.addEventListener("keydown", (e) => {
-                if (e.key === "-" || e.key === "e" || e.key === "+") {
-                    e.preventDefault();
-                }
-            });
+    //     numberInputs.forEach((input) => {
+    //         // Prevent typing minus sign
+    //         input.addEventListener("keydown", (e) => {
+    //             if (e.key === "-" || e.key === "e" || e.key === "+") {
+    //                 e.preventDefault();
+    //             }
+    //         });
 
-            // Prevent pasting negative numbers
-            input.addEventListener("paste", (e) => {
-                const paste = (e.clipboardData || window.clipboardData).getData("text");
-                if (paste.includes("-")) {
-                    e.preventDefault();
-                }
-            });
+    //         // Prevent pasting negative numbers
+    //         input.addEventListener("paste", (e) => {
+    //             const paste = (e.clipboardData || window.clipboardData).getData("text");
+    //             if (paste.includes("-")) {
+    //                 e.preventDefault();
+    //             }
+    //         });
 
-            // Clear value if user somehow enters a negative number
-            input.addEventListener("input", () => {
-                if (input.value < 0) {
-                    input.value = "";
-                }
-            });
-        });
-    });
+    //         // Clear value if user somehow enters a negative number
+    //         input.addEventListener("input", () => {
+    //             if (input.value < 0) {
+    //                 input.value = "";
+    //             }
+    //         });
+    //     });
+    // });
 
+
+
+    
     // document.addEventListener("DOMContentLoaded", function() {
     //     setTimeout(() => {
     //         const forms = document.querySelectorAll('.chosen-search-input.default');

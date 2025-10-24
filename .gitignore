@@ -4,3 +4,4 @@
 /css
 /js
 .env
+.package-lock.json
