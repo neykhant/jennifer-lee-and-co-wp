@@ -19,11 +19,6 @@ $homeFooterLocationList = !empty(get_field('home-location-list')) ? get_field('h
 $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
 
 
-echo '<script>';
-echo 'console.log(' . json_encode($form_id) . ');';
-echo '</script>';
-
-
 ?>
 
 <!-- <?php echo $homeFooterBannerFormTitle; ?> -->
@@ -48,7 +43,7 @@ echo '</script>';
                             <h1 class=" text-body-sm leading-[15px] lg:leading-[24px] text-nowrap font-normal font-lato"><?= $homeFooterBannerFormInfoDescription ?></h1>
                         </div>
                     </div>
-                    <div class=" w-full md:w-[160px] bg-white h-[2px] mb-5"></div>
+                    <div class=" w-full md:w-[160px] bg-white h-[2px] mt-3 mb-5 lg:mt-0 lg:mb-0"></div>
                     <a href="tel:<?= $homeFooterBannerFormInfoPhoneNo ?>" class="heading3 font-noto font-semibold leading-[33px] xl:leading-[60px] whitespace-nowrap">
                         <?= $homeFooterBannerFormInfoPhoneNo ?>
                     </a>

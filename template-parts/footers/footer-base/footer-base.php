@@ -64,13 +64,17 @@ $copyRight = get_field('copy_right_text', 'option');
     const submenuIcon = document.getElementById("submenu-icon");
 
     // Toggle mobile menu
-    menuBtn.addEventListener("click", () => {
-        mobileMenu.classList.toggle("hidden");
-    });
+    if(menuBtn && mobileMenu){
+        menuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+    }
 
     // Toggle nested submenu
-    submenuBtn.addEventListener("click", () => {
-        submenu.classList.toggle("hidden");
-        submenuIcon.textContent = submenu.classList.contains("hidden") ? "▼" : "▲";
-    });
+    if(submenuBtn && submenu && submenuIcon){
+        submenuBtn.addEventListener("click", () => {
+            submenu.classList.toggle("hidden");
+            submenuIcon.textContent = submenu.classList.contains("hidden") ? "▼" : "▲";
+        });
+    }
 </script>

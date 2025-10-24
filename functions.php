@@ -175,7 +175,7 @@ add_action('wp_footer', function () { ?>
 		document.addEventListener("DOMContentLoaded", () => {
 			// Check if URL has a hash (like #home-page-gallery)
 			if (window.location.hash) {
-				console.log("sdsfsd", window.location.hash)
+				// console.log("sdsfsd", window.location.hash)
 				const target = document.querySelector(window.location.hash);
 				if (target) {
 					// Wait a bit to make sure layout & images are loaded

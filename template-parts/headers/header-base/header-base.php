@@ -19,7 +19,7 @@ $header_contact_link = !empty(get_field('header_link_contact', 'option')) ? get_
             </a>
          </div>
 
-         <div class="hidden lg:!flex px-5 xs:px-10 lg:px-0 lg:ml-5 zr-menu-wrapper">
+         <div class="hidden z-50 lg:!flex px-5 xs:px-10 lg:px-0 lg:ml-5 zr-menu-wrapper">
             <div class="py-5 w-full block lg:hidden zr-menu-close">
                <img class="ml-auto w-6 h-6 cursor-pointer" src="<?php echo get_template_directory_uri(); ?>/public/images/close-icon.svg" alt="mobile menu close icon" />
             </div>

@@ -23,7 +23,7 @@ $headingTitle = !empty(get_field('heading')) ? get_field('heading') : 'Your text
                 <div class="flex justify-between items-start">
                     <div class="flex flex-1 flex-col gap-4 lg:gap-6  w-full">
                         <div class="flex justify-start items-center gap-[24px]">
-                            <p class=" sub-heading1 font-bold font-noto leading-[42px] text-dark-blue"> <?= $product_item['title'] ?> </p>
+                            <p class=" sub-heading1 font-bold font-noto leading-[42px] text-dark-blue tracking-[4.2px]"> <?= $product_item['title'] ?> </p>
                             <p class=" text-body-sm font-normal font-lato bg-brown-2 leading-[24px] rounded-[4px] py-0 px-[8px] text-white"> <?= $product_item['button-text'] ?> </p>
                         </div>
                         <div class="text-body-lg font-lato font-normal leading-[30px] text-black"><?= $product_item['description'] ?></div>

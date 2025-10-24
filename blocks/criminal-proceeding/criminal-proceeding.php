@@ -56,7 +56,7 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
                 $link_target = $product_item['name']['target'] ? $product_item['name']['target'] : '_self';
             ?>
                 <?php if ($index === 0): ?>
-                    <a href="<?= $link_url ?>" target="<?= $link_target ?>" class="text-dark-blue hover:text-brown-1 transition-colors duration-500 ease-in cursor-pointer sub-heading2 font-noto font-semibold leading-[30px]">
+                    <a href="<?= $link_url ?>" target="<?= $link_target ?>" class="text-dark-blue hover:text-brown-1 transition-colors duration-500 ease-in cursor-pointer sub-heading2 font-noto font-semibold leading-[150%]">
                         <?= $link_title ?>
                     </a>
                     <div class="bg-brown-1 w-[90px] h-[6px] my-[10px]"></div>
@@ -89,9 +89,11 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
     const button = document.getElementById("dropdownButton");
     const menu = document.getElementById("dropdownMenu");
 
-    button.addEventListener("click", () => {
-        menu.classList.toggle("hidden");
-    });
+    if (button && menu) {
+        button.addEventListener("click", () => {
+            menu.classList.toggle("hidden");
+        });
+    }
 
     // Optional: close dropdown when clicking outside
     document.addEventListener("click", (e) => {
