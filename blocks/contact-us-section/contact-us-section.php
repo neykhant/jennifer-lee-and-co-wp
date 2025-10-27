@@ -733,7 +733,6 @@ $contact_form_title = !empty(get_field('contact_form_title')) ? get_field('conta
 
             // Find all Chosen search inputs
             const inputs = document.querySelectorAll(".chosen-search-input");
-
             inputs.forEach(function(input) {
                 // If default class exists, set placeholder immediately
                 if (input.classList.contains("default")) {

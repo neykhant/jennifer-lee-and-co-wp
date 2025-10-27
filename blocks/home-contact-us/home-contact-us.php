@@ -119,3 +119,50 @@ $form_id = !empty(get_field('form-id')) ? get_field('form-id') : null;
         </div>
     </div>
 </div>
+
+
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        function updateChosenPlaceholder() {
+            const lang = document.documentElement.lang; // e.g. "en-US" or "zh-hant"
+
+            // Define placeholder text by language
+            const placeholders = {
+                "en-US": "Please select (you can choose multiple)",
+                "zh-hant": "請選擇（可多選）",
+            };
+
+            // Use English as default fallback
+            const placeholderText = placeholders[lang] || placeholders["en-US"];
+
+            // Find all Chosen search inputs
+            const inputs = document.querySelectorAll(".chosen-search-input");
+
+            inputs.forEach(function(input) {
+                // If default class exists, set placeholder immediately
+                if (input.classList.contains("default")) {
+                    input.value = placeholderText;
+                }
+
+                // Observe for Chosen adding/removing the "default" class dynamically
+                const observer = new MutationObserver(function(mutations) {
+                    mutations.forEach(function(mutation) {
+                        if (mutation.attributeName === "class") {
+                            if (input.classList.contains("default")) {
+                                input.value = placeholderText;
+                            }
+                        }
+                    });
+                });
+
+                observer.observe(input, {
+                    attributes: true,
+                    attributeFilter: ["class"],
+                });
+            });
+        }
+        // Wait for Chosen to initialize fully before updating
+        setTimeout(updateChosenPlaceholder, 500);
+    });
+</script>

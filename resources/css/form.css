@@ -138,6 +138,10 @@
   @apply !font-normal !font-lato  !text-[12px] md:!text-[15px] xl:!text-[18px] !text-[#656363] !leading-[150%];
 }
 
+.gfield_radio .gchoice .gform-field-label.gform-field-label--type-inline {
+  @apply !font-normal !font-lato  !text-[12px] md:!text-[15px] xl:!text-[18px] !text-[#656363] !leading-[150%];
+}
+
 .gchoice.gchoice_1_3_0 {
   @apply flex items-center;
 }
@@ -253,7 +257,7 @@
 }
 
 .chosen-choices .search-field {
-  @apply !w-[40%];
+  @apply !w-[44%];
 }
 
 
