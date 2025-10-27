@@ -7,10 +7,44 @@
 }
 
 @font-face {
+  font-family: "Noto Serif HK";
+  src: url("../fonts/Noto_Serif_HK//NotoSerifHK-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "Noto Serif HK";
+  src: url("../fonts/Noto_Serif_HK//NotoSerifHK-Bold.ttf") format("truetype");
+  font-weight: 700;
+}
+
+@font-face {
   font-family: "Lato";
   src: url("../fonts/Lato/Lato-Regular.ttf") format("truetype");
   font-weight: 400;
 }
+
+@font-face {
+  font-family: "Lato";
+  src: url("../fonts/Lato/Lato-Regular.ttf") format("truetype");
+  font-weight: 400 500;
+}
+
+
+
+@font-face {
+  font-family: "Lato";
+  src: url("../fonts/Lato/Lato-Bold.ttf") format("truetype");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "Lato";
+  src: url("../fonts/Lato/Lato-Bold.ttf") format("truetype");
+  font-weight: 700;
+}
+
+
 
 :root {
   /* --min-vw: 640;
@@ -165,6 +199,7 @@ body {
 @layer components {
   /* .font-primary {
     font-family: "Palatino Linotype", serif;
+    font-weight: 400;
   } */
 
   .fluid-fs {

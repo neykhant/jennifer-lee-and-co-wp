@@ -56,7 +56,12 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
                     <div class="bg-brown-1 w-[90px] h-[6px] my-[10px]"></div>
                 <?php else: ?>
                     <a href="<?= $link_url ?>" target="<?= $link_target ?>" class="text-black group hover:text-brown-1 cursor-pointer flex justify-start items-center text-body-lg font-lato font-normal leading-[30px]">
-                        <div class="w-0 h-[2px] bg-brown-2 group-hover:w-[15px] mr-[8px] transition-all duration-500 ease-in-out"></div>
+                        <div class="group inline-flex items-center">
+                            <!-- dash -->
+                            <span class="w-6 h-[1px] bg-brown-2 -mr-5 opacity-0
+               group-hover:opacity-100 group-hover:h-[3px] group-hover:mr-2
+               transition-[margin,opacity,height] duration-700 ease-in-out"></span>
+                        </div>
                         <?= $link_title ?>
                     </a>
                 <?php endif; ?>

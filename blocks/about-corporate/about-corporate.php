@@ -14,7 +14,7 @@ $image_array = !empty(get_field('coperate_list')) ? get_field('coperate_list') :
 
 <div block-name="about-coperate-list" class="bg-[rgba(169,144,102,0.05)] container m-auto sm:max-w-none sm:px-0">
     <div class="md:mb-10 mb-5 xl:mb-[100px] container-md py-[40px] lg:py-[60px] xl:py-[100px] relative h-auto w-full flex flex-col justify-center items-center gap-[30px] lg:gap-[80px]">
-        <h2 class="heading3 font-semibold leading-[60px] not-italic  text-center font-noto text-dark-blue"><?= $title ?></h2>
+        <h2 class="heading3 font-semibold leading-[150%] not-italic  text-center font-noto text-dark-blue"><?= $title ?></h2>
         <div class="flex flex-col lg:flex-row justify-center items-center gap-10  ">
             <!-- grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 -->
             <?php foreach ($image_array as $index => $product_item): ?>

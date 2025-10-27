@@ -202,7 +202,7 @@ $contact_form_title = !empty(get_field('contact_form_title')) ? get_field('conta
 
 
 
-    
+
     // document.addEventListener("DOMContentLoaded", function() {
     //     setTimeout(() => {
     //         const forms = document.querySelectorAll('.chosen-search-input.default');
@@ -492,112 +492,273 @@ $contact_form_title = !empty(get_field('contact_form_title')) ? get_field('conta
     // })();
 
 
-    (function() {
+    // (function() {
+    //     function updateChosenPlaceholder() {
+    //         const placeholderText = 'Please select (you can choose multiple)';
+    //         const chosenInputs = document.querySelectorAll('.chosen-search-input');
+    //         if (!chosenInputs.length) return false;
+    //         chosenInputs.forEach((input) => {
+    //             if (
+    //                 input.classList.contains('default') &&
+    //                 (input.value.trim() === 'Click to select...' ||
+    //                     input.value.trim() === '點擊選擇...' ||
+    //                     input.value.trim() === '請選擇（可多選）')
+    //             ) {
+    //                 input.value = placeholderText;
+    //             }
+    //         });
+
+    //         return true;
+    //     }
+
+    //     // ✅ For AJAX-loaded or multi-step forms
+    //     if (window.jQuery) {
+    //         jQuery(document).on('gform_post_render', function() {
+    //             const checkInterval = setInterval(() => {
+    //                 if (updateChosenPlaceholder()) clearInterval(checkInterval);
+    //             }, 300);
+    //             setTimeout(() => clearInterval(checkInterval), 10000);
+    //         });
+    //     }
+
+    //     // ✅ For normal static forms (non-AJAX)
+    //     document.addEventListener('DOMContentLoaded', function() {
+    //         const checkInterval = setInterval(() => {
+    //             if (updateChosenPlaceholder()) clearInterval(checkInterval);
+    //         }, 300);
+    //         setTimeout(() => clearInterval(checkInterval), 10000);
+    //     });
+    // })();
+
+    // (function() {
+    //     function updateChosenPlaceholder() {
+    //         const placeholderText = 'Please select (you can choose multiple)';
+    //         const chosenInputs = document.querySelectorAll('.chosen-search-input');
+    //         if (!chosenInputs.length) return false;
+
+    //         chosenInputs.forEach((input) => {
+    //             // Initial placeholder
+    //             if (
+    //                 input.classList.contains('default') &&
+    //                 (input.value.trim() === 'Click to select...' ||
+    //                     input.value.trim() === '點擊選擇...' ||
+    //                     input.value.trim() === '請選擇（可多選）')
+    //             ) {
+    //                 input.value = placeholderText;
+    //             }
+
+    //             // Observe class changes for default toggle
+    //             if (!input.dataset.observerAttached) {
+    //                 const observer = new MutationObserver(() => {
+    //                     if (input.classList.contains('default')) {
+    //                         const value = input.value.trim();
+    //                         if (value !== '') {
+    //                             input.value = placeholderText;
+    //                         } else {
+    //                             // input.value = placeholderText;
+    //                             console.log("⚠️ Input is empty");
+    //                         }
+    //                         // Default added → reapply placeholder if empty
+    //                         if (!input.value || input.value.trim() === '') {
+    //                             input.value = placeholderText;
+    //                         }
+    //                     } else {
+    //                         // Default removed → clear placeholder
+    //                         if (input.value.trim() === placeholderText) {
+    //                             input.value = '';
+    //                         }
+    //                     }
+    //                 });
+
+    //                 observer.observe(input, {
+    //                     attributes: true,
+    //                     attributeFilter: ['class'],
+    //                 });
+
+    //                 input.dataset.observerAttached = 'true'; // prevent multiple observers
+    //             }
+    //         });
+
+    //         return true;
+    //     }
+
+    //     // For AJAX forms
+    //     if (window.jQuery) {
+    //         jQuery(document).on('gform_post_render', function() {
+    //             const checkInterval = setInterval(() => {
+    //                 if (updateChosenPlaceholder()) clearInterval(checkInterval);
+    //             }, 300);
+    //             setTimeout(() => clearInterval(checkInterval), 10000);
+    //         });
+    //     }
+
+    //     // For static forms
+    //     document.addEventListener('DOMContentLoaded', function() {
+    //         const checkInterval = setInterval(() => {
+    //             if (updateChosenPlaceholder()) clearInterval(checkInterval);
+    //         }, 300);
+    //         setTimeout(() => clearInterval(checkInterval), 10000);
+    //     });
+    // })();
+
+
+
+    // document.addEventListener("DOMContentLoaded", function() {
+
+    //     // Function to update color for all Chosen spans
+    //     function updateColor() {
+    //         const placeholderText = 'Please select (you can choose multiple)';
+
+    //         document.querySelectorAll('.chosen-search-input.default').forEach(function(span) {
+    //             console.log("sss", span.value)
+    //             // Set initial color
+    //             if (span.value.trim() == 'Click to select...') {
+    //                 span.value = placeholderText
+    //                 // span.style.setProperty('color', '#a9a9a9', 'important');
+    //             }
+    //             // else if (span.textContent.trim() == '主題 *') {
+    //             //     span.style.setProperty('color', '#a9a9a9', 'important');
+    //             // } else if (span.textContent.trim() == '主题 *') {
+    //             //     span.style.setProperty('color', '#a9a9a9', 'important');
+    //             // } else {
+    //             //     span.style.setProperty('color', '#112840', 'important');
+    //             // }
+
+    //             // Attach MutationObserver to each span
+    //             const observer = new MutationObserver(function() {
+    //                 if (span.value.trim() == 'Click to select...') {
+    //                     span.value = placeholderText
+    //                     // span.style.setProperty('color', '#a9a9a9', 'important');
+    //                 }
+
+    //                 // if (span.textContent.trim() === 'Subject') {
+    //                 //     span.style.setProperty('color', '#a9a9a9', 'important');
+    //                 // } else if (span.textContent.trim() == '主題 *') {
+    //                 //     span.style.setProperty('color', '#a9a9a9', 'important');
+    //                 // } else if (span.textContent.trim() == '主题 *') {
+    //                 //     span.style.setProperty('color', '#a9a9a9', 'important');
+    //                 // } else {
+    //                 //     span.style.setProperty('color', '#112840', 'important');
+    //                 // }
+    //             });
+    //             observer.observe(span, {
+    //                 childList: true,
+    //                 characterData: true,
+    //                 attributeFilter: ["value"],
+    //                 subtree: true
+    //             });
+    //         });
+    //     }
+    //     // Wait a bit for Chosen to initialize
+    //     setTimeout(updateColor, 500);
+    // });
+
+
+
+
+    // document.addEventListener("DOMContentLoaded", function() {
+    //     function updatePlaceholderText() {
+    //         document.querySelectorAll('.chosen-search-input.default').forEach(function(input) {
+    //             console.log("🎯 Found input:", input);
+
+    //             // Change the input value text
+    //             if (input.value.trim() === "Click to select...") {
+    //                 input.value = "Please select (you can choose multiple)";
+    //             }
+
+    //             // Optional: if you want to react to future DOM changes
+    //             const observer = new MutationObserver(function() {
+    //                 if (input.value.trim() === "Click to select...") {
+    //                     input.value = "Please select (you can choose multiple)";
+    //                 }
+    //             });
+
+    //             observer.observe(input, {
+    //                 attributes: true,
+    //                 attributeFilter: ["value"],
+    //             });
+    //         });
+    //     }
+
+    //     // Wait for Chosen to finish initializing
+    //     setTimeout(updatePlaceholderText, 500);
+    // });
+
+
+    // document.addEventListener("DOMContentLoaded", function() {
+    //     function updateChosenPlaceholder() {
+    //         const inputs = document.querySelectorAll('.chosen-search-input');
+
+    //         inputs.forEach(function(input) {
+    //             // Initial check
+    //             if (input.classList.contains('default')) {
+    //                 input.value = "Please select (you can choose multiple)";
+    //             }
+
+    //             // Observe for class changes (Chosen adds/removes .default)
+    //             const observer = new MutationObserver(function(mutations) {
+    //                 mutations.forEach(function(mutation) {
+    //                     if (mutation.attributeName === 'class') {
+    //                         if (input.classList.contains('default')) {
+    //                             input.value = "Please select (you can choose multiple)";
+    //                         }
+    //                     }
+    //                 });
+    //             });
+
+    //             observer.observe(input, {
+    //                 attributes: true,
+    //                 attributeFilter: ['class'],
+    //             });
+    //         });
+    //     }
+
+    //     // Wait for Chosen to fully initialize
+    //     setTimeout(updateChosenPlaceholder, 500);
+    // });
+
+
+    document.addEventListener("DOMContentLoaded", function() {
         function updateChosenPlaceholder() {
-            const placeholderText = 'Please select (you can choose multiple)';
-            const chosenInputs = document.querySelectorAll('.chosen-search-input');
-            if (!chosenInputs.length) return false;
-            chosenInputs.forEach((input) => {
-                if (
-                    input.classList.contains('default') &&
-                    (input.value.trim() === 'Click to select...' ||
-                        input.value.trim() === '點擊選擇...' ||
-                        input.value.trim() === '請選擇（可多選）')
-                ) {
+            const lang = document.documentElement.lang; // e.g. "en-US" or "zh-hant"
+
+            // Define placeholder text by language
+            const placeholders = {
+                "en-US": "Please select (you can choose multiple)",
+                "zh-hant": "請選擇（可多選）",
+            };
+
+            // Use English as default fallback
+            const placeholderText = placeholders[lang] || placeholders["en-US"];
+
+            // Find all Chosen search inputs
+            const inputs = document.querySelectorAll(".chosen-search-input");
+
+            inputs.forEach(function(input) {
+                // If default class exists, set placeholder immediately
+                if (input.classList.contains("default")) {
                     input.value = placeholderText;
                 }
-            });
 
-            return true;
-        }
-
-        // ✅ For AJAX-loaded or multi-step forms
-        if (window.jQuery) {
-            jQuery(document).on('gform_post_render', function() {
-                const checkInterval = setInterval(() => {
-                    if (updateChosenPlaceholder()) clearInterval(checkInterval);
-                }, 300);
-                setTimeout(() => clearInterval(checkInterval), 10000);
-            });
-        }
-
-        // ✅ For normal static forms (non-AJAX)
-        document.addEventListener('DOMContentLoaded', function() {
-            const checkInterval = setInterval(() => {
-                if (updateChosenPlaceholder()) clearInterval(checkInterval);
-            }, 300);
-            setTimeout(() => clearInterval(checkInterval), 10000);
-        });
-    })();
-
-    (function() {
-        function updateChosenPlaceholder() {
-            const placeholderText = 'Please select (you can choose multiple)';
-            const chosenInputs = document.querySelectorAll('.chosen-search-input');
-            if (!chosenInputs.length) return false;
-
-            chosenInputs.forEach((input) => {
-                // Initial placeholder
-                if (
-                    input.classList.contains('default') &&
-                    (input.value.trim() === 'Click to select...' ||
-                        input.value.trim() === '點擊選擇...' ||
-                        input.value.trim() === '請選擇（可多選）')
-                ) {
-                    input.value = placeholderText;
-                }
-
-                // Observe class changes for default toggle
-                if (!input.dataset.observerAttached) {
-                    const observer = new MutationObserver(() => {
-                        if (input.classList.contains('default')) {
-                            const value = input.value.trim();
-                            if (value !== '') {
+                // Observe for Chosen adding/removing the "default" class dynamically
+                const observer = new MutationObserver(function(mutations) {
+                    mutations.forEach(function(mutation) {
+                        if (mutation.attributeName === "class") {
+                            if (input.classList.contains("default")) {
                                 input.value = placeholderText;
-                            } else {
-                                // input.value = placeholderText;
-                                console.log("⚠️ Input is empty");
-                            }
-                            // Default added → reapply placeholder if empty
-                            if (!input.value || input.value.trim() === '') {
-                                input.value = placeholderText;
-                            }
-                        } else {
-                            // Default removed → clear placeholder
-                            if (input.value.trim() === placeholderText) {
-                                input.value = '';
                             }
                         }
                     });
+                });
 
-                    observer.observe(input, {
-                        attributes: true,
-                        attributeFilter: ['class'],
-                    });
-
-                    input.dataset.observerAttached = 'true'; // prevent multiple observers
-                }
-            });
-
-            return true;
-        }
-
-        // For AJAX forms
-        if (window.jQuery) {
-            jQuery(document).on('gform_post_render', function() {
-                const checkInterval = setInterval(() => {
-                    if (updateChosenPlaceholder()) clearInterval(checkInterval);
-                }, 300);
-                setTimeout(() => clearInterval(checkInterval), 10000);
+                observer.observe(input, {
+                    attributes: true,
+                    attributeFilter: ["class"],
+                });
             });
         }
 
-        // For static forms
-        document.addEventListener('DOMContentLoaded', function() {
-            const checkInterval = setInterval(() => {
-                if (updateChosenPlaceholder()) clearInterval(checkInterval);
-            }, 300);
-            setTimeout(() => clearInterval(checkInterval), 10000);
-        });
-    })();
+        // Wait for Chosen to initialize fully before updating
+        setTimeout(updateChosenPlaceholder, 500);
+    });
 </script>

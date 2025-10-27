@@ -34,7 +34,7 @@ $image_array = !empty(get_field('home-page-gallery')) ? get_field('home-page-gal
                 group-hover:top-1/2 group-hover:bottom-auto group-hover:-translate-y-1/2 
                 flex flex-col items-center text-white text-center px-4">
 
-                    <h5 class="sub-heading1 font-bold font-noto leading-[42px]">
+                    <h5 class="sub-heading1 font-bold font-noto leading-[42px] tracking-[6.4px]">
                         <?= $product_item['title'] ?>
                     </h5>
                     <div class="bg-brown-1 w-[90px] h-[6px] my-2 "></div>

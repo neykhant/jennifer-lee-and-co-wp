@@ -103,9 +103,34 @@
   @apply !shadow-none outline-none;
 }
 
-.gfield_label.gform-field-label {
-  @apply !text-black;
+.gfield .gfield_label.gform-field-label {
+  @apply relative font-lato text-body-md leading-[150%] not-italic font-normal text-black !flex !justify-start !items-start;
 }
+
+.gfield_required.gfield_required {
+  position: relative;
+}
+
+
+.gfield_required.gfield_required::after {
+  content: "*";          
+  color: red;
+  visibility: visible;
+  position: absolute;
+  right: 0;
+  
+}
+
+.gfield_required.gfield_required_text{
+  @apply !hidden;
+}
+
+.gfield_required {
+}
+
+/* .gfield .gfield_label.gform-field-label:nth-child(2) {
+  @apply !text-red-500;
+} */
 
 /* .gfield_radio */
 
@@ -173,9 +198,8 @@
   @apply !text-[12px] md:!text-[15px] xl:!text-[18px] !text-[#8B8A8A];
 }
 
-.gfield_required {
-  @apply !hidden;
-}
+
+
 /* .<span class=""><span class="gfield_required gfield_required_text">(Required)</span></span> */
 /* @apply !w-full !max-w-full !text-body-md !text-brown-3 !font-lato !leading-[25.6px] !outline-none !font-normal !shadow-none  !border !border-[rgba(139,138,138,0.2)];
 } */
@@ -232,9 +256,7 @@
   @apply !w-[40%];
 }
 
-.gfield .gfield_label.gform-field-label {
-  @apply font-lato text-body-md leading-[150%] not-italic font-normal text-black;
-}
+
 
 /* Chrome, Safari, Edge, Opera */
 .gform_fields

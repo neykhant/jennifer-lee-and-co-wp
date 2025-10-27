@@ -33,10 +33,10 @@ $checkMobileImage = ($mobileImage)? $mobileImage : $image;
 
 
         <div class="flex justify-center items-center flex-col">
-            <h2 class="heading1 font-bold text-white text-center font-noto capitalize"><?= $title ?></h2>
+            <h2 class="heading1 font-bold text-white text-center font-noto capitalize tracking-[28px]"><?= $title ?></h2>
             <h2 class="heading1 font-bold text-white text-center font-noto capitalize"><?= $sub_title ?></h2>
             <div class="bg-brown-1 w-[90px] h-[6px] my-5 lg:my-10 "></div>
-            <h2 class="heading5  font-semibold text-white text-center font-noto leading-normal"><?= $description ?></h2>
+            <h2 class="heading5  font-semibold text-white text-center font-noto leading-[normal]"><?= $description ?></h2>
         </div>
     </div>
 </div>
