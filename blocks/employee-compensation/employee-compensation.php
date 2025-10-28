@@ -64,8 +64,8 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
             <?php endforeach; ?>
         </div>
     </div>
-    <div class="col-span-full lg:col-span-3 pl-[80px] hidden lg:block">
-        <div class="flex flex-col gap-[16px]">
+    <div class="col-span-full lg:col-span-3 pl-[80px] hidden lg:block w-full">
+        <div class="flex flex-col gap-[16px] w-full">
             <?php foreach ($menuList as $index => $product_item):
                 $link_url = $product_item['name']['url'];
                 $link_title = $product_item['name']['title'];
@@ -78,7 +78,7 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
                     </div>
                     <div class="bg-brown-1 w-[90px] h-[6px] my-[10px]"></div>
                 <?php else: ?>
-                    <a href="<?= $link_url ?>" target="<?= $link_target ?>" class="text-black group hover:text-brown-1 cursor-pointer flex justify-start items-center text-body-lg font-lato font-normal leading-[30px]">
+                     <a href="<?= $link_url ?>" target="<?= $link_target ?>" class="text-black group hover:text-brown-1 cursor-pointer flex justify-start items-center text-body-lg font-lato font-normal leading-[30px]">
                         <div class="group inline-flex items-center">
                             <!-- dash -->
                             <span class="w-6 h-[1px] bg-brown-2 -mr-5 opacity-0
@@ -87,6 +87,36 @@ $menuList = !empty(get_field('menu-list')) ? get_field('menu-list') : [];
                         </div>
                         <?= $link_title ?>
                     </a>
+                    <!-- <a href="<?= $link_url ?>" target="<?= $link_target ?>" class="text-black group hover:text-brown-1 cursor-pointer flex justify-start items-center text-body-lg font-lato font-normal leading-[30px] w-full">
+                        <div class="group inline-flex items-center">
+                            <span class="w-[20px] h-[1px] bg-brown-2 -mr-5 opacity-0
+               group-hover:opacity-100 group-hover:h-[2px] group-hover:mr-[0px]
+               transition-[margin,opacity,height] duration-700 ease-in-out "></span>
+                        </div>
+                        <span
+                            class="w-full transition-transform duration-700 ease-in-out group-hover:translate-x-[12px]">
+                            <?= $link_title ?>
+                        </span>
+                    </a> -->
+                    <!-- <a href="#"
+                        class="text-black group hover:text-brown-1 cursor-pointer flex items-center text-body-lg font-lato font-normal leading-[30px]">
+
+                        <div class="inline-flex items-center overflow-hidden">
+                            <span
+                                class="w-[20px] h-[1px] bg-brown-2 opacity-0 -translate-x-[10px]
+             group-hover:opacity-100 group-hover:h-[2px] group-hover:translate-x-0
+             transition-all duration-700 ease-in-out">
+                            </span>
+                        </div>
+
+                        <span
+                            class="transition-transform duration-700 ease-in-out group-hover:translate-x-[12px]">
+                            <?= $link_title ?>
+                        </span>
+                    </a> -->
+
+
+
                 <?php endif; ?>
 
             <?php endforeach; ?>

@@ -4,8 +4,6 @@
   }
 }
 
-
-
 @media (max-width: 1023px) {
   .gform-theme--foundation .gform_fields {
     @apply !gap-y-3;
@@ -44,7 +42,6 @@
   .ginput_container.ginput_container_email
   input::placeholder {
   @apply !font-lato !font-normal !text-[#8b8a8a] !text-[12px] md:!text-[15px] xl:!text-[18px] !leading-[150%] !transform-none !shadow-none;
-
 }
 
 .gfield.gfield--type-textarea
@@ -111,17 +108,15 @@
   position: relative;
 }
 
-
 .gfield_required.gfield_required::after {
-  content: "*";          
+  content: "*";
   color: red;
   visibility: visible;
   position: absolute;
   right: 0;
-  
 }
 
-.gfield_required.gfield_required_text{
+.gfield_required.gfield_required_text {
   @apply !hidden;
 }
 
@@ -202,8 +197,6 @@
   @apply !text-[12px] md:!text-[15px] xl:!text-[18px] !text-[#8B8A8A];
 }
 
-
-
 /* .<span class=""><span class="gfield_required gfield_required_text">(Required)</span></span> */
 /* @apply !w-full !max-w-full !text-body-md !text-brown-3 !font-lato !leading-[25.6px] !outline-none !font-normal !shadow-none  !border !border-[rgba(139,138,138,0.2)];
 } */
@@ -255,12 +248,36 @@
 .search-field .chosen-search-input.default {
   @apply !w-full !min-w-full !text-body-md !text-brown-3 !font-lato !shadow-none  !outline-none !font-normal  !border !border-[rgba(139,138,138,0.2)];
 }
-
-.chosen-choices .search-field {
-  @apply !w-[44%];
+/* 
+@media (max-width: 500px) {
+  .chosen-choices .search-field {
+    @apply !w-[80%];
+  }
 }
 
 
+
+@media (min-width: 1279px) and (max-width: 1439px) {
+  .chosen-choices .search-field {
+    @apply !w-[65%];
+  }
+}
+
+@media (min-width: 1440px) and (max-width: 1680px) {
+  .chosen-choices .search-field {
+    @apply !w-[50%];
+  }
+}
+
+@media (min-width: 1680px) {
+  .chosen-choices .search-field {
+    @apply !w-[50%];
+  }
+} */
+
+ .chosen-choices .search-field {
+    @apply !w-full;
+  }
 
 /* Chrome, Safari, Edge, Opera */
 .gform_fields

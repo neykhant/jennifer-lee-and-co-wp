@@ -50,8 +50,16 @@ header .primary-menu-menu-container .primary-menu-li > a {
   @apply transition-all duration-300;
 }
 
-header .primary-menu-menu-container .sub-menu {
+/* header .primary-menu-menu-container .sub-menu {
   @apply transition-all duration-500 opacity-0 invisible px-8 py-10 absolute top-full left-[-100px] min-w-[220px] shadow-[0px_4px_20px_0px_rgba(0,0,0,0.10)] bg-white;
+} */
+
+header .primary-menu-menu-container li:nth-child(2) .sub-menu {
+  @apply transition-all duration-500 opacity-0 invisible px-8 py-10 absolute top-full left-[-100px] min-w-[220px] shadow-[0px_4px_20px_0px_rgba(0,0,0,0.10)] bg-white;
+}
+
+header .primary-menu-menu-container li:nth-child(3) .sub-menu {
+  @apply transition-all duration-500 opacity-0 invisible px-8 py-10 absolute top-full left-[-75px] min-w-[220px] shadow-[0px_4px_20px_0px_rgba(0,0,0,0.10)] bg-white;
 }
 
 .zr-menu-close img {
@@ -86,10 +94,6 @@ header .zr-mobile-menu img {
   header .primary-menu-menu-container .sub-menu .menu-item {
     /* khant */
     @apply mb-[10px] last:mb-1;
-  }
-
-  header .primary-menu-menu-container .sub-menu {
-    @apply bg-dark-blue transition-all duration-500 opacity-0 invisible p-3 absolute top-full left-[-100px] w-[300px] shadow-[0px_4px_20px_0px_rgba(0,0,0,0.10)] text-white;
   }
 
   .primary-menu-menu-container .menu-item:hover > .sub-menu li {
@@ -160,8 +164,14 @@ header .zr-mobile-menu img {
   header .primary-menu-menu-container .sub-menu .menu-item {
     @apply last:mb-0 static text-white;
   }
+
   header .primary-menu-menu-container .sub-menu {
-    @apply block static top-[unset] left-[unset] visible opacity-100 w-full shadow-none py-0 mt-3;
+    @apply bg-dark-blue transition-all duration-500 opacity-0 invisible p-3 absolute top-full left-[-100px] w-[300px] shadow-[0px_4px_20px_0px_rgba(0,0,0,0.10)] text-white;
+  }
+
+  header .primary-menu-menu-container li:nth-child(2) .sub-menu,
+  header .primary-menu-menu-container li:nth-child(3) .sub-menu {
+    @apply block static top-[unset] left-[unset] visible opacity-100 w-full shadow-none py-0 mt-3 bg-dark-blue;
   }
 
   .anifadeLeftToRight {
@@ -326,9 +336,6 @@ header .zr-mobile-menu img {
   @apply 2xl:ml-10 ml-0 mb-6 lg:mb-0;
 }
 
-
-
-
 html[lang="en-US"] .font-language {
   @apply text-body-lg;
 }
@@ -336,14 +343,6 @@ html[lang="en-US"] .font-language {
 html[lang="zh-hant"] .font-language {
   @apply sub-heading1 tracking-widest;
 }
-
-
-
-
-
-
-
-
 
 .language-menu-show .wpml-ls-legacy-list-horizontal li {
   @apply text-body-lg font-lato leading-[30px] font-semibold text-white flex;
@@ -383,7 +382,6 @@ html[lang="zh-hant"] .font-language {
 .language-menu-show {
   @apply 2xl:ml-10 ml-0 mb-0 lg:mb-0;
 }
-
 
 .language-menu-show {
   @apply 2xl:ml-10 ml-0 !mb-0 lg:mb-0;
