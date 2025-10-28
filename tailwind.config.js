@@ -16,6 +16,26 @@ module.exports = {
   },
   theme: {
     extend: {
+      keyframes: {
+        lineGrow: {
+          '0%': { transform: 'scaleX(0)', opacity: '0', height: '1px' },
+          '50%': { transform: 'scaleX(1)', opacity: '1', height: '1px' },
+          '100%': { transform: 'scaleX(1)', opacity: '1', height: '4px' }, // thick at end
+        },
+        dashGrow: {
+          // '0%': { width: '0' },
+          // '50%': { width: '0.75rem' }, // w-3 (≈ 12px)
+          // '100%': { width: '1.5rem' },  // w-6 (≈ 24px)
+
+          '0%': { width: '0', height: '1px' },
+          '50%': { width: '0.75rem', height: '1.5px' }, // mid-size (w-3)
+          '100%': { width: '1.5rem', height: '2px' }, 
+        },
+      },
+      animation: {
+        line: 'lineGrow 0.6s ease-in-out forwards',
+        dashGrow: 'dashGrow 0.7s ease-in-out forwards',
+      },
       fontFamily: {
         noto: ['"Noto Serif HK"', "sans-serif"],
         lato: ['"Lato"', "sans-serif"],
