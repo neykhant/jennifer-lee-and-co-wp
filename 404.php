@@ -38,7 +38,10 @@
 						<div class="flex justify-start items-start flex-col mb-5 md:mb-9 xl:mb-0">
 							<h2 class="heading1 font-bold text-dark-blue mb-2 xl:mb-5 text-center font-noto capitalize leading-[normal]"><?= $title ?></h2>
 							<div class="text-body-lg font-lato font-normal w-full mb-5 xl:mb-10 text-body-text"><?= $description ?></div>
-							<button class="px-6 py-4 bg-brown-2 hover:bg-brown-1 text-white text-button font-lato font-medium"><?= $button_text ?></button>
+							<a
+								href="<?php echo home_url(); ?>"
+								class="px-6 py-4 bg-brown-2 hover:bg-brown-1 text-white text-button font-lato font-medium"><?= $button_text ?>
+							</a>
 						</div>
 					</div>
 				</div>
