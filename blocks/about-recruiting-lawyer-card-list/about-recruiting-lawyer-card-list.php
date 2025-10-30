@@ -77,7 +77,7 @@ $headingTitle = !empty(get_field('heading')) ? get_field('heading') : 'Your text
             content2.style.display = "block";
             content.style.display = "block";
             section.classList.add("bg-[rgba(169,144,102,0.05)]");
-            button.src = "<?= get_template_directory_uri(); ?>/public/images/remove.png";
+            button.src = "<?= get_template_directory_uri(); ?>/public/images/negative.svg";
 
         } else {
             wrapper.style.display = "none";
