@@ -17,7 +17,7 @@ header .primary-menu-container {
 }
 
 header .primary-menu-menu-container {
-  @apply h-full flex gap-2 lg:gap-[6px] xl:gap-4 4xl:gap-10;
+  @apply h-full flex gap-2 lg:gap-3 xl:gap-4 4xl:gap-10;
 }
 
 header .primary-menu-menu-container .primary-menu-li {
@@ -301,7 +301,7 @@ header .zr-mobile-menu img {
   @apply text-body-lg font-lato leading-[30px] font-semibold text-white flex;
 }
 
-.language-menu .wpml-ls-legacy-list-horizontal li:first-child::after {
+.language-menu .wpml-ls-legacy-list-horizontal li::after {
   content: "|"; /* the separator */
   display: inline-block; /* ensures spacing works */
   margin: 0 10px; /* adjust horizontal spacing */
@@ -309,12 +309,15 @@ header .zr-mobile-menu img {
 }
 
 @media (min-width: 1023px) {
-  .language-menu .wpml-ls-legacy-list-horizontal li:first-child::after {
+  .language-menu .wpml-ls-legacy-list-horizontal li::after {
     content: "|"; /* the separator */
     display: inline-block; /* ensures spacing works */
     margin: 0 5px; /* adjust horizontal spacing */
     color: #fff;
   }
+}
+.language-menu .wpml-ls-legacy-list-horizontal li:last-child:after {
+  @apply hidden;
 }
 
 .language-menu
@@ -348,7 +351,7 @@ html[lang="zh-hant"] .font-language {
   @apply text-body-lg font-lato leading-[30px] font-semibold text-white flex;
 }
 
-.language-menu-show .wpml-ls-legacy-list-horizontal li:first-child::after {
+.language-menu-show .wpml-ls-legacy-list-horizontal li::after {
   content: "|"; /* the separator */
   display: inline-block; /* ensures spacing works */
   margin: 0 2px; /* adjust horizontal spacing */
@@ -356,12 +359,15 @@ html[lang="zh-hant"] .font-language {
 }
 
 @media (min-width: 1023px) {
-  .language-menu-show .wpml-ls-legacy-list-horizontal li:first-child::after {
+  .language-menu-show .wpml-ls-legacy-list-horizontal li::after {
     content: "|"; /* the separator */
     display: inline-block; /* ensures spacing works */
     margin: 0 5px; /* adjust horizontal spacing */
     color: #fff;
   }
+}
+.language-menu-show .wpml-ls-legacy-list-horizontal li:last-child:after {
+  @apply hidden;
 }
 
 .language-menu-show
