@@ -64,13 +64,6 @@ $header_contact_link = !empty(get_field('header_link_contact', 'option')) ? get_
    </div>
 </header>
 
-
-
-
-
-
-
-
 <script>
    document.addEventListener("DOMContentLoaded", function() {
 
