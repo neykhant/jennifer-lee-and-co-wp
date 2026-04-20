@@ -199,7 +199,9 @@ header .zr-mobile-menu img {
     max-height: 0;
     opacity: 1;
     overflow: hidden;
-    transition: max-height 0.4s ease, opacity 0.3s ease;
+    transition:
+      max-height 0.4s ease,
+      opacity 0.3s ease;
   }
 
   /* Show when .open is toggled */
@@ -301,20 +303,33 @@ header .zr-mobile-menu img {
   @apply text-body-lg font-lato leading-[30px] font-semibold text-white flex;
 }
 
-.language-menu .wpml-ls-legacy-list-horizontal li::after {
-  content: "|"; /* the separator */
-  display: inline-block; /* ensures spacing works */
-  margin: 0 10px; /* adjust horizontal spacing */
+/* .language-menu .wpml-ls-legacy-list-horizontal li::after {
+  content: "|"; 
+  display: inline-block; 
+  margin: 0 10px; 
   color: #fff;
-}
+} */
+/* 
+.language-menu ul > li::after {
+  content: "|"; 
+  display: inline-block; 
+  margin: 0 10px; 
+  color: #fff;
+} */
+/* wpml-ls-slot-shortcode_actions
+  wpml-ls-item
+  wpml-ls-item-zh-hant
+  wpml-ls-current-language
+  wpml-ls-last-item
+  wpml-ls-item-legacy-list-horizontal */
 
 @media (min-width: 1023px) {
-  .language-menu .wpml-ls-legacy-list-horizontal li::after {
-    content: "|"; /* the separator */
-    display: inline-block; /* ensures spacing works */
-    margin: 0 5px; /* adjust horizontal spacing */
+  /* .language-menu .wpml-ls-legacy-list-horizontal li::after {
+    content: "|"; 
+    display: inline-block; 
+    margin: 0 5px; 
     color: #fff;
-  }
+  } */
 }
 .language-menu .wpml-ls-legacy-list-horizontal li:last-child:after {
   @apply hidden;

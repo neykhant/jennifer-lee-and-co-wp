@@ -8,7 +8,8 @@
 
 @font-face {
   font-family: "Noto Serif HK";
-  src: url("../fonts/Noto_Serif_HK//NotoSerifHK-SemiBold.ttf") format("truetype");
+  src: url("../fonts/Noto_Serif_HK//NotoSerifHK-SemiBold.ttf")
+    format("truetype");
   font-weight: 600;
 }
 
@@ -30,8 +31,6 @@
   font-weight: 400 500;
 }
 
-
-
 @font-face {
   font-family: "Lato";
   src: url("../fonts/Lato/Lato-Bold.ttf") format("truetype");
@@ -44,7 +43,33 @@
   font-weight: 700;
 }
 
+/* for noto sans SC*/
+@font-face {
+  font-family: "Noto Sans SC";
+  src: url("../fonts/Noto_Sans_SC/NotoSansSC-VariableFont_wght.ttf")
+    format("truetype");
+}
 
+/* for noto sans TC */
+@font-face {
+  font-family: "Noto Sans TC";
+  src: url("../fonts/Noto_Sans_TC/NotoSansTC-VariableFont_wght.ttf")
+    format("truetype");
+}
+
+/* for noto serif SC */
+@font-face {
+  font-family: "Noto Serif SC";
+  src: url("../fonts/Noto_Serif_SC/NotoSerifSC-VariableFont_wght.ttf")
+    format("truetype");
+}
+
+/* for noto serif */
+@font-face {
+  font-family: "Noto Serif";
+  src: url("../fonts//Noto_Serif/NotoSerif-VariableFont_wdth\,wght.ttf")
+    format("truetype");
+}
 
 :root {
   /* --min-vw: 640;
@@ -157,8 +182,6 @@
   --text-menu-md: 17;
   --text-menu-xs: 14;
 
-
-  
   --mobile-sub-h3: 22;
   --text-mobile-subheading: 17;
   --text-body-3: 16;
@@ -192,15 +215,38 @@ body {
   /* @apply font-primary; */
 }
 
-/* html {
-  scroll-behavior: smooth;
-} */
-
 @layer components {
-  /* .font-primary {
-    font-family: "Palatino Linotype", serif;
-    font-weight: 400;
-  } */
+  /* for Lato font */
+  /* English */
+  html[lang="en-US"] .font-lato {
+    font-family: "Lato", sans-serif !important;
+  }
+
+  /* Simplified Chinese */
+  html[lang="zh-Hans"] .font-lato {
+    font-family: "Noto Sans SC", "Noto Sans", sans-serif !important;
+  }
+
+  /* Traditional Chinese */
+  html[lang="zh-hant"] .font-lato {
+    font-family: "Noto Sans TC", "Noto Sans", sans-serif !important;
+  }
+
+  /* for noto font */
+  /* English */
+  html[lang="en-US"] .font-noto {
+    font-family: "Noto Serif", serif !important;
+  }
+
+  /* Simplified Chinese */
+  html[lang="zh-Hans"] .font-noto {
+    font-family: "Noto Serif CJK SC", "Noto Serif", serif !important;
+  }
+
+  /* Traditional Chinese */
+  html[lang="zh-hant"] .font-noto {
+    font-family: "Noto Serif HK", serif !important;
+  }
 
   .fluid-fs {
     --max-fs: var(--text-base);
@@ -692,7 +738,7 @@ body {
     }
   }
 
-/*   
+  /*   
   .mobile-sub-heading3 {
     @apply fluid-fs;
 

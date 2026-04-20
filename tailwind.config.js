@@ -37,7 +37,7 @@ module.exports = {
         dashGrow: 'dashGrow 0.7s ease-in-out forwards',
       },
       fontFamily: {
-        noto: ['"Noto Serif HK"', "sans-serif"],
+        noto: ['"Noto Serif HK"', "serif"],
         lato: ['"Lato"', "sans-serif"],
       },
       colors: tailpress.colorMapper(
