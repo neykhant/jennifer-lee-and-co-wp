@@ -324,12 +324,12 @@ header .zr-mobile-menu img {
   wpml-ls-item-legacy-list-horizontal */
 
 @media (min-width: 1023px) {
-  /* .language-menu .wpml-ls-legacy-list-horizontal li::after {
+  .language-menu .wpml-ls-legacy-list-horizontal li::after {
     content: "|"; 
     display: inline-block; 
     margin: 0 5px; 
     color: #fff;
-  } */
+  }
 }
 .language-menu .wpml-ls-legacy-list-horizontal li:last-child:after {
   @apply hidden;
