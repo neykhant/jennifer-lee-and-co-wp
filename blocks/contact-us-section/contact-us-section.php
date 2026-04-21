@@ -726,6 +726,7 @@ $contact_form_title = !empty(get_field('contact_form_title')) ? get_field('conta
             const placeholders = {
                 "en-US": "Please select (you can choose multiple)",
                 "zh-hant": "請選擇（可多選）",
+                "zh-Hans": "请选择（可多选）",
             };
 
             // Use English as default fallback

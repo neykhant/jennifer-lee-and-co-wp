@@ -49,10 +49,15 @@ $headingTitle = !empty(get_field('heading')) ? get_field('heading') : 'Your text
                         <p class="pb-[10px] text-body-lg font-lato font-bold text-body-text"><?php echo $product_item['sub_title2'] ?></p>
                         <span class="copyright-section font-normal leading-[30px] font-lato text-body-md text-body-text"><?= $product_item['content2'] ?> </span>
                     </div>
-                    <button class="text-button font-lato leading-normal capitalize bg-brown-2 px-[24px] xl:mt-8 mt:-4 mt-2 py-[16px] text-white"><?= $product_item['apply_button_text'] ?></button>
+
+                    <?php if ($product_item['apply_button_text'] && $product_item['apply_button_mail']): ?>
+                        <a href="mailto:<?= $product_item['apply_button_mail'] ?>" target="_self"
+                            class="text-button inline-block font-lato leading-normal capitalize bg-brown-2 px-[24px] xl:mt-8 mt:-4 mt-2 py-[16px] text-white">
+                            <?= $product_item['apply_button_text'] ?>
+                        </a>
+                    <?php endif; ?>
 
                 </div>
-
 
             </div>
         <?php endforeach; ?>
@@ -88,6 +93,6 @@ $headingTitle = !empty(get_field('heading')) ? get_field('heading') : 'Your text
             button.src = "<?= get_template_directory_uri(); ?>/public/images/pluss.svg";
 
         }
-        
+
     }
 </script>
