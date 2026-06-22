@@ -20,7 +20,7 @@
 		})(window, document, 'script', 'dataLayer', 'GTM-MBP2GHGB');
 	</script>
 	<!-- End Google Tag Manager -->
-
+	<meta name="baidu-site-verification" content="codeva-iZ4xN3DwDG" />
 	<meta charset="<?php bloginfo('charset'); ?>">
 	<meta name="viewport" content="width=device-width">
 	<link rel="profile" href="http://gmpg.org/xfn/11">
